@@ -1,0 +1,48 @@
+name: Locomotive regression
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  locomotive-regression:
+    name: locomotive-regression
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.3'
+      - name: Install and verify the pinned FreeCAD runtime
+        shell: bash
+        run: |
+          results="$RUNNER_TEMP/locomotive-regression"
+          mkdir -p "$results"
+          printf '%s\n' "$GITHUB_SHA" > "$results/tested-commit.txt"
+          bash scripts/install_ci_runtime.sh 2>&1 | tee "$results/runtime-install.log"
+          bash scripts/freecad_runtime.sh -c 'import FreeCAD, Part, sys; print(FreeCAD.Version()); print(Part.OCC_VERSION); print(sys.version); assert FreeCAD.Version()[7] == "4fd3bf320d9566a27e60069fc8387448aaa3a094" and Part.OCC_VERSION == "7.8.1" and sys.version_info[:3] == (3, 13, 16)' 2>&1 | tee "$results/runtime-version.log"
+      - name: Check exact R13 source, FreeCAD and manufacturing files
+        shell: bash
+        run: bash scripts/run_regression.sh "$RUNNER_TEMP/locomotive-regression"
+      - name: Retain commit-bound evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: locomotive-regression-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/locomotive-regression/
+          if-no-files-found: warn
+          retention-days: 30

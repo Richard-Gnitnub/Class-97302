@@ -1,0 +1,295 @@
+{
+  "schema": "super-slug-r11-hardware-interface-addendum/1",
+  "created_utc": "2026-11-27T15:28:13.038774+00:00",
+  "as_of_date": "2026-11-27",
+  "status": "PRIMARY_DIMENSIONS_VERIFIED; PHYSICAL_FIT_NOT_RUN",
+  "scope": "Separate additive evidence for bearing abutments, M2 fasteners and declared interface changes. No CAD file or frozen study was modified.",
+  "frozen_inputs": [
+    {
+      "path": "source/r11_driveshaft_kinematics.py",
+      "sha256": "567ffe2ce35fe91641c59be9b2fe1b1bf54fcd63f1d3beb915373ea1c016dd5e",
+      "bytes": 23943
+    },
+    {
+      "path": "validation/r11_driveshaft_kinematics.json",
+      "sha256": "dde9bf84df12b6059faa39767a4982e3e5842f12c80701bb4b306cc8865d4740",
+      "bytes": 886289
+    },
+    {
+      "path": "previews/r11_driveshaft_kinematics.png",
+      "sha256": "83585fe43e5ec2993dfaacada350c1bdfd3e1bf7dcf9d145087ee104fb7b5e60",
+      "bytes": 439297
+    },
+    {
+      "path": "previews/r11_driveshaft_kinematics.svg",
+      "sha256": "b057eb6fa0a6be4a51d76851f8ae73bfda9b81cacd475e0fc1d3be1025a5c8bc",
+      "bytes": 436487
+    },
+    {
+      "path": "source_inputs/hardware_research/R11_Hardware_Evidence_Audit.json",
+      "sha256": "f8bc63daf4110aeb3c08c07f5cbd9fb23a9aa972d47ee649d063e528f1393e9d",
+      "bytes": 30265
+    },
+    {
+      "path": "source_inputs/hardware_research/R11_Hardware_Findings.txt",
+      "sha256": "7009207dee2829f76f641bf04a8567256ea130b3b493ab8b54cd5defbc9ec4b2",
+      "bytes": 10572
+    }
+  ],
+  "research_copy_recheck": {
+    "status": "PASS",
+    "files": 29,
+    "bytes": 6166411,
+    "method": "Every relative path and SHA-256 in the original 29-file research tree matches its retained copy."
+  },
+  "ezo_mr52zz": {
+    "primary_url": "https://www.ezo-brg.co.jp/english/product/spec.php?eid=00077",
+    "retained_html": {
+      "path": "source_inputs/hardware_research/primary_sources/ezo_mr52zz.html",
+      "sha256": "e7cbcb364106c2a17c38779980bcd733dced185d256951be9059a92d3bd4537f",
+      "bytes": 17879
+    },
+    "body_dimensions_mm": {
+      "d": 2.0,
+      "D": 5.0,
+      "B": 2.5,
+      "C": 2.5
+    },
+    "abutment_dimensions_mm": {
+      "da_min": 2.6,
+      "da_max": 2.6,
+      "Da_min": 4.5,
+      "Da_max": 4.5,
+      "r_asi_max": 0.1,
+      "r_ase_max": 0.1
+    },
+    "diagram_review": {
+      "method": "Both retained PNGs directly viewed individually on 2026-11-27.",
+      "status": "PASS_LABELS_READABLE",
+      "images": [
+        {
+          "path": "spec_f02_01.png",
+          "url": "https://www.ezo-brg.co.jp/english/common/img/product/spec_f02_01.png",
+          "sha256": "598e68600108a33fba8ed6b3cd0a4e0d46207160b83135261fbbd3848174b272",
+          "bytes": 22019
+        },
+        {
+          "path": "spec_f02_02.png",
+          "url": "https://www.ezo-brg.co.jp/english/common/img/product/spec_f02_02.png",
+          "sha256": "8d4eba0876ce4666198e284d942cbd6859ec7e0565f0f304579104e519119bb3",
+          "bytes": 21608
+        }
+      ],
+      "observations": [
+        "spec_f02_01 labels bore d, outer diameter D, inner/outer widths B and C, and minimum ring chamfers r_si and r_se. It contains no numerical product-specific dimensions.",
+        "spec_f02_02 labels da as the shaft/inner-ring shoulder outside diameter and Da as the housing/outer-ring shoulder opening diameter. The corner-radius labels are r_asi max and r_ase max. Numerical MR52ZZ values come from the product table, not from scaling this diagram."
+      ]
+    },
+    "implementation_note": {
+      "provenance": "Root-reported R11 design change; not a final native measurement.",
+      "SpacerOD_mm": 2.6,
+      "ShaftPass_mm": 4.5,
+      "superseded_proposals_mm": {
+        "SpacerOD": 3.0,
+        "ShaftPass": 4.3
+      },
+      "interpretation": "Use the 2.6 mm outside diameter for contact with the inner ring and the 4.5 mm opening for the housing shoulder that contacts the outer ring. These abutment values are not axle sliding-fit tolerances. Confirm that the completed spacers and housing shoulders contact the intended ring without rubbing the shields; observe the maximum 0.1 mm corner radii.",
+      "physical_fit": "NOT RUN"
+    }
+  },
+  "m2_fasteners": [
+    {
+      "product_code": "SSCF-M2-6-A2",
+      "source": {
+        "path": "accu_sscf_m2_6_a2.html",
+        "url": "https://www.accu.co.uk/metric-cap-head-screws/3792-SSCF-M2-6-A2",
+        "final_url": "https://www.accu.co.uk/metric-cap-head-screws/3792-SSCF-M2-6-A2",
+        "sha256": "77722605858aef3c2ce4162237251e512b3de5d450e43e648c513e88272825f8",
+        "bytes": 790938,
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-11-27T15:24:19.600160+00:00",
+        "status": "RETAINED"
+      },
+      "supplier_standard_label": "DIN 912 / ISO 4762",
+      "material": "A2 stainless steel",
+      "nominal_thread": "M2",
+      "thread_pitch_mm": 0.4,
+      "length_mm": 6,
+      "full_thread": true,
+      "head_diameter_mm": {
+        "max": 3.8,
+        "min": 3.62,
+        "published_tolerance": "+0 / -0.18"
+      },
+      "head_height_mm": {
+        "max": 2.0,
+        "min": 1.86,
+        "published_tolerance": "+0 / -0.14"
+      },
+      "hex_socket_af_mm": 1.5,
+      "drive_depth_mm": 1.0,
+      "role": "Cap-head option; not selected for the through-throat coupler fixing."
+    },
+    {
+      "product_code": "SSCF-M2-8-A2",
+      "source": {
+        "path": "accu_sscf_m2_8_a2.html",
+        "url": "https://www.accu.co.uk/metric-cap-head-screws/3793-SSCF-M2-8-A2",
+        "final_url": "https://www.accu.co.uk/metric-cap-head-screws/3793-SSCF-M2-8-A2",
+        "sha256": "cb9224985c225bd8972cd8d3ba1f31e2f088d9fbde36c1aecc79c21b5a41a85d",
+        "bytes": 790938,
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-11-27T15:24:19.556613+00:00",
+        "status": "RETAINED"
+      },
+      "supplier_standard_label": "DIN 912 / ISO 4762",
+      "material": "A2 stainless steel",
+      "nominal_thread": "M2",
+      "thread_pitch_mm": 0.4,
+      "length_mm": 8,
+      "full_thread": true,
+      "head_diameter_mm": {
+        "max": 3.8,
+        "min": 3.62,
+        "published_tolerance": "+0 / -0.18"
+      },
+      "head_height_mm": {
+        "max": 2.0,
+        "min": 1.86,
+        "published_tolerance": "+0 / -0.14"
+      },
+      "hex_socket_af_mm": 1.5,
+      "drive_depth_mm": 1.0,
+      "role": "Cap-head option; not selected for the through-throat coupler fixing."
+    },
+    {
+      "product_code": "HPN-M2-A2",
+      "source": {
+        "path": "accu_hpn_m2_a2.html",
+        "url": "https://www.accu.co.uk/hexagon-nuts/7884-HPN-M2-A2",
+        "final_url": "https://www.accu.co.uk/hexagon-nuts/7884-HPN-M2-A2",
+        "sha256": "9ddd390de1b988569090a756479bc3b0893940a3d3c7bd3920bd443441c8bbd9",
+        "bytes": 780997,
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-11-27T15:24:19.535335+00:00",
+        "status": "RETAINED"
+      },
+      "supplier_standard_label": "DIN 934",
+      "material": "A2 stainless steel",
+      "nominal_thread": "M2",
+      "thread_pitch_mm": 0.4,
+      "across_flats_mm": {
+        "max": 4.0,
+        "min": 3.82,
+        "published_tolerance": "+0 / -0.18"
+      },
+      "thickness_mm": {
+        "max": 1.6,
+        "min": 1.35,
+        "published_tolerance": "+0 / -0.25"
+      },
+      "source_label_note": "The supplier calls the 4 mm external hexagon size Socket Size (J); interpreted as nut across flats."
+    },
+    {
+      "product_code": "SSB-M2-6-A2",
+      "source": {
+        "path": "accu_ssb_m2_6_a2.html",
+        "url": "https://www.accu.co.uk/socket-button-screws/8083-SSB-M2-6-A2",
+        "final_url": "https://www.accu.co.uk/socket-button-screws/8083-SSB-M2-6-A2",
+        "sha256": "f25950e1cc6cccd99cb0cfac5a3a63a46e0031205b4ecb5f3952ca418219a40a",
+        "bytes": 785462,
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-11-27T15:24:19.563550+00:00",
+        "status": "RETAINED"
+      },
+      "supplier_standard_label": "ISO 7380-1",
+      "material": "A2 stainless steel",
+      "nominal_thread": "M2",
+      "thread_pitch_mm": 0.4,
+      "length_mm": 6,
+      "head_diameter_mm": {
+        "max": 3.5,
+        "min": 3.3,
+        "published_tolerance": "+0 / -0.2"
+      },
+      "head_height_mm": {
+        "max": 1.3,
+        "min": 1.1,
+        "published_tolerance": "+0 / -0.2"
+      },
+      "hex_socket_af_mm": 1.3,
+      "socket_depth_min_mm": 0.8,
+      "role": "Selected dimensional candidate for the horizontal coupler fixing; physical installation and torque not tested."
+    }
+  ],
+  "availability": {
+    "status": "CURRENT_FULFILMENT_NOT_VERIFIED",
+    "note": "All four supplier product entries and dimensional tables were accessible. Extracted pages contain several mutually inconsistent stock/template states; no in-stock quantity, delivery commitment or discontinued status is inferred."
+  },
+  "coupler_tool_access": {
+    "classification": "Calculated nominal geometry, not a physical access test.",
+    "declared_nominal_throat_mm": {
+      "width": 3.15,
+      "height": 1.725,
+      "top_z": 8.5
+    },
+    "fix_axis": "Along local X, at PocketTop - PocketHeight/2.",
+    "calculated_fix_z_mm": 7.6375,
+    "hex_key_swept_diameter_formula": "AF / cos(30 degrees)",
+    "button_key_af_mm": 1.3,
+    "button_key_swept_diameter_mm": 1.501110699893027,
+    "button_key_total_nominal_height_clearance_mm": 0.22388930010697305,
+    "button_key_nominal_clearance_each_side_mm": 0.11194465005348653,
+    "cap_key_af_mm": 1.5,
+    "cap_key_swept_diameter_mm": 1.7320508075688772,
+    "cap_key_total_nominal_height_clearance_mm": -0.007050807568877104,
+    "button_head_cannot_pass_throat": true,
+    "assembly_note": "Remove the coupling before applying the hex key through the throat. The complete 3.5 mm screw head cannot pass through the 3.15 x 1.725 mm aperture. Root reports an open rear/side bay from mount front X35.0 to tube rear X42.45. Its 7.45 mm nominal length accommodates the 6.0 mm nominal screw length plus the maximum published 1.3 mm head height with 0.15 mm nominal margin, before axial insertion into the mount. Screw-length tolerance is not supplied in the accessed table, so this is not a worst-case fit guarantee. Pre-insertion in the detached mount remains another possible assembly sequence. Native access, screw dimensions and physical assembly remain to be verified.",
+    "declared_front_mount_contact_x_mm": 33.0,
+    "shim": "None in the root-reported nominal mount.",
+    "physical_test": "NOT RUN",
+    "declared_pocket_front_x_mm": 49.5,
+    "declared_pocket_length_mm": 7.05,
+    "calculated_tube_rear_x_mm": 42.45,
+    "declared_mount_front_x_mm": 35.0,
+    "nominal_open_bay_length_mm": 7.45,
+    "nominal_screw_under_head_length_mm": 6.0,
+    "published_maximum_head_height_mm": 1.3,
+    "nominal_under_head_length_plus_maximum_head_height_mm": 7.3,
+    "nominal_axial_insertion_margin_mm": 0.15,
+    "screw_under_head_length_tolerance": "Not published in the accessed supplier table; 7.30 mm is not a guaranteed maximum overall screw length.",
+    "declared_assembled_shaft_x_mm": [
+      29.0,
+      35.0
+    ],
+    "declared_assembled_head_x_mm": [
+      35.0,
+      36.3
+    ]
+  },
+  "pivot_and_driveshaft_budget": {
+    "root_reported_mechanism_planar_disk_radius_mm": 0.1,
+    "root_reported_bridge_seat": "Bonded fixed 4.0 mm seat; avoid adding another independent planar clearance.",
+    "driveshaft_study_body_y_half_range_mm": 0.2,
+    "relationship": "The frozen driveshaft calculation deliberately retains a wider +/-0.20 mm lateral budget. It is not being relabelled as the final native mechanism motion envelope. A final measured native interface binding remains outstanding.",
+    "driveshaft_native_binding_status": "DECLARED_INPUTS_ONLY",
+    "supplier_joint_angle_rating": "UNKNOWN",
+    "supplier_plunge_rating": "UNKNOWN",
+    "root_reported_fixed_bridge_seat_diameter_mm": 4.0,
+    "root_reported_moving_pivot_bore_diameter_mm": 4.2,
+    "nominal_radial_disk_derivation": "(4.2 - 4.0) / 2 = 0.10 mm. This is a nominal diametral-clearance calculation, not a measured full-geometry motion proof.",
+    "independent_longitudinal_translation_in_frozen_drive_study": false,
+    "full_disk_coverage_limit": "A wider Y range does not establish coverage of an independent X displacement from the nominal XY pivot disk. The frozen study varies yaw, body Y and body Z only. Final native binding must account for the longitudinal component separately or retain this as a declared-input study."
+  },
+  "download_method": {
+    "request": "urllib.request.Request(url, headers={User-Agent: Mozilla/5.0})",
+    "timeout_seconds": 20,
+    "independent_download_workers": 4,
+    "note": "Public source downloads only. No account, product order or supplier contact."
+  },
+  "limitations": [
+    "Product dimensions are supplier data, not inspection of received hardware.",
+    "No wheel profile, axle boss, running axle fit, torque rating, coupler pull strength or NWSL articulation/plunge qualification is added by this note.",
+    "The parent mechanism source is still evolving; its final dimensions and collision results must be independently bound to the final CAD master."
+  ]
+}

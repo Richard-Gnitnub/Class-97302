@@ -1,0 +1,449 @@
+{
+  "revision": "R11",
+  "updated": "2026-11-27",
+  "releaseState": "released",
+  "statusLabel": "R11 digital rolling prototype",
+  "releaseDate": "2026-11-27",
+  "releaseDateLabel": "27 November 2026",
+  "masterName": "Class97302_Native_Modular_R11.FCStd",
+  "masterHash": "f5127bbf1cf3552da19a473d175651ca9b1655360e84e40cc35fa8e2f7fa275f",
+  "intro": "R11 completes the declared digital rolling mechanism with removable bearing carriers, keepers, pivot bolsters and open NEM coupler arms. The native model, assembly guide and derived files are available below. Physical fit and powered running remain deferred.",
+  "heroSummary": "Eight new fitted mechanism parts, four fit coupons, four revised sideframes and two revised pivot bridges. The accepted body, axle centres, bogie centres and common motor interface remain preserved.",
+  "progressHeading": "R11 completed digital work",
+  "progressSummary": "The editable rolling prototype, assembly access, recorded movement domain and manufacturing geometry have completed their stated checks. The original R10 ±11° challenge remains FAIL; production preparation and physical trials remain NOT RUN. A powered gearbox and qualified drive joints remain open.",
+  "verificationSummary": "The frozen R11 model has 92 valid closed printable solids and three complete native edit/save/reopen/restore trials. All 10,321 movement pairs are covered within the declared ±9.5° yaw and pivot/axle allowances: ordinary minimum 0.050888351 mm against the 0.05 mm gate, with named intended contacts treated separately. All 184 manufacturing STLs, 80 fitted STEP solids and 11 geometry plates pass their recorded gates and qualifications. Actual generic slicing covers all 18 changed/new parts and 227 selected interface witnesses. Physical and production work remain NOT RUN.",
+  "stepSummary": "STEP contains all 80 fitted, valid closed solids and 80 named occurrences. Seventy-seven pass the raw bounds/mass checks. Central_Roof, Cab_A_Frame and Cab_B_Frame retain raw volume differences of 0.020509535, 0.091456253 and 0.091442713 mm³ against the 0.02 mm³ gate. Their qualified geometric acceptance retains the R10 Boolean/all-face sampled-boundary proof only after current native equality and complete actual STEP BREP identity. The raw failures remain failed; exact mass identity and a continuous Hausdorff bound are not claimed.",
+  "releaseSummary": "Start with the R11 native master and illustrated assembly/editing guide. Separate archives provide manufacturing files, source and evidence. Earlier R06–R10 releases remain available with their own qualifications.",
+  "releaseNotes": "Unpack the full-release archives into one parent directory to join their Class97302_R11 paths. The changed-parts subset contains 18 revised/new printables: four resin sideframes and 14 FDM parts/coupons. Geometry-only 3MF plates contain no printer profile, supports or production job.",
+  "auditIntro": "R11 turns the next mechanism pass into a removable native rolling assembly. Published bearing, fastener and NEM dimensions are recorded separately from assumed wheel profiles and unmeasured printed fits. R10 photographic detail and earlier qualifications remain visible.",
+  "auditStatus": "R11 digital rolling scope complete; physical and powered work open",
+  "bogieModelState": "Four revised sideframes locate on new carrier pegs. Each bogie has a separate bearing carrier, keeper, pivot bolster and open NEM coupler arm. Simplified wheel, bearing, spacer and fastener references show the nominal hardware. Actual fit and running remain unproved.",
+  "underframeModelState": "The retained body, underframe, axle/pivot centres and common motor grid remain unchanged. Two pivot bridges receive sleeve seats and recessed button-head accommodation. Old motor, cardan and interfering flywheel placeholders remain hidden; no powered gearbox is fitted.",
+  "mechanismEvidence": "The frozen native model has 92 valid closed printable solids and three complete parameter edit/save/reopen/restore trials. All 74 retained printables and six declared cuts pass their native comparisons. The hardware interface report records 92 constant relationships and 42 explicit moving contact certificates, including the four 0.20 mm bolster-nut seating sweeps. EZO/MOROP/fastener dimensions are sourced; actual wheel geometry, shaft sliding fit, bearing retention, printed fits and hardware tolerances remain unmeasured. The bearing coupon pair needs 0.10 mm end shims; bolster nut pockets remain open below.",
+  "evidenceSummary": "R11 uses primary hardware drawings and the supplied drivetrain/P02 studies for mechanism decisions. These do not resolve the dated photographic questions about complete brake rigging, sanding routes or sensor identities. R10’s 2012/2013/2020 source limitations remain unchanged.",
+  "counts": {
+    "printable": 92,
+    "fitted": 80,
+    "unchangedPrintable": 74,
+    "updatedPrintable": 6,
+    "newPrintable": 12,
+    "nativeObjects": 3433,
+    "plates": 11,
+    "plateObjects": 90
+  },
+  "scope": [
+    {
+      "eyebrow": "Rolling assembly",
+      "title": "Removable carriers and pivot retention",
+      "detail": "Split bearing seats, anti-rotation nut pockets, metal spacer references, a fixed sleeve and a measured washer-stack proposal make the digital assembly concrete and serviceable. Seventy-four earlier printables remain unchanged.",
+      "limit": "Wheel profile, axle tolerance, bearing fit, printed fits, strength and real rolling behaviour remain unmeasured."
+    },
+    {
+      "eyebrow": "Coupling and drive",
+      "title": "Open NEM socket; drive study recorded",
+      "detail": "The NEM aperture remains open at the rear, with a verified screw/tool access route. The declared-input cardan study finds that the earlier 15° target is insufficient at the full envelope.",
+      "limit": "The actual NEM head, coupled-vehicle behaviour, rated cardan angle/plunge and matched metal gearbox need their own qualification. No printed gears or fitted powered drive are claimed."
+    }
+  ],
+  "dimensionRows": [
+    [
+      "Pivot / outer axle spacing",
+      "148.6667 / 54.0 mm",
+      "Retained native datums",
+      "R11 preserves the accepted bogie and axle centres."
+    ],
+    [
+      "MR52ZZ bearing",
+      "2 × 5 × 2.5 mm",
+      "Published manufacturer dimensions",
+      "Shaft sliding fit and printed outer-ring retention remain unproved."
+    ],
+    [
+      "Bearing seat",
+      "Ø5.10 × 2.60 mm",
+      "Printed fit proposal",
+      "0.10 mm total axial allowance; use the split coupon."
+    ],
+    [
+      "Pivot sleeve / moving bore",
+      "Ø4.0 / Ø4.2 mm",
+      "Published stock + CAD fit proposal",
+      "Nominal radial disk 0.10 mm; sleeve must remain fixed in bridge."
+    ],
+    [
+      "Pivot axial freedom",
+      "0.20 mm total",
+      "Measured-stack target",
+      "Centred ±0.10 mm; actual washers/sleeve set the result."
+    ],
+    [
+      "Pillar opening",
+      "7.60 mm",
+      "Native clearance value",
+      "At least 0.20 mm nominal lateral washer gap at 0.10 mm radial shift."
+    ],
+    [
+      "NEM aperture",
+      "3.15 × 1.725 × 7.05 mm",
+      "Standard range / chosen CAD nominal",
+      "8.5 mm rail datum is to the upper aperture face."
+    ],
+    [
+      "Coupler rear bay",
+      "7.45 mm",
+      "Native assembly allowance",
+      "Nominal complete M2×6 button screw is 7.30 mm; length tolerance remains unverified."
+    ],
+    [
+      "Wheel / spacer inputs",
+      "B2B 14.50; axle length 22.40 mm",
+      "UNVERIFIED inherited assumptions",
+      "Measure the real wheel profile, boss, insulation and axle before trimming spacers."
+    ]
+  ],
+  "validations": [
+    {
+      "title": "R11 native model, retention and edits",
+      "stage": "Digital",
+      "status": "Checked",
+      "detail": "All 92 printable solids pass; 74 retained printables and six declared cut revisions pass their native comparisons. BearingSeat, SideframePegRadius and PocketWidth each passed edit/save/reopen/restore checks across all 92 printables. All 3,121 original object inputs remain accounted for; the final model has 3,433 native objects and no custom Python proxy.",
+      "evidence": "r11-native-validation.json; r11-native-gui.json; master and manifest hashes"
+    },
+    {
+      "title": "R11 mechanical interfaces and assembly access",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "The nominal assembly has zero solid overlaps across the tested hardware/mechanism pairs. The report covers 92 constant relationships, 42 explicit moving-contact certificates and four full 0.20 mm bolster-nut seating sweeps. The key envelope ends at the nominal screw-head face; actual hex recess engagement is unproved. Bearing coupons need 0.10 mm end shims; bolster nut pockets remain open below.",
+      "evidence": "r11-interface-validation.json; r11-hardware-schedule.json"
+    },
+    {
+      "title": "R11 continuous rolling-mechanism envelope",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "All 10,321 pairs are covered: 10,187 ordinary pairs, 92 named constant interfaces and 42 independent moving-contact certificates. The ordinary clearance domain uses ±9.5° yaw, X/Y/Z ±0.10 mm, outer slide ±0.20 mm and middle slide ±0.80 mm. The X/Y square contains the physical 0.10 mm radial disk. Its strict minimum is 0.050888351 mm after allowances against a 0.05 mm gate. Intended zero-gap contacts have a disclosed numerical lower bound down to −0.000131758 mm and are not advertised as positive clearances. Optional ploughs, motor/cardan/geartrain, pitch/roll, paired vehicles and physical running remain outside scope.",
+      "evidence": "r11-motion-validation.json; explicit nominal-contact report; independently reviewed native lower-cab decomposition and unchanged interval verifier"
+    },
+    {
+      "title": "R11 ideal 505 mm path with pivot play",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "The conservative ideal entry/exit yaw bound is 9.229774325°, within the ±9.5° movement allowance. The middle-axle geometric demand is 0.737402024 mm, within ±0.80 mm. This includes the bounded pivot-centre offsets but does not model actual wheel/rail forces, arbitrary flange-constrained sideplay, reverse curves, turnouts, pitch/roll or coupled vehicles.",
+      "evidence": "r11-track-kinematics.json; inherited R10 path calculation and new conservative allowances"
+    },
+    {
+      "title": "R11 retained finishing-reference clearance",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "All 42 visible glazing, handrail and lamp-iron references clear an oversized enclosure of the 20 moving printables and 72 new hardware references: 3,864 pairs, minimum lower bound 5.491588972 mm. The deliberately enlarged proof cover does not enlarge the physical permitted movement.",
+      "evidence": "r11-finish-clearance.json; exact final native captures"
+    },
+    {
+      "title": "R11 STL, STEP and geometry plates",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "All 184 assembly/print STLs pass. STEP contains 80 fitted solids; 11 geometry-only plates contain 90 fitted/coupon objects. Central_Roof and both cab frames retain failed raw STEP mass checks, with separate retained geometric qualification after exact current native and STEP-component identity. No production machine/support job is included.",
+      "evidence": "r11-mesh-validation.json; r11-step-validation.json; r11-plates-validation.json"
+    },
+    {
+      "title": "R11 generic slices and selected interfaces",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "Actual generic jobs cover all 18 changed/new parts: 14 FDM at 0.20 mm nozzle/0.08 mm layers and four resin parts at 0.03 mm layers. All 227 selected witnesses and 18 registrations pass; 25 figures were directly reviewed. Complete retained readback covers 2,700 original SLA PNGs and 1,507 FFF model layers. Some bridge recess and coupler-opening regions contain generic supports and need qualified removal/fit procedures.",
+      "evidence": "r11-slicing-validation.json; r11-slicing-features.json; r11-slicing-review.json"
+    },
+    {
+      "title": "R11 retained slicing history",
+      "stage": "Digital",
+      "status": "Qualified",
+      "detail": "The 74 unchanged printables retain exact accepted print STL bytes and were not resliced. Ten have direct R10 generic diagnostics; 64 retain earlier-history evidence only. This distinction remains explicit.",
+      "evidence": "r11-slicing-inheritance.json"
+    },
+    {
+      "title": "R11 declared-input cardan study",
+      "stage": "Digital",
+      "status": "Open",
+      "detail": "The full declared input box reaches an evaluated bogie-end angle of 15.543004° and a covering bound of 15.560519°, exceeding the earlier 15° target. Span with covering allowance is 37.217618–38.022061 mm. Actual joint angle/plunge/engagement/torque are unknown; the study does not independently vary pivot X displacement and is not an integrated motion or powered-drive certificate.",
+      "evidence": "r11-driveshaft-study.json; hardware evidence registers"
+    },
+    {
+      "title": "R11 production, physical fit and running",
+      "stage": "Physical",
+      "status": "Deferred",
+      "detail": "NOT RUN and owner-deferred: production Bambu Studio/PreForm preparation, material/support selection, printing, bearing/shaft fit, sleeve stack, NEM head/latch, structural behaviour, paired vehicles, real third-radius rolling and powered running. A matched metal gearbox remains unresolved.",
+      "evidence": "r11-release-status.json; assembly guide and candidate hardware schedule"
+    }
+  ],
+  "files": [
+    {
+      "id": "libfile_fde3_f-cebbeeae31788191ace3dfe696a440ef_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "Editable R11 FreeCAD master",
+      "name": "Class97302_Native_Modular_R11.FCStd",
+      "size": "46.5 MB",
+      "type": "FCSTD",
+      "description": "Authoritative native rolling-mechanism prototype: 92 printables, including 80 fitted parts. Physical and powered work remain unqualified.",
+      "sha256": "f5127bbf1cf3552da19a473d175651ca9b1655360e84e40cc35fa8e2f7fa275f",
+      "bytes": 46536628
+    },
+    {
+      "id": "libfile_fde3_f-cadfb45738c48191adcb0f55d28a597e_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 illustrated assembly guide — PDF",
+      "name": "Class97302_R11_Mechanism_Assembly_and_Editing_Guide.pdf",
+      "size": "0.8 MB",
+      "type": "PDF",
+      "description": "Reviewed assembly, hardware, native editing and print proposals, with actual model views and explicit digital/physical limits.",
+      "sha256": "a5e80f9ce49997b85893fa15bdb2e4151942fae1aee50cfc6526aeb2fbe89fc7",
+      "bytes": 839609
+    },
+    {
+      "id": "libfile_fde3_f-f1d817c1ce988191924d6574a95be73e_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 editable assembly guide — Word",
+      "name": "Class97302_R11_Mechanism_Assembly_and_Editing_Guide.docx",
+      "size": "13.6 MB",
+      "type": "DOCX",
+      "description": "Editable source of the reviewed R11 mechanism, assembly and editing guide.",
+      "sha256": "1812623a4e9566e5b4dee5b20a288d039b6c600d64aa8cc107da412404eb2ef1",
+      "bytes": 13555876
+    },
+    {
+      "id": "libfile_fde3_f-e2a4308a5ea4819190373419e454b55a_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 master, study and evidence",
+      "name": "Class97302_R11_01_Master_and_Study.zip",
+      "size": "226.9 MB",
+      "type": "ZIP",
+      "description": "Native master, fitted STEP, editable/PDF guide, sources, actual figures and validation records.",
+      "sha256": "31c8b20f7d202a11804d0cd18488f6f39e95f62f455cce43c4ff93a99d51e8d5",
+      "bytes": 226882327
+    },
+    {
+      "id": "libfile_fde3_f-a476db4cd1dc8191a405160a4e46a33e_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 individual print STLs",
+      "name": "Class97302_R11_02a_Print_STLs.zip",
+      "size": "282.3 MB",
+      "type": "ZIP",
+      "description": "All 92 individual print-coordinate STLs, including ten fit coupons and two optional unfitted ploughs.",
+      "sha256": "34847da626760201870710f33af943d301c0b0c66f774b68b0d82b53cb38275e",
+      "bytes": 282332369
+    },
+    {
+      "id": "libfile_fde3_f-b58a47b27cd481918b17017893a728c4_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 assembly and reference STLs",
+      "name": "Class97302_R11_02b_Assembly_and_Reference_STLs.zip",
+      "size": "284.4 MB",
+      "type": "ZIP",
+      "description": "Assembly-coordinate printables and separate non-printing hardware/finishing reference meshes.",
+      "sha256": "4a92580b5d54dbb95cb81eed70692d48f9f434880a50b003d42ee6a8b6e249c6",
+      "bytes": 284353122
+    },
+    {
+      "id": "libfile_fde3_f-b76c0173e91881918d8703d3c49914d7_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 geometry-only 3MF plates",
+      "name": "Class97302_R11_03_Geometry_3MF_Plates.zip",
+      "size": "211.3 MB",
+      "type": "ZIP",
+      "description": "The 90 fitted-part and coupon objects in arranged geometry plates. No machine profile, supports or production job.",
+      "sha256": "24c94bb0f607c61c7a7f6ce372f8071581b71ab393cbab1a49bdd2ea38d49849",
+      "bytes": 211270872
+    },
+    {
+      "id": "libfile_fde3_f-b1dc20f3d61081918f3829e8d3c84d6c_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 changed print parts",
+      "name": "Class97302_R11_04_Changed_Print_Parts.zip",
+      "size": "237.2 MB",
+      "type": "ZIP",
+      "description": "Convenience subset of the 18 revised/new printables: four resin sideframes and 14 FDM parts/coupons.",
+      "sha256": "45b41f567955fc25eb86d2c9e53c8e34a80bd97b8369a3d6e287ab304098437f",
+      "bytes": 237182612
+    },
+    {
+      "id": "libfile_fde3_f-3ddb32bddbe08191b9bd92a815ebe5b2_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 archive integrity record",
+      "name": "Class97302_R11_Package_Integrity.json",
+      "size": "1.0 MB",
+      "type": "JSON",
+      "description": "CRC and member-by-member SHA-256 verification for all five release archives.",
+      "sha256": "e9b602ef26d2cea7c08d571d6459896e4c7d779704cb04432bbb5f583864e12f",
+      "bytes": 959961
+    },
+    {
+      "id": "libfile_fde3_f-4e85e7b44d488191a326e8deaaf79c75_70bf8b2512dc8191ac3bdbde9b4d5fe7",
+      "title": "R11 delivery checksums",
+      "name": "Class97302_R11_Delivery_SHA256.txt",
+      "size": "0.0 MB",
+      "type": "TXT",
+      "description": "SHA-256 checksums for the native master, guides, archives and package-integrity record.",
+      "sha256": "836d0ca4e6db0d02c60700447e5c64b295b7ea5b5bf52022e5114092c4a53e5d",
+      "bytes": 989
+    }
+  ],
+  "records": [
+    {
+      "title": "Release scope and gates",
+      "href": "assets/r11-release-status.json"
+    },
+    {
+      "title": "Native save and display checks",
+      "href": "assets/r11-native-gui.json"
+    },
+    {
+      "title": "Native geometry, retention and edits",
+      "href": "assets/r11-native-validation.json"
+    },
+    {
+      "title": "Assembly interfaces and access",
+      "href": "assets/r11-interface-validation.json"
+    },
+    {
+      "title": "R11 movement domain (gzip download)",
+      "href": "assets/r11-motion-validation.json.gz"
+    },
+    {
+      "title": "Independent lower-cab motion proof review",
+      "href": "assets/r11-motion-continuation-review.json"
+    },
+    {
+      "title": "505 mm curve and pivot play",
+      "href": "assets/r11-track-kinematics.json"
+    },
+    {
+      "title": "Visible finishing-reference clearance",
+      "href": "assets/r11-finish-clearance.json"
+    },
+    {
+      "title": "Manufacturing meshes",
+      "href": "assets/r11-mesh-validation.json"
+    },
+    {
+      "title": "STEP qualification",
+      "href": "assets/r11-step-validation.json"
+    },
+    {
+      "title": "Geometry-only plates",
+      "href": "assets/r11-plates-validation.json"
+    },
+    {
+      "title": "Generic slicing diagnostics",
+      "href": "assets/r11-slicing-validation.json"
+    },
+    {
+      "title": "Targeted layer witnesses",
+      "href": "assets/r11-slicing-features.json"
+    },
+    {
+      "title": "Layer readback and visual review",
+      "href": "assets/r11-slicing-review.json"
+    },
+    {
+      "title": "Retained slicing scope",
+      "href": "assets/r11-slicing-inheritance.json"
+    },
+    {
+      "title": "Declared-input drive study",
+      "href": "assets/r11-driveshaft-study.json"
+    },
+    {
+      "title": "Guide content and page review",
+      "href": "assets/r11-document-review.json"
+    },
+    {
+      "title": "Hardware evidence register",
+      "href": "assets/r11-hardware-evidence.json"
+    },
+    {
+      "title": "Hardware and access addendum",
+      "href": "assets/r11-hardware-addendum.json"
+    },
+    {
+      "title": "Candidate hardware schedule",
+      "href": "assets/r11-hardware-schedule.json"
+    },
+    {
+      "title": "Saved delivery and checksums",
+      "href": "assets/r11-delivery-record.json"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/r11-assembled.png",
+      "title": "R11 complete assembly",
+      "subtitle": "Actual saved-model view",
+      "caption": "Actual R11 exported assembly. Nominal reference hardware is shown; old motor, cardan and flywheel placeholders are hidden. Physical fit and running remain NOT RUN."
+    },
+    {
+      "src": "assets/r11-bogie-assembled.png",
+      "title": "Removable bogie mechanism",
+      "subtitle": "Carrier, keeper, bolster and NEM arm",
+      "caption": "Actual R11 bogie and nominal hardware references. Bought/fabricated dimensions and unknown physical fits appear in the hardware schedule."
+    },
+    {
+      "src": "assets/r11-bogie-exploded.png",
+      "title": "Bogie assembly and access",
+      "subtitle": "Native exploded printed parts",
+      "caption": "Printed parts use their actual native exploded offsets; hardware references are hidden. Bridge and bolster remain partly nested and some far-side detail is occluded. This is a linked assembly study, not a fully separated dismantling drawing."
+    },
+    {
+      "src": "assets/r11-pivot.png",
+      "title": "Sleeved pivot and washer stack",
+      "subtitle": "Fixed sleeve; measured moving fit",
+      "caption": "Actual native pivot components with simplified M3 hardware references. Nominal radial freedom is 0.10 mm; total axial freedom is a measured 0.20 mm target."
+    },
+    {
+      "src": "assets/r11-coupler.png",
+      "title": "NEM socket and service access",
+      "subtitle": "Open rear bay and front key path",
+      "caption": "Actual open-ended NEM arm and fixing. The complete screw enters through the rear bay; only the 1.3 AF key passes through the empty socket. Actual head/latch and paired vehicles remain unqualified."
+    },
+    {
+      "src": "assets/r11-coupons.png",
+      "title": "R11 mechanism fit coupons",
+      "subtitle": "Four separate printable specimens",
+      "caption": "Split bearing pair, pivot-bore ladder and open NEM socket. The bearing pair needs measured 0.10 mm shims at both fixing ends. Physical print and fit trials are NOT RUN."
+    },
+    {
+      "src": "assets/r11-driveshaft.png",
+      "title": "Declared-input cardan study",
+      "subtitle": "Earlier 15° target exceeded",
+      "caption": "Joint-centre study at the declared motor/bogie input locations. Its full envelope exceeds 15°. It does not establish actual NWSL angle/plunge/torque capacity or independently vary R11 pivot X displacement."
+    }
+  ],
+  "references": [
+    {
+      "id": "R11_EZO_MR52ZZ",
+      "title": "EZO MR52ZZ bearing and abutment dimensions",
+      "type": "Manufacturer specification",
+      "date": "Checked 27 November 2026",
+      "author": "Sapporo Precision / EZO",
+      "url": "https://www.ezo-brg.co.jp/english/product/spec.php?eid=00077",
+      "licence": "Source website",
+      "licenceUrl": "https://www.ezo-brg.co.jp/english/",
+      "scope": "Published 2 × 5 × 2.5 mm bearing and 2.6 / 4.5 mm abutment datums.",
+      "limitation": "Does not establish the chosen axle tolerance, printed fit or physical running result.",
+      "status": "Used in R11"
+    },
+    {
+      "id": "R11_NEM362",
+      "title": "MOROP NEM 362 H0 coupling pocket",
+      "type": "Manufacturer specification",
+      "date": "2004 standard; checked 27 November 2026",
+      "author": "MOROP",
+      "url": "https://www.morop.eu/images/NEM_register/NEM_E/nem362_en_2004.pdf",
+      "licence": "Source website",
+      "licenceUrl": "https://www.morop.eu/",
+      "scope": "H0 throat ranges, open rear elastic latch and rail-to-upper-aperture datum.",
+      "limitation": "Does not certify the printed socket, selected head, fixed-bogie setback or coupled-vehicle behaviour.",
+      "status": "Used in R11"
+    },
+    {
+      "id": "R11_HARDWARE_AUDIT",
+      "title": "R11 selected hardware evidence register",
+      "type": "Design record",
+      "date": "27 November 2026",
+      "author": "BR 3d Models",
+      "url": "assets/r11-hardware-evidence.json",
+      "licence": "Project record",
+      "licenceUrl": "#files",
+      "scope": "Primary product references, published dimensions, candidate selections and explicitly unmeasured fit inputs.",
+      "limitation": "No purchase, supplier enquiry, physical fit or powered-run result.",
+      "status": "Used in R11"
+    }
+  ]
+}

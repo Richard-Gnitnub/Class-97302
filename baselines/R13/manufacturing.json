@@ -1,0 +1,146 @@
+{
+  "authority": [
+    "Manufacture/Print_and_fit_trials.md",
+    "Verification/R13_Release_Decision.json",
+    "Verification/R13_Pivot_Bridge_Hardware.json",
+    "Source/Manufacture/print_r13.py",
+    "Source/Manufacture/print_plate.py"
+  ],
+  "counts": {
+    "Resin_visible": 87,
+    "FDM_structural": 17,
+    "Fit_mechanism": 10,
+    "Fit_sill": 8,
+    "Fit_bonnet": 8,
+    "Fit_glazing": 5,
+    "PET_templates": 2
+  },
+  "brass_wire_references": [
+    "R13BonnetPinAPlusY",
+    "R13BonnetPinAMinusY",
+    "R13BonnetPinBPlusY",
+    "R13BonnetPinBMinusY"
+  ],
+  "assembled_compounds": [
+    "R12FaceEquipmentA",
+    "R12FaceEquipmentB"
+  ],
+  "historical_sample_exclusions": [
+    "Resin_M2_Coupon_Link",
+    "R07CouponFinal"
+  ],
+  "derived_exports": {
+    "Fit_bonnet/Lock_A_MinusY_Bonnet.stl": "R13BonnetA",
+    "Fit_bonnet/Lock_A_MinusY_Cab.stl": "R13RetainedCabA",
+    "Fit_bonnet/Lock_A_PlusY_Bonnet.stl": "R13BonnetA",
+    "Fit_bonnet/Lock_A_PlusY_Cab.stl": "R13RetainedCabA",
+    "Fit_bonnet/Lock_gauge_total_100um.stl": "R13 locator section",
+    "Fit_bonnet/Lock_gauge_total_200um.stl": "R13 locator section",
+    "Fit_bonnet/Lock_gauge_total_300um.stl": "R13 locator section",
+    "Fit_bonnet/Lock_tongue_2000x1400um.stl": "R13 locator section",
+    "Fit_glazing/Glazing_Seat_A_Driver_MinusY.stl": "R13RetainedCabA",
+    "Fit_glazing/Glazing_Seat_A_Front_Centre.stl": "R13RetainedCabA",
+    "Fit_glazing/PET_flat_gauge_100um.stl": "Candidate flat calibration dimensions",
+    "Fit_glazing/PET_flat_gauge_200um.stl": "Candidate flat calibration dimensions",
+    "Fit_glazing/PET_flat_gauge_300um.stl": "Candidate flat calibration dimensions",
+    "Fit_mechanism/R13_Mount_A_Right_Bridge.stl": "R11RevisedPivot_Bridge_A",
+    "Fit_mechanism/R13_Mount_A_Right_Chassis.stl": "Chassis_A_Final",
+    "Fit_sill/Registered_sill_A_MinusY.stl": "R13RetainedCabA + R13BonnetA",
+    "Fit_sill/Registered_sill_A_PlusY.stl": "R13RetainedCabA + R13BonnetA",
+    "Fit_sill/Registered_sill_B_MinusY.stl": "R13RetainedCabB + R13BonnetB",
+    "Fit_sill/Registered_sill_B_PlusY.stl": "R13RetainedCabB + R13BonnetB",
+    "Fit_sill/Sill_A_Bonnet.stl": "R13BonnetA",
+    "Fit_sill/Sill_A_Cab.stl": "R13RetainedCabA",
+    "Fit_sill/Sill_B_Bonnet.stl": "R13BonnetB",
+    "Fit_sill/Sill_B_Cab.stl": "R13RetainedCabB",
+    "PET_templates/Film_A_Front_Centre.stl": "R12_Finish_Glazing_A_Front_Centre",
+    "PET_templates/Film_A_MinusY_Driver.stl": "R12_Finish_Glazing_A_MinusY_Driver"
+  },
+  "pane_positions": [
+    "Front_Left",
+    "Front_Centre",
+    "Front_Right",
+    "MinusY_ForwardQuarter",
+    "MinusY_Driver",
+    "MinusY_Door",
+    "PlusY_ForwardQuarter",
+    "PlusY_Driver",
+    "PlusY_Door"
+  ],
+  "bambu": {
+    "version": "2.9.2.62",
+    "settings": {
+      "printer_settings_id": "Bambu Lab X1 Carbon 0.2 nozzle",
+      "print_settings_id": "0.08mm Standard @BBL X1C 0.2 nozzle",
+      "filament_settings_id": [
+        "Generic PLA @0.2 nozzle"
+      ],
+      "nozzle_diameter": [
+        "0.2"
+      ],
+      "layer_height": "0.08",
+      "wall_loops": "4",
+      "printable_area": [
+        "0x0",
+        "256x0",
+        "256x256",
+        "0x256"
+      ],
+      "printable_height": "250"
+    },
+    "plates": {
+      "R13_X1C_01_Interface_gauges.3mf": {
+        "supports": "0",
+        "items": {
+          "Fit_glazing/PET_flat_gauge_200um.stl": [
+            112,
+            128
+          ],
+          "Fit_bonnet/Lock_tongue_2000x1400um.stl": [
+            128,
+            128
+          ],
+          "Fit_bonnet/Lock_gauge_total_200um.stl": [
+            144,
+            128
+          ]
+        }
+      },
+      "R13_X1C_02_Bogie_carrier_and_keeper.3mf": {
+        "supports": "1",
+        "items": {
+          "FDM_structural/R11_Bogie_A_Carrier.stl": [
+            128,
+            135
+          ],
+          "FDM_structural/R11_Bogie_A_Bearing_Keeper.stl": [
+            128,
+            105
+          ]
+        }
+      },
+      "R13_X1C_03_Pivot_bridge_mount.3mf": {
+        "supports": "1",
+        "items": {
+          "Fit_mechanism/R13_Mount_A_Right_Chassis.stl": [
+            118,
+            128
+          ],
+          "Fit_mechanism/R13_Mount_A_Right_Bridge.stl": [
+            138,
+            128
+          ]
+        }
+      }
+    }
+  },
+  "bridge": {
+    "axis_x_mm": 74.3333333333335,
+    "axis_y_mm": 11.75,
+    "fixing_diameter_mm": 2.3,
+    "nut_trap_across_flats_mm": 4.2,
+    "nut_trap_open_working_depth_mm": 1.8,
+    "nut_boss_underside_z_mm": 15.4,
+    "mesh_readback_allowance_mm": 0.02
+  }
+}

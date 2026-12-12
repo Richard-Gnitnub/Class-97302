@@ -1,0 +1,150 @@
+{
+  "revision": "R11",
+  "date": "2026-11-27",
+  "status": "NOMINAL_ROLLING_PROTOTYPE_SCHEDULE",
+  "scope": "Both bogies. Existing R10 body and chassis fixings are retained. This is a dimensioned candidate schedule, not a purchase order or measured assembly bill.",
+  "hardware": [
+    {
+      "id": "wheelsets",
+      "quantity": 6,
+      "item": "Ultrascale 3 ft 7 in disc; OO Finescale; 2 mm axle option",
+      "source": "U1/U3/U4",
+      "qualification": "Candidate family. Measure wheel profile, back-to-back, boss, axle length/tolerance and insulation. Bearing installation requires controlled wheel/axle assembly."
+    },
+    {
+      "id": "bearings",
+      "quantity": 12,
+      "item": "EZO MR52ZZ, 2 × 5 × 2.5 mm",
+      "source": "B1",
+      "qualification": "Two per axle. Shaft sliding fit and printed outer-ring retention require trials."
+    },
+    {
+      "id": "outer_spacers",
+      "quantity": 8,
+      "item": "Fabricated metal, OD 2.6 / ID 2.1 / nominal length 1.45 mm",
+      "source": "B1 + native formula",
+      "qualification": "Trim to measured wheel, bearing and boss stack for total 0.40 mm outer-axle float."
+    },
+    {
+      "id": "middle_spacers",
+      "quantity": 4,
+      "item": "Fabricated metal, OD 2.6 / ID 2.1 / nominal length 0.85 mm",
+      "source": "B1 + native formula",
+      "qualification": "Trim to measured stack for total 1.60 mm middle-axle float."
+    },
+    {
+      "id": "pivot_sleeves",
+      "quantity": 2,
+      "item": "Albion BT4M brass tube, OD 4 / stock ID 3.1 mm; finish ID 3.2; nominal cut 5.45 mm",
+      "source": "F5 + native stack",
+      "qualification": "Measured fixed fit in bridge; no separate bridge-seat play admitted. Sleeve length sets the axial stack."
+    },
+    {
+      "id": "pivot_screws",
+      "quantity": 2,
+      "item": "M3 × 10 A2 button screw, Accu SSB-M3-10-A2",
+      "source": "F1",
+      "qualification": "Max head 5.7 mm diameter × 1.65 mm high. Nominal full-thread envelope only in CAD."
+    },
+    {
+      "id": "pivot_nuts",
+      "quantity": 2,
+      "item": "M3 full hex nut, Accu HPN-M3-A2",
+      "source": "F2",
+      "qualification": "Maximum 5.5 mm across flats and 2.4 mm high."
+    },
+    {
+      "id": "pivot_lower_washers",
+      "quantity": 2,
+      "item": "M3 ISO 7089 steel washer, Accu HPW-M3-V1-A2",
+      "source": "F3",
+      "qualification": "OD up to 7 mm; thickness 0.40–0.50 mm. Measure the actual stack."
+    },
+    {
+      "id": "pivot_thrust_washers",
+      "quantity": 2,
+      "item": "PTFE washer, Vital WA125-M3-PTFE-N, 3.2 × 7 × 0.5 mm",
+      "source": "F4",
+      "qualification": "Open bore to 4.2 mm. Inspect flatness and free movement after finishing."
+    },
+    {
+      "id": "keeper_screws",
+      "quantity": 4,
+      "item": "DIN 912 M2 × 8 cap screws",
+      "source": "M2 addendum",
+      "qualification": "Two per keeper; published max head 3.8 mm diameter × 2.0 mm high."
+    },
+    {
+      "id": "bolster_screws",
+      "quantity": 4,
+      "item": "DIN 912 M2 × 6 cap screws",
+      "source": "M2 addendum",
+      "qualification": "Two per bolster; same maximum head envelope. Hold nuts during initial engagement, then seat against pocket ceilings (0.20 mm take-up from neutral CAD pose)."
+    },
+    {
+      "id": "coupler_screws",
+      "quantity": 2,
+      "item": "M2 × 6 A2 button screw, Accu SSB-M2-6-A2",
+      "source": "M2 addendum",
+      "qualification": "One per arm. Max head 3.5 × 1.3 mm; 1.3 AF socket. Nominal complete length 7.30 mm."
+    },
+    {
+      "id": "m2_nuts",
+      "quantity": 10,
+      "item": "DIN 934 M2 full hex nuts",
+      "source": "M2 addendum",
+      "qualification": "Maximum 4.0 mm across flats × 1.6 mm high. Inspect seating and engagement in printed pockets; bolster pockets prevent rotation but remain open below."
+    },
+    {
+      "id": "coupler_heads",
+      "quantity": 2,
+      "item": "Kadee #19 NEM 362 head candidate",
+      "source": "K3/K4",
+      "qualification": "Actual head/latch not fully modelled. Check pocket fit, height, retention and paired-vehicle clearance. Other compatible NEM heads remain possible."
+    }
+  ],
+  "future_power_candidates": [
+    {
+      "item": "Micromotor.eu 1630D",
+      "quantity": 1,
+      "source": "M1",
+      "status": "Candidate only; not fitted or exported as an R11 powered assembly."
+    },
+    {
+      "item": "NWSL 482-6 coupling packs",
+      "quantity": 2,
+      "source": "C1/C3",
+      "status": "Candidate mating family for two motor ends and two bogie inputs. Actual angular capacity, plunge, dimensions and torque remain unverified."
+    },
+    {
+      "item": "Matched metal reduction gear set",
+      "quantity": null,
+      "source": "G1/G2/G3",
+      "status": "Unresolved. A module/bore match alone does not establish a worm-wheel pair. No printed gearing added."
+    }
+  ],
+  "open_measurements": [
+    "Wheel tyre/flange/boss profile and insulation",
+    "Actual back-to-back and axle length",
+    "Axle journal tolerance and MR52 sliding fit",
+    "Printed bearing seats and shoulders",
+    "Measured spacer lengths/end float",
+    "Fixed sleeve fit and finished pivot stack",
+    "Printed NEM dimensions, actual latch and head",
+    "Full coupling joint dimensions and rated angle/plunge",
+    "Matched metal gears and gearbox package"
+  ],
+  "coupon_test_equipment": [
+    {
+      "item": "Measured metal shims for both bearing-coupon fixing ends",
+      "quantity": 2,
+      "thickness_mm": 0.1,
+      "scope": "Test fixture only. Preserve the coupon split gap; the coupons omit the keeper’s integrated hard stops."
+    }
+  ],
+  "physical_status": "NOT RUN — owner-deferred",
+  "source_registers": [
+    "source_inputs/hardware_research/R11_Hardware_Evidence_Audit.json",
+    "source_inputs/hardware_research_addendum/R11_Hardware_Interface_Addendum.json"
+  ]
+}

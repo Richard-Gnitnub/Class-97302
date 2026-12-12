@@ -1,0 +1,752 @@
+{
+  "schema": "br3d.r11.hardware-evidence-audit.v1",
+  "as_of_date": "2026-11-27",
+  "scope": "Primary-source hardware selection research for Super Slug97302 R11; no CAD edits, no purchases, no printer access, no supplier contact",
+  "recommendation": "Proceed with a serviceable rolling carrier/pivot prototype using the2 mm Ultrascale/MR52ZZ basis and documented fastener stack. Keep exact running wheel profile, axle fit, powered gearset, cup envelope and physical curve running explicitly open.",
+  "studies": [
+    {
+      "filename": "OO_Diesel_Drivetrain_Study.pdf",
+      "path": "/workspace/scratch/c5ee68f4a536/r11_sources/OO_Diesel_Drivetrain_Study.pdf",
+      "sha256": "ad04b32ccf4ef885e4c9eadad97c8e99c3eb927bcad1c89c103eb1ee320d59fb",
+      "read": "All extracted text read; selected reference figures directly viewed",
+      "status": "Development study; recommendations are not supplier dimensions"
+    },
+    {
+      "filename": "Class_37_Parametric_Bogie_Guide_P02.pdf",
+      "path": "/workspace/scratch/c5ee68f4a536/r11_sources/Class_37_Parametric_Bogie_Guide_P02.pdf",
+      "sha256": "1c442dfdf0f4d231785340ebffdea1ff5a108a95e5a52868565467e26e241506",
+      "read": "All extracted text read; selected reference figures directly viewed",
+      "status": "Development study; recommendations are not supplier dimensions"
+    }
+  ],
+  "retained_project_requirements": {
+    "scale": 76.2,
+    "minimum_curve_radius_mm": 505,
+    "outer_axle_span_mm": 54,
+    "proposed_subdivision_mm": [
+      27,
+      27
+    ],
+    "bogie_centres_mm": 148.6667,
+    "middle_axle_sideplay_candidate_each_way_mm": 0.8,
+    "outer_axle_sideplay_candidate_each_way_mm": 0.2,
+    "motor_tray_M2_grid_mm": [
+      40,
+      20
+    ],
+    "shaft_z_mm": 24,
+    "coupling_centre_x_mm": [
+      -25,
+      25
+    ],
+    "note": "Project inputs, not newly proven supplier geometry or physical running results"
+  },
+  "components": {
+    "running_wheels": {
+      "candidate": "Ultrascale 3 ft 7 in disc diesel, OO Finescale, 2.0 mm axle option",
+      "quantity_for_two_bogies": 6,
+      "quantity_unit": "axle sets; confirm supplied assembly contents with manufacturer",
+      "status": "SELECTED PROCUREMENT BASIS; RUNNING PROFILE AND AXLE ASSEMBLY NOT FROZEN",
+      "published": {
+        "prototype_diameter_name_ft_in": [
+          3,
+          7
+        ],
+        "listed_usage": "Class37 excluding37/9",
+        "axle_options_mm": [
+          2.0,
+          3.0,
+          3.175
+        ],
+        "axle_option_3_175_is_published_as": "1/8 in",
+        "running_tyre_material": "nickel silver",
+        "gauge_option": "OO Finescale"
+      },
+      "derived": {
+        "scale_nominal_diameter_mm": 14.333333333333334,
+        "basis": "43 prototype inches divided by76.2; not a published actual tread measurement"
+      },
+      "unknown": [
+        "Actual tread diameter and tolerance",
+        "Flange diameter, depth, width and root radius",
+        "Tread width/profile",
+        "Wheel back-to-back and tolerance",
+        "Boss diameter and inward/outward projections",
+        "Axle total length, ends, journal and wheel-seat tolerances",
+        "Wheel insulation and pickup surface",
+        "Assembly contents and order specification"
+      ],
+      "availability": {
+        "observed_on": "2026-11-27",
+        "state": "Made to order",
+        "lead_time": "About3months on manufacturer homepage",
+        "price_gbp_per_axle_as_displayed": 5.46,
+        "stock_count": null
+      },
+      "sources": [
+        "U1",
+        "U2",
+        "U3",
+        "U4"
+      ],
+      "design_limits": [
+        "2.38 mm is not offered on the reviewed loose-wheel page.",
+        "22.4 mm axle length,14.5 mm B2B and0.5 mm boss reserve are design inputs, not verified dimensions.",
+        "Specific Bachmann conversion-pack enclosed metal wheel backs do not establish the loose-wheel design."
+      ]
+    },
+    "ball_bearings": {
+      "candidate": "EZO MR52ZZ",
+      "quantity_for_two_bogies": 12,
+      "status": "SELECTED NOMINAL ENVELOPE; AXLE FIT NOT QUALIFIED",
+      "published_mm": {
+        "bore": 2,
+        "od": 5,
+        "width": 2.5,
+        "shaft_abutment_da_min": 2.6,
+        "shaft_abutment_da_max": 2.6,
+        "housing_abutment_Da_min": 4.5,
+        "housing_abutment_Da_max": 4.5,
+        "corner_fillet_max": 0.1
+      },
+      "availability": {
+        "observed_on": "2026-11-27",
+        "state": "Wych stock indicator shown; quantity unspecified",
+        "price_gbp_each_ex_vat": 4.07,
+        "price_gbp_each_inc_vat_displayed": 4.88,
+        "ten_to_nineteen_each_ex_vat": 3.17
+      },
+      "sources": [
+        "B1",
+        "B2"
+      ],
+      "design_limits": [
+        "The bearing internal clearance does not supply±0.8 mm axle translation.",
+        "If the axle slides through the inner ring, the actual axle diameter/straightness and bore fit require measurement and a physical running test.",
+        "A5.10 mm printed pocket is a project fit allowance, not manufacturer recommended fit.",
+        "Keep the retainer clear of rotating ring/shield surfaces.",
+        "683ZZ is3×7×3 mm and belongs to the3 mm axle alternative, not the2 mm choice."
+      ]
+    },
+    "bronze_bearing_alternative": {
+      "candidate": "Oilite AM0205-3 / supplier SKU AM.0205-3.PL",
+      "status": "DOCUMENTED SLIDING-BUSH ALTERNATIVE; NOT DROP-IN QUALIFIED",
+      "published_mm": {
+        "nominal_bore": 2,
+        "nominal_od": 5,
+        "nominal_length": 3,
+        "free_bore_min": 2.002,
+        "free_bore_max": 2.012,
+        "od_min": 5.019,
+        "od_max": 5.031,
+        "length_min": 2.93,
+        "length_max": 3.07,
+        "recommended_housing_min": 5,
+        "recommended_housing_max": 5.012,
+        "recommended_shaft_min": 1.984,
+        "recommended_shaft_max": 1.994,
+        "fitted_bore_min": 2,
+        "fitted_bore_max": 2.01
+      },
+      "availability": {
+        "observed_on": "2026-11-27",
+        "state": "In stock",
+        "price_gbp_each_ex_vat": 0.85,
+        "price_gbp_each_inc_vat": 1.02,
+        "ten_plus_each_ex_vat": 0.47
+      },
+      "sources": [
+        "B3"
+      ],
+      "design_limits": [
+        "3 mm length requires carrier accommodation.",
+        "Nominal2 mm Ultrascale axle is not proven to meet1.984–1.994 mm recommended shaft range.",
+        "Captive clearance-fit mounting in a printed5.10 mm seat differs from the specified press-fit housing."
+      ],
+      "shorter_alternative": {
+        "product": "HAWC SELFOIL A-2-5-2",
+        "nominal_mm": [
+          2,
+          5,
+          2
+        ],
+        "source": "B4",
+        "status": "Listed; fit tolerances and individual stock not verified"
+      }
+    },
+    "motor": {
+      "candidate": "Micromotor.eu1630D; do not confuse with NWSL1630D-9",
+      "quantity": 1,
+      "status": "SELECTED MOTOR ENVELOPE / PROCUREMENT CANDIDATE; NOT POWER-TRAIN QUALIFIED",
+      "published_mm": {
+        "body_diameter": 16,
+        "body_length": 30,
+        "body_length_tolerance_plus_minus": 0.2,
+        "shaft_diameter": 1.5,
+        "front_projection": 8.5,
+        "rear_projection": 8,
+        "projection_tolerance_plus_minus": 0.2,
+        "front_register_diameter": 5.8,
+        "front_register_projection": 0.5,
+        "front_holes": "2×M2 on10 mm centres"
+      },
+      "published_electrical": {
+        "voltage_V": 12,
+        "no_load_speed_rpm": 15000,
+        "rated_speed_rpm": 13500,
+        "stall_current_A": 2
+      },
+      "availability": {
+        "observed_on": "2026-11-27",
+        "supplier": "Peters Spares",
+        "state": "4in stock",
+        "price_gbp": 27.99
+      },
+      "sources": [
+        "M1",
+        "M2"
+      ],
+      "design_limits": [
+        "40×20 mm M2 grid is the removable tray interface, not the motor flange.",
+        "Motor body fit does not establish cup/flywheel fit.",
+        "Flywheels are deferred by the R11 integration owner following a reported clash of the previous reference envelopes; this research does not select replacement flywheels.",
+        "Published data sheet marks dimensions as references subject to manufacturer changes.",
+        "Duty, load speed, decoder/current and thermal verification remain open."
+      ]
+    },
+    "drive_couplings": {
+      "candidate": "NWSL482-6, two packs, with2 mm intermediate shafting",
+      "status": "COHERENT FAMILY CANDIDATE; CUP ENVELOPE AND MOTION NOT FROZEN",
+      "published_mm": {
+        "ball_diameter": 3.175,
+        "ball_diameter_original": "1/8 in",
+        "cup_bores_in_each_pack": [
+          1.5,
+          2,
+          2,
+          2.4
+        ],
+        "horned_ball_bore": 2,
+        "stated_minimum_length": 14
+      },
+      "availability": {
+        "observed_on": "2026-11-27",
+        "state": "Available/InStock in exact product markup; quantity not published",
+        "price_usd_per_pack": 4.95
+      },
+      "sources": [
+        "C1",
+        "C3"
+      ],
+      "unknown": [
+        "Cup outside diameter and length",
+        "Ball centre to shaft-end datum",
+        "Socket depth and slot geometry",
+        "Permitted plunge and minimum engagement",
+        "Articulation/torque/speed rating",
+        "Intermediate shaft material, length and retention"
+      ],
+      "study_correction": "492-6 uses4.7625 mm balls and2 mm cups. Reviewed NWSL table does not establish a1.5 mm cup in that large-ball family. Do not combine482/487/489/492/493 solely by shaft bore.",
+      "design_limits": [
+        "Two482-6 packs supply two1.5 mm motor cups and at least two2 mm bogie-input cups with matching3.175 mm balls.",
+        "This corrects family compatibility only; it does not qualify the installed mechanism or retainedØ5 mm coupling envelope.",
+        "15degrees articulation and2 mm axial adjustment in the study are test proposals, not manufacturer ratings."
+      ]
+    },
+    "metal_worm_drive": {
+      "status": "UNRESOLVED MATCHED PAIR; NO POWERED-ASSEMBLY CLAIM",
+      "useful_candidate": {
+        "part": "NWSL50500-6",
+        "published": {
+          "module": 0.4,
+          "material": "steel",
+          "hand": "RH",
+          "bore_mm": 2,
+          "od_mm": 6,
+          "length_in": 0.355,
+          "length_mm_derived": 9.017
+        },
+        "price_usd": 9.95,
+        "source": "G1"
+      },
+      "not_a_proven_mate": {
+        "part": "NWSL2437-6",
+        "published": {
+          "module": 0.4,
+          "teeth": 21,
+          "od_mm": 9.17,
+          "face_mm": 2.5,
+          "bore_mm": 2,
+          "material": "brass",
+          "type": "reverse worm gear"
+        },
+        "source": "G2",
+        "reason": "No pairing/hand/lead confirmation with50500-6; do not combine merely by module and bore."
+      },
+      "reviewed_exclusions": [
+        "Ultrascale reviewed0.4module worm is nylon, not a metal worm.",
+        "HPC Europe published0.4module family uses a25 mm long,9.8 mm OD,4 mm-bore worm; listed28T bronze wheel has3 mm bore and10.1 mm centres. This is not the proposed compact2 mm/8 mm-centre interface."
+      ],
+      "sources": [
+        "U6",
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "minimum_needed": [
+        "Matched worm/wheel manufacturer part numbers and confirmation",
+        "Module/pressure angle/hand/starts/teeth",
+        "Working centre distance and backlash",
+        "Bores/tolerances/hubs/face widths/ODs",
+        "Axle gear and idler retention and allowable sideplay",
+        "Worm thrust path and lubrication",
+        "Load/speed ratio selection and physical running"
+      ]
+    },
+    "working_coupler": {
+      "candidate": "Kadee#19 NEM362 long knuckle; two ends",
+      "status": "WORKING COUPLER CANDIDATE; ACTUAL FIT AND STOCK-COMPATIBILITY NOT PROVEN",
+      "published": {
+        "material": "Metal knuckle and plastic swallowtail shank",
+        "pack": "2pairs; pockets not included",
+        "manufacturer_current_shank_length_mm": 10.67,
+        "knuckle_centre_above_rail_mm": 9.9
+      },
+      "availability": {
+        "observed_on": "2026-11-27",
+        "supplier": "DCC Train Automation",
+        "state": "10packs in stock as displayed",
+        "price_gbp_pack_inc_vat": 13
+      },
+      "sources": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5"
+      ],
+      "source_conflicts": [
+        "Kadee current product10.67 mm; Kadee diagram10.61 mm; retail title10.76 mm. Treat as approximately10.7 mm pending measurement.",
+        "Some product text prints0.08 mm beside0.031 in trip-pin height; these are inconsistent. The sheet also gives0.8 mm. Use manufacturer gauge/measurement, not0.08 mm."
+      ],
+      "nem362_pocket_mm": {
+        "aperture_width_a": [
+          3.1,
+          3.2
+        ],
+        "aperture_height_b": [
+          1.7,
+          1.75
+        ],
+        "open_ended_pocket_length_f": [
+          7.0,
+          7.1
+        ],
+        "rail_to_upper_aperture_surface_n": [
+          8.3,
+          8.7
+        ],
+        "close_coupling_front_face_to_buffer_plane_e": [
+          7.0,
+          7.5
+        ]
+      },
+      "design_limits": [
+        "NEM362 datum n is located as drawn; do not substitute pocket centreline.",
+        "Pocket f is its longitudinal open-ended length, not a blind-hole depth. The elastic shank tabs need rear clearance to open and latch behind the rear inner edges; exact Kadee tab/deflection geometry is not published in this standard.",
+        "e setback is binding for a close-coupling mechanism; other mount types require suitable operating spacing.",
+        "Use a gauge and test paired vehicles through505 mm curves, transitions, reverse curves and compression.",
+        "User rolling-stock coupling type is not yet confirmed."
+      ]
+    },
+    "pivot_fasteners": {
+      "status": "SELECTED PUBLISHED HARDWARE ENVELOPES; ASSEMBLED STACK AND PRINTED PART STRENGTH UNTESTED",
+      "screw": {
+        "part": "Accu SSB-M3-10-A2",
+        "standard": "ISO7380-1",
+        "material": "A2stainless",
+        "length_under_head_mm": 10,
+        "thread_pitch_mm": 0.5,
+        "head_diameter_mm": [
+          5.4,
+          5.7
+        ],
+        "head_height_mm": [
+          1.4,
+          1.65
+        ],
+        "hex_socket_mm": 2,
+        "source": "F1"
+      },
+      "nut": {
+        "part": "Accu HPN-M3-A2",
+        "standard": "DIN934",
+        "across_flats_mm": [
+          5.32,
+          5.5
+        ],
+        "thickness_mm": [
+          2.15,
+          2.4
+        ],
+        "thread_pitch_mm": 0.5,
+        "source": "F2"
+      },
+      "bottom_washer": {
+        "part": "Accu HPW-M3-V1-A2",
+        "standard": "ISO7089",
+        "id_mm": [
+          3.2,
+          3.38
+        ],
+        "od_mm": [
+          6.64,
+          7
+        ],
+        "thickness_mm": [
+          0.4,
+          0.5
+        ],
+        "source": "F3"
+      },
+      "ptfe_washer_blank": {
+        "part": "Vital Parts WA125-M3-PTFE-N",
+        "standard_as_listed": "DIN125A",
+        "id_mm": 3.2,
+        "od_mm": 7,
+        "thickness_mm": 0.5,
+        "availability": "Listed In Stock, up to4960 units on reviewed page",
+        "price_gbp_each_inc_vat": 0.12,
+        "source": "F4",
+        "required_design_change": "If washer surrounds4 mm sleeve, enlarge its3.2 mm hole to the chosen clearance or specify custom washer; unchanged stock part does not fit."
+      },
+      "sleeve_stock": {
+        "part": "Albion Alloys BT4M",
+        "published_od_mm": 4,
+        "published_id_mm": 3.1,
+        "stock_length_mm": 305,
+        "pack_pieces": 3,
+        "supplier": "Wonderland Models",
+        "availability": "Listed next-working-day delivery; quantity unspecified",
+        "price_gbp_pack": 5.5,
+        "source": "F5"
+      },
+      "project_only_dimensions": {
+        "finished_sleeve_id_mm": 3.2,
+        "sleeve_cut_length_mm": 5.45,
+        "intended_total_axial_float_mm": 0.2
+      },
+      "design_limits": [
+        "Sleeve finished length is set by measured assembled washers/bolster/clearances, not a catalogue part.",
+        "Stock washer thickness tolerances can alter intended0.2 mm float.",
+        "Clamp through sleeve and metal stack; validate actual keeper clearance and rotation.",
+        "No screw torque, printed strength or wear qualification is claimed."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "U1",
+      "title": "Ultrascale 3 ft 7 in disc diesel wheel",
+      "url": "https://ultrascale.co.uk/37-disc-diesel/",
+      "web_ref": "turn632730736view0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/ultrascale_3ft7_disc.html",
+      "sha256": "1eba12dc0a744d259796cd75701941944504b3c2cc439975562b7c8ac36e3942",
+      "bytes": 44030
+    },
+    {
+      "id": "U2",
+      "title": "Ultrascale current lead time",
+      "url": "https://ultrascale.co.uk/",
+      "web_ref": "turn781586239view2",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/ultrascale_home.html",
+      "sha256": "ea72da42cc9d2c464afcbd7aacc54d5fa7f9c5a91b3a4fc8b8a47e05135e65b0",
+      "bytes": 56671
+    },
+    {
+      "id": "U3",
+      "title": "Ultrascale 2 mm inside-bearing axle",
+      "url": "https://ultrascale.co.uk/2-0mm-dia-plain-end-axles-for-inside-bearing/",
+      "web_ref": "turn411043558view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "U4",
+      "title": "Ultrascale axle length qualification",
+      "url": "https://ultrascale.co.uk/bogie-and-tender-axles/",
+      "web_ref": "turn504434583view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "U5",
+      "title": "Ultrascale Bachmann Class 37 conversion instructions",
+      "url": "https://ultrascale.co.uk/wp-content/uploads/2025/10/Bachmann_class_37_6_axle_drive.pdf",
+      "web_ref": "turn815924276view0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/ultrascale_class37_conversion.pdf",
+      "issue": "002-090104",
+      "directly_viewed_page_png": "primary_sources/ultrascale_class37_conversion_page1.png",
+      "sha256": "555d620518110dfd03acff89eec3ad67a7ee942a605d6420c2b43671c7a8b2b6",
+      "bytes": 230605,
+      "viewed_png_sha256": "d200981f0c85236318b4b0410b54a94e9e3b7dfa3ad4fa8d487d3734dc893148"
+    },
+    {
+      "id": "U6",
+      "title": "Ultrascale gears and gearsets",
+      "url": "https://ultrascale.co.uk/gears-and-gear-sets/",
+      "web_ref": "turn754203654view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "B1",
+      "title": "EZO MR52ZZ manufacturer specification",
+      "url": "https://www.ezo-brg.co.jp/english/product/spec.php?eid=00077",
+      "web_ref": "turn656433621view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/ezo_mr52zz.html",
+      "sha256": "e7cbcb364106c2a17c38779980bcd733dced185d256951be9059a92d3bd4537f",
+      "bytes": 17879
+    },
+    {
+      "id": "B2",
+      "title": "Wych MR52ZZ supplier listing",
+      "url": "https://www.wychbearings.co.uk/mr52zz_ezo_miniature_bearing_shielded.html",
+      "web_ref": "turn539954940view2",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/wych_mr52zz.html",
+      "stock_readback": "Availability image in exact page is status-instock.gif; downloaded and directly viewed as green tick. No quantity given.",
+      "sha256": "1a62c8b735114035ff13ddb409312e1f8631eb6da69ddea89a5178cddeebc29d",
+      "bytes": 50568
+    },
+    {
+      "id": "B3",
+      "title": "Simply Bearings AM0205-3 Oilite bush",
+      "url": "https://www.simplybearings.co.uk/products/am-0205-3-pl",
+      "web_ref": "turn539954940view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/simply_am0205_3.html",
+      "stock_readback": "Product page says In stock and matching product JSON-LD says InStock. Generic hidden Sold out label is also present in template.",
+      "sha256": "25842cd19176f5bca70fe1dee7e18beeaece3d2868b64354411599462f6913a0",
+      "bytes": 761442
+    },
+    {
+      "id": "B4",
+      "title": "HAWC SELFOIL plain bushes",
+      "url": "https://hawcbearings.co.uk/product/plain-selfoil-bush-bronze-oil-impregnated/",
+      "web_ref": "turn661036773view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "B5",
+      "title": "EZO 683ZZ manufacturer specification",
+      "url": "https://www.ezo-brg.co.jp/english/product/spec.php?eid=00191&unit=mm",
+      "web_ref": "turn884267985search2",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "M1",
+      "title": "Micromotor.eu motor data and dimensions",
+      "url": "https://micromotor.eu/.cm4all/uproc.php/0/Lists/Motor%20Data%20and%20Dimensions.pdf?_=19c5376fd65&cdp=a",
+      "web_ref": "turn754203654view2",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/micromotor_motor_data_dimensions.pdf",
+      "directly_viewed_page_png": "primary_sources/micromotor_motor_data_dimensions_page4.png",
+      "sha256": "8a7df4c480fcc4b7442475f556ae42fae689a95a244a35a2d68ccb70926d6c35",
+      "bytes": 426520,
+      "viewed_png_sha256": "97d85fc6f92486a664e382cd532ba3c6d497bd60fe66ae0b5fd1f6236605c5bd"
+    },
+    {
+      "id": "M2",
+      "title": "Peters Spares Micromotor.eu 1630D listing",
+      "url": "https://www.petersspares.com/p/micromotoreu-1630d-coreless-motor-16mm-x-30mm-double-shaft-1-12v",
+      "web_ref": "turn548287134view4",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/peters_1630d.html",
+      "stock_readback": "Exact product JSON-LD InStock, inventoryLevel=4, price=27.99 GBP.",
+      "sha256": "a2e2e375f20fafc8c53e745dc95ad3b06d981c13a34923058dd43e6bc12358b3",
+      "bytes": 459146
+    },
+    {
+      "id": "C1",
+      "title": "NWSL 482-6 mixed-bore 1/8 in ball coupling set",
+      "url": "https://nwsl.com/collections/shaft-couplings-driveline-universals/products/driveline-universal-connector-2-4mm-shaft-1-socket-2-0mm-shaft-2-sockets-1-5mm-1-socket",
+      "web_ref": "turn483049689view0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/nwsl_482_6.html",
+      "stock_readback": "Exact product SKU482-6 variant available=true and product itemprop availability=InStock; quantity not published.",
+      "sha256": "aa52c72ad05cbd05f309846c67e6d035ea2101ca43e0c4c7488bec5600a73cae",
+      "bytes": 230686
+    },
+    {
+      "id": "C2",
+      "title": "NWSL 492-6 integral coupling",
+      "url": "https://nwsl.com/collections/shaft-couplings-driveline-universals/products/driveline-universal-connector-2-0mm-shaft-4-sockets-2",
+      "web_ref": "turn656433621view4",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "C3",
+      "title": "NWSL manufacturer coupling table",
+      "url": "https://cdn.shopify.com/s/files/1/0250/4032/2669/files/Power_Drive_2.pdf?263=",
+      "web_ref": "turn483049689view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "local_file": "primary_sources/nwsl_power_drive_2_2016.pdf",
+      "issue": "2016-01-01",
+      "directly_viewed_page_png": "primary_sources/nwsl_power_drive_2_2016_page3.png",
+      "sha256": "4aefaa852f5b7ddda87d63c33df9bf635a926aafe5666f6a6db721a5c7537f24",
+      "bytes": 1594688,
+      "viewed_png_sha256": "99b75ac73c506bc68bffa366a3e4c2c029266843aa5cfe2b7c01615e2eb0edc6"
+    },
+    {
+      "id": "G1",
+      "title": "NWSL 50500-6 steel worm",
+      "url": "https://nwsl.com/collections/gears-and-gearboxes/products/worm-steel-rh-0-4mod-2-0mm-bore-x-6mm-od-x-0-355-l",
+      "web_ref": "turn653902263view1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "G2",
+      "title": "NWSL 2437-6 reverse worm gear",
+      "url": "https://nwsl.com/products/mod-0-4-21t-rwg-brass-2-0mm-bore-2-5mm-face",
+      "web_ref": "turn925646909search3",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "G3",
+      "title": "HPC Europe module0.4 worm pair drawing",
+      "url": "https://shop.hpceurope.com/pdf/frPDFauto/M0.4.pdf",
+      "web_ref": "turn653902263view0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "issue": "2025 catalogue; pages174–175"
+    },
+    {
+      "id": "K1",
+      "title": "MOROP NEM362 original German drawing",
+      "url": "https://www.morop.eu/downloads/nem/de/nem362_d.pdf",
+      "web_ref": "turn884267985search4",
+      "reviewed_on": "2026-11-27",
+      "authority": "standards_body_primary",
+      "local_file": "primary_sources/morop_nem362_2004.pdf",
+      "issue": "2004",
+      "directly_viewed_page_png": "primary_sources/morop_nem362_2004_page1.png",
+      "sha256": "5c2aeabfed66e0c1b6e9b5ec387784a48d98ff0d1c47103aff058655ef23d2cb",
+      "bytes": 29624,
+      "viewed_png_sha256": "9074dc4628a09843460410ec4a81e8a0458a9b12ffdcf184763c4e6923d39902"
+    },
+    {
+      "id": "K2",
+      "title": "MOROP NEM362 English translation",
+      "url": "https://www.morop.eu/images/NEM_register/NEM_E/nem362_en_2004.pdf",
+      "web_ref": "turn925646909search6",
+      "reviewed_on": "2026-11-27",
+      "authority": "standards_body_primary",
+      "issue": "2004 first English edition"
+    },
+    {
+      "id": "K3",
+      "title": "Kadee #19 current product",
+      "url": "https://kadee.com/19-ho-scale-nem-362-european-style-couplers-long-10-67mm-420-inch-2764",
+      "web_ref": "turn541527834search0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "K4",
+      "title": "Kadee NEM362 installation sheet",
+      "url": "https://www.kadee.com/media/documents/NEM-362.pdf",
+      "web_ref": "turn884267985view0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary",
+      "issue": "2025",
+      "local_download": "403; web retrieval readable; no direct pixel review claimed"
+    },
+    {
+      "id": "K5",
+      "title": "DCC Train Automation Kadee #19 listing",
+      "url": "https://www.dcctrainautomation.co.uk/kadee-19-long-nem362-european-coupler-long-1076mm-2pr.html",
+      "web_ref": "turn661036773view3",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "F1",
+      "title": "Accu A2 M3x10 button screw",
+      "url": "https://www.accu.co.uk/socket-button-screws/8103-SSB-M3-10-A2",
+      "web_ref": "turn178642043search0",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "F2",
+      "title": "Accu A2 M3 full hex nut",
+      "url": "https://www.accu.co.uk/hexagon-nuts/7888-HPN-M3-A2",
+      "web_ref": "turn374925691search2",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "F3",
+      "title": "Accu ISO7089 M3 washer",
+      "url": "https://www.accu.co.uk/metric-flat-washers/415470-HPW-M3-V1-A2",
+      "web_ref": "turn374925691search4",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "F4",
+      "title": "Vital Parts M3 PTFE washer",
+      "url": "https://www.vital-parts.co.uk/ptfe-washers/28951-wa125-m3-ptfe-n",
+      "web_ref": "turn178642043search1",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    },
+    {
+      "id": "F5",
+      "title": "Albion BT4M brass tube supplier listing",
+      "url": "https://www.wonderlandmodels.com/albion-alloys-brass-tube-4mm/",
+      "web_ref": "turn178642043search6",
+      "reviewed_on": "2026-11-27",
+      "authority": "manufacturer_or_supplier_primary"
+    }
+  ],
+  "minimum_to_freeze_rolling_prototype": [
+    "Confirm exact Ultrascale order: sixOO Finescale Class37-pattern3ft7in disc axle sets on2 mm plain-ended axles, assembly contents, insulation and wheel-back pickup area.",
+    "Obtain a dimensioned drawing or measure at least one exact production wheelset: tread/flange envelope, back-to-back, widths, boss envelope, total axle length, wheel-seat and journal diameters/tolerances, runout.",
+    "Choose and physically prove axle translation: sliding through a verified inner-ring/plain-bush fit, or a separately engineered floating bearing carrier. Do not treat ball-bearing internal clearance as±0.8 mm travel.",
+    "Print and measure bearing-pocket/keeper coupons with the actual process; test rotation and full axial movement while captured.",
+    "Measure pivot hardware stack; finish sleeve/washer bores and sleeve length to give intentional free float without clamping the bogie.",
+    "Check suspension or equalisation/vertical float strategy, wheel contact on imperfect track, pickups/insulation and retainers before claiming an electrically usable running chassis.",
+    "Fit the selected working coupler and gauge it; perform actual rolling, pushing, pulling and transition tests on505 mm curves with representative vehicles."
+  ],
+  "no_physical_claims": [
+    "Hardware not purchased",
+    "No sample dimensional inspection",
+    "No powered running test",
+    "No real505 mm curve test",
+    "No printed seat/coupon fit test",
+    "No traction/thermal/electrical qualification"
+  ],
+  "local_evidence_note": "Public PDFs/HTML retained for source checking. Manufacturer drawings remain their respective copyrighted documents; no newly granted reuse licence is implied.",
+  "download_inventory": "primary_sources/download_records.json"
+}
