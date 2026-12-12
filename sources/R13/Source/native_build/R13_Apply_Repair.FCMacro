@@ -1,0 +1,252 @@
+# -*- coding: utf-8 -*-
+"""97302 R13 experimental lower-sill repair: native FreeCAD 1.1.x macro.
+
+IMPORTANT: This is a build/verification PROCEDURE, not an already verified R13 master.
+Place the original R12 master alongside this macro and run using FreeCAD's Macro editor.
+Preserves the source; refuses to replace an existing candidate.
+R12 37025 bonnet profiles, headcode, glazing and equipment remain untouched.
+"""
+import hashlib
+import importlib.util
+import json
+import os
+from pathlib import Path
+from types import SimpleNamespace
+
+import FreeCAD as App
+import Part
+import Sketcher
+
+HERE = Path(__file__).resolve().parent
+SOURCE = Path(os.environ.get('BR_97302_R12_MASTER', HERE / 'Class97302_Native_Modular_R12.FCStd'))
+DEST = Path(os.environ.get('BR_97302_R13_OUTPUT', SOURCE.with_name('Class97302_Native_Modular_R13_CANDIDATE.FCStd')))
+R12_SHA = '9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b'
+DONOR_SHA = 'eb858be79157f673fa086471600d92e9029b5e53f3d2a26417aa2ca0e0ca0c4e'
+RESULT = DEST.with_name('R13_Native_Run_Result.json')
+SECTIONS_Z_FRONT_Y = [
+    (13.8, 18.5), (14.6, 17.70), (15.3, 17.15),
+    (16.0, 16.97), (17.0, 16.95), (18.3, 16.96),
+    (19.25, 17.45), (20.0, 18.5),
+]
+
+
+def hash_file(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def checked_shape(obj, record):
+    if obj is None:
+        return {'status': 'FAIL', 'reason': 'missing object'}
+    try:
+        sh = obj.Shape
+        output = {'status': 'PASS' if sh.isValid() and len(sh.Solids) == 1 else 'FAIL',
+                  'is_valid': bool(sh.isValid()), 'solids': len(sh.Solids),
+                  'volume_mm3': sh.Volume, 'shape_null': sh.isNull()}
+        record['ordinary_solids'][obj.Name] = output
+        return output
+    except Exception as exc:
+        result = {'status': 'FAIL', 'reason': repr(exc)}
+        record['ordinary_solids'][obj.Name] = result
+        return result
+
+
+def create_profile(doc, group, side, index, z, outer_y):
+    name = 'R13SillRelief_%s_%02d' % (side, index)
+    sketch = doc.addObject('Sketcher::SketchObject', name)
+    sketch.Label = 'R13 | %s lower return section Z=%0.2f mm' % (side, z)
+    group.addObject(sketch)
+    sign = 1.0 if side == 'PlusY' else -1.0
+    points = [(89.4, sign * 18.65), (95.55, sign * outer_y),
+              (95.55, sign * 21.0), (89.4, sign * 21.0)]
+    if sign < 0:
+        points.reverse()
+    # Sketch geometry is on its own editable XY plane at the required Z height.
+    for a,b in zip(points, points[1:] + points[:1]):
+        sketch.addGeometry(Part.LineSegment(App.Vector(a[0],a[1],0),
+                                            App.Vector(b[0],b[1],0)),False)
+    sketch.Placement.Base = App.Vector(0,0,z)
+    return sketch
+
+
+def loft_for_side(doc, group, side):
+    sections = [create_profile(doc,group,side,i,z,y)
+                for i,(z,y) in enumerate(SECTIONS_Z_FRONT_Y)]
+    loft = doc.addObject('Part::Loft','R13SillReliefLoft'+side)
+    loft.Label = 'R13 | adjustable ruled loft to trim '+side+' cab lower return'
+    group.addObject(loft)
+    loft.Sections = sections
+    loft.Solid = True
+    loft.Ruled = True
+    if 'Closed' in loft.PropertiesList:
+        loft.Closed = False
+    return loft
+
+
+def make_cut(doc, group, name, base, tool):
+    obj=doc.addObject('Part::Cut',name)
+    group.addObject(obj)
+    obj.Label='R13 | native lower cab return trim '+name
+    obj.Base=base
+    obj.Tool=tool
+    obj.Refine=False
+    return obj
+
+
+def find_panes(doc,end):
+    group=doc.getObject('FinishReferences')
+    if group is None: return []
+    return [obj for obj in group.Group if obj.Name.startswith('R12_Finish_Glazing_'+end+'_')]
+
+
+def main():
+    if not SOURCE.is_file():
+        raise FileNotFoundError('R12 master not found alongside macro: '+str(SOURCE))
+    actual=hash_file(SOURCE)
+    if actual != R12_SHA:
+        raise RuntimeError('Wrong R12 master SHA-256; refusing to edit: '+actual)
+    if DEST.exists():
+        raise FileExistsError('R13 candidate already exists; refusing overwrite: '+str(DEST))
+    record={'status':'NOT RELEASED: R13 repair candidate',
+            'source_R12':str(SOURCE),'source_sha256':actual,
+            'donor_37025_sha256_recorded_in_R12':DONOR_SHA,
+            'native_recompute':'NOT RUN','extended_solids':'NOT RUN',
+            'original_and_donor_preservation':'source opened read/write as separate output, original never saved',
+            'ordinary_solids':{},
+            '18_window_note':'18 retained R12 panes expected, nine per end',
+            'sill_profile_z_front_abs_y_mm':SECTIONS_Z_FRONT_Y,
+            'run_context':'FreeCAD application macro: see execution_environment',
+            'wheel_checks':'NOT RUN','physical_fit':'NOT RUN',
+            'notes':['Lower cab only; native donor bonnet stays untouched',
+                     'Experimental adjustment to align lower return. Prototype contour needs review.',
+                     'Self-intersection, short cab edges and bonnet C0 diagnostics are not fixed by this trim.']}
+    model=None
+    try:
+        model=App.openDocument(str(SOURCE))
+        record['execution_environment']={'FreeCAD_version':App.Version(), 'application': 'FreeCAD'}
+        cab_a=model.getObject('R12CabA')
+        cab_b=model.getObject('R12CabB')
+        if cab_a is None or cab_b is None:
+            raise RuntimeError('R12 saved end construction missing R12CabA or R12CabB')
+        assy=model.getObject('AssembledParts')
+        if assy is None: raise RuntimeError('AssembledParts group not found')
+        original_group=list(assy.Group)
+        original_exploded=model.getObject('ExplodedParts')
+        before_ext_links=[]
+        if original_exploded is not None:
+            # Only redirect exploded presentation links; leave R12 construction history unchanged.
+            before_ext_links=[o for o in original_exploded.Group
+                              if o.TypeId=='App::Link' and o.LinkedObject in (cab_a,cab_b)]
+        native=model.addObject('App::DocumentObjectGroup','R13LowerSillNativeEdits')
+        native.Label='R13 | experimental lower-sill native edit history'
+        positive=loft_for_side(model,native,'PlusY')
+        negative=loft_for_side(model,native,'MinusY')
+        intermediate=make_cut(model,native,'R13CabA_PlusYCut',cab_a,positive)
+        revised=make_cut(model,native,'R13CabA',intermediate,negative)
+        revised.Label='R13 cab A | lower sill trial, upper donor profiles unchanged'
+        revised.addProperty('App::PropertyString','R13Status','Verification')
+        revised.R13Status='Experimental; first fit coupon only. Native acceptance pending.'
+        paired=model.addObject('App::Link','R13CabB')
+        native.addObject(paired)
+        paired.setLink(revised)
+        paired.LinkTransform=False
+        paired.LinkPlacement=App.Placement(App.Vector(0,0,0),
+                                            App.Rotation(App.Vector(0,0,1),180))
+        paired.Label='R13 cab B | native 180-degree rotated A cab'
+        count=model.recompute()
+        record['native_recompute']='RUN; returned feature count '+str(count)
+        good=True
+        for obj in (cab_a,cab_b,positive,negative,intermediate,revised,paired,
+                    model.getObject('R12DonorNoseAShell'),model.getObject('R12DonorNoseBShell')):
+            state=checked_shape(obj,record)
+            if obj in (revised,paired,positive,negative,intermediate) and state['status']!='PASS':
+                good=False
+        glass_a=find_panes(model,'A')
+        glass_b=find_panes(model,'B')
+        record['glazing_count']={'A':len(glass_a),'B':len(glass_b),'expected_per_end':9}
+        if len(glass_a)!=9 or len(glass_b)!=9:good=False
+        for end, panes, cab in (('A',glass_a,revised),('B',glass_b,paired)):
+            for pane in panes:
+                row=checked_shape(pane,record)
+                if row['status']!='PASS':good=False
+                # No glazed parts are revised. This check is still required on the revised cabs.
+                try:
+                    common=pane.Shape.common(cab.Shape)
+                    volume=common.Volume
+                    record.setdefault('glazing_overlaps_mm3',{})[pane.Name]=volume
+                    if volume>1e-7:good=False
+                except Exception as exc:
+                    good=False
+                    record.setdefault('glazing_overlap_errors',{})[pane.Name]=repr(exc)
+        record['candidate_passes_ordinary_solid_and_glass_checks']=bool(good)
+        if not good:
+            raise RuntimeError('One or more ordinary native or glazing checks failed; no R13 master saved')
+        assy.Group=[(revised if o==cab_a else paired if o==cab_b else o)
+                    for o in original_group]
+        record['assembly_cab_link_replaced']=True
+        for link in before_ext_links:
+            target=revised if link.LinkedObject==cab_a else paired
+            link.setLink(target)
+        record['exploded_cab_links_replaced']=[o.Name for o in before_ext_links]
+        if App.GuiUp:
+            for obj in [cab_a,cab_b,positive,negative,intermediate]:
+                obj.ViewObject.Visibility=False
+            revised.ViewObject.Visibility=True
+            paired.ViewObject.Visibility=True
+        model.recompute()
+        model.saveAs(str(DEST))
+        record['saved_candidate']=str(DEST)
+        record['output_sha256']=hash_file(DEST)
+        record['R12_source_unchanged_after']=hash_file(SOURCE)==R12_SHA
+    except Exception as exc:
+        record['build_error']=repr(exc)
+        record['status']='NOT DELIVERED: build/check failed; R12 retained'
+        raise
+    finally:
+        if model is not None:
+            App.closeDocument(model.Name)
+        RESULT.write_text(json.dumps(record,indent=2)+'\n')
+    # Follow-up full inspection on the saved, reopened output. No acceptance inferred from build.
+    audit_path=HERE/'audit_97302_interfaces.py'
+    if audit_path.is_file():
+        layout={}
+        for end in ('A','B'):
+            layout[end]={'cab':['R13Cab'+end], 'nose':['R12DonorNose'+end+'Shell'],
+                         'glass':['R12_Finish_Glazing_'+end+'_'+name
+                                  for name in ('MinusY_ForwardQuarter','MinusY_Driver',
+                                               'PlusY_ForwardQuarter','PlusY_Driver',
+                                               'Front_Centre','Front_Left','Front_Right',
+                                               'Door_MinusY','Door_PlusY')],
+                         'stations':{'body_cab':[64.70,64.90], 'cab_nose':[95.45,95.57]}}
+        # Take glass list from actual input instead of guessing variant labels.
+        reopened=App.openDocument(str(DEST))
+        try:
+            for end in ('A','B'):
+                layout[end]['glass']=[obj.Name for obj in find_panes(reopened,end)]
+        finally:
+            App.closeDocument(reopened.Name)
+        layout_path=HERE/'R13_Audit_Layout.json'
+        layout_path.write_text(json.dumps(layout,indent=2)+'\n')
+        try:
+            spec=importlib.util.spec_from_file_location('r13_audit',str(audit_path))
+            module=importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(module)
+            args=SimpleNamespace(model=DEST, report=HERE/'R13_Complete_Interface_Audit.json',
+                                 layout=layout_path, baseline=HERE/'R12_Final_Assembly_Interfaces.json',
+                                 force_recompute=True, saved_state=False,
+                                 check_wheel_sweep=True, check_fittings=True)
+            if not args.baseline.is_file():args.baseline=None
+            module.run(args)
+            record['full_reopened_assembly_audit']='RUN; evidence in '+str(args.report)
+            record['wheel_checks']='RUN; see unclassified detailed audit (not automatically passed)'
+        except Exception as exc:
+            record['full_reopened_assembly_audit']='FAILED/INCOMPLETE: '+repr(exc)
+            record['wheel_checks']='INCOMPLETE'
+        RESULT.write_text(json.dumps(record,indent=2)+'\n')
+    return record
+
+
+main()

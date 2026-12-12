@@ -1,0 +1,226 @@
+{
+  "source_models": {
+    "R12": {
+      "name": "Class97302_Native_Modular_R12.FCStd",
+      "sha256": "9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b",
+      "freecad_version": [
+        "1",
+        "1",
+        "4",
+        "45039 (Git)",
+        "https://github.com/FreeCAD/FreeCAD.git",
+        "2026/09/28 13:46:34",
+        "(HEAD detached at 1.1.4)",
+        "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+      ],
+      "occt_version": "7.8.1"
+    },
+    "R13": {
+      "name": "Class97302_Native_Modular_R13.FCStd",
+      "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+      "freecad_version": [
+        "1",
+        "1",
+        "4",
+        "45039 (Git)",
+        "https://github.com/FreeCAD/FreeCAD.git",
+        "2026/09/28 13:46:34",
+        "(HEAD detached at 1.1.4)",
+        "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+      ],
+      "occt_version": "7.8.1"
+    }
+  },
+  "mesh_linear_deflection_mm": 0.025,
+  "mesh_angular_deflection_degrees": 9,
+  "blender": "5.3.0",
+  "matched_views": [
+    {
+      "end": "A",
+      "view": "frontal",
+      "camera_target_mm": [
+        111.83333587646484,
+        0.0,
+        25.997957229614258
+      ],
+      "camera_direction": [
+        1,
+        0,
+        0
+      ],
+      "vertical_field_mm": 63.835097781986825,
+      "R12_raw_sha256": "932ee3d3ff068a2aa64b62022ede29f0ef03ae35d34e51b88cdab34b5d37d7b1",
+      "R13_raw_sha256": "c61bab328a7e7e52f533e7d84030def39b01448781a888a3d0e597a7c0375da6"
+    },
+    {
+      "end": "A",
+      "view": "oblique",
+      "camera_target_mm": [
+        94.83333587646484,
+        0.0,
+        27.997957229614258
+      ],
+      "camera_direction": [
+        1,
+        -0.59,
+        0.24
+      ],
+      "vertical_field_mm": 69.15468926381907,
+      "R12_raw_sha256": "eedd30777fe5e88b82c48f2952b25a798b0ab2b2c7e74fbebd5d36d6bf38750b",
+      "R13_raw_sha256": "9a7e839e95c3aefe76ab97c072167cb7c4417c211e37406581cdfb510ef2bc4f"
+    },
+    {
+      "end": "B",
+      "view": "frontal",
+      "camera_target_mm": [
+        -111.83333587646484,
+        0.0,
+        25.997957229614258
+      ],
+      "camera_direction": [
+        -1,
+        0,
+        0
+      ],
+      "vertical_field_mm": 63.835097781986825,
+      "R12_raw_sha256": "dd4e0d5f21335a4e1e3cb7de2399a42d8717b87106dc29e762fbfd973abdd86c",
+      "R13_raw_sha256": "7354d07314fd9d75f60427959a558edb9bae8b992d4bd2631223d652a33e74d9"
+    },
+    {
+      "end": "B",
+      "view": "oblique",
+      "camera_target_mm": [
+        -94.83333587646484,
+        0.0,
+        27.997957229614258
+      ],
+      "camera_direction": [
+        -1,
+        -0.59,
+        0.24
+      ],
+      "vertical_field_mm": 69.15468926381907,
+      "R12_raw_sha256": "0c5cf7ca07a99554cfc203e07477f6b15025a2f605086e2dcc36c2e3ccc44a5d",
+      "R13_raw_sha256": "f096d64da5326ba25d96c771b52fbba305695759476b5e4dd42e137b63151743"
+    }
+  ],
+  "full_views": [
+    {
+      "source_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+      "source": "Class97302_Native_Modular_R13.FCStd",
+      "objects": 220,
+      "blender": "5.3.0",
+      "kind": "assembly",
+      "camera_direction": [
+        0.45746687054634094,
+        -0.81690514087677,
+        0.3512692153453827
+      ],
+      "camera_target_mm": [
+        -0.46076297760009766,
+        0.822791576385498,
+        23.477663040161133
+      ],
+      "horizontal_field_mm": 245.26535034179688,
+      "raw_sha256": "7c349b5ccc8c4527d9fb5507f3eb7e640efc2e19856189e03725ca185bff0c87",
+      "samples": 14,
+      "landmark_pixels": {},
+      "pin_display_shift_mm": 0,
+      "native_group": "saved visible geometry"
+    },
+    {
+      "source_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+      "source": "Class97302_Native_Modular_R13.FCStd",
+      "objects": 220,
+      "blender": "5.3.0",
+      "kind": "exploded",
+      "camera_direction": [
+        0.33922678232192993,
+        -0.8480669260025024,
+        0.40707212686538696
+      ],
+      "camera_target_mm": [
+        -1.5692968368530273,
+        3.923238754272461,
+        28.34556770324707
+      ],
+      "horizontal_field_mm": 386.1495666503906,
+      "raw_sha256": "1319bcf5503c69eb814da2771c4afd50d25c62704d22ac50b1ab1477772e7d3a",
+      "samples": 14,
+      "landmark_pixels": {},
+      "pin_display_shift_mm": 0,
+      "native_group": "R13ExplodedAssembly"
+    },
+    {
+      "source_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+      "source": "Class97302_Native_Modular_R13.FCStd",
+      "objects": 3,
+      "blender": "5.3.0",
+      "kind": "bonnet",
+      "camera_direction": [
+        -0.8900235295295715,
+        -0.2848075330257416,
+        -0.35600942373275757
+      ],
+      "camera_target_mm": [
+        104.34823608398438,
+        0.44443702697753906,
+        26.288040161132812
+      ],
+      "horizontal_field_mm": 42.97328567504883,
+      "raw_sha256": "bf839ebce595431afe6721695684eed7b7b51757ea1d0c9c1e811d69c247586b",
+      "samples": 14,
+      "landmark_pixels": {
+        "tongue and bore": [
+          739.2,
+          349.9
+        ],
+        "removable pin": [
+          132.0,
+          556.1
+        ]
+      },
+      "pin_display_shift_mm": -7.0,
+      "native_group": "saved visible geometry"
+    },
+    {
+      "source_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+      "source": "Class97302_Native_Modular_R13.FCStd",
+      "objects": 1,
+      "blender": "5.3.0",
+      "kind": "receiver",
+      "camera_direction": [
+        0.9759001135826111,
+        -0.1951800286769867,
+        -0.09759001433849335
+      ],
+      "camera_target_mm": [
+        80.2305908203125,
+        -0.2722482681274414,
+        29.47848892211914
+      ],
+      "horizontal_field_mm": 58.188018798828125,
+      "raw_sha256": "eb5452d14eafeeaea682986659ead9df06f8a76dfa3b18765d498a1d0745cac2",
+      "samples": 14,
+      "landmark_pixels": {
+        "socket": [
+          325.0,
+          472.2
+        ],
+        "second socket": [
+          786.8,
+          481.2
+        ]
+      },
+      "pin_display_shift_mm": 0,
+      "native_group": "saved visible geometry"
+    }
+  ],
+  "png_sha256": {
+    "Class97302_R12_R13_End_A.png": "80a2f6ddba32c5277ebf2cfd9a2acb32644088be2eae2e0acdd4ade05a5750cd",
+    "Class97302_R12_R13_End_B.png": "a6bd6cb24187b6ae20347e83475b07a08fa6adfca60669cc8137ab16e82b79f5",
+    "Class97302_R13_Assembled.png": "896c0f98e8aaf1c7e966c7b26b0780c5c4e5a6899190604d8882b8c81f154ed8",
+    "Class97302_R13_Exploded.png": "928ec657209bc40aa219420b3f3f1eb0b496a0a51555110f8c6db5879e93996f",
+    "Class97302_R13_Bonnet_Retention.png": "126b5524c62fd5d782afddb1d1bad39f444f366d7b5b551884b34585b00d739a"
+  }
+}

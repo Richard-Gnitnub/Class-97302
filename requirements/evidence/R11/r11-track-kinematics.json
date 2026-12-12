@@ -1,0 +1,51 @@
+{
+  "revision": "R11",
+  "source_sha256": "f5127bbf1cf3552da19a473d175651ca9b1655360e84e40cc35fa8e2f7fa275f",
+  "complete": true,
+  "pass": true,
+  "scope": "Ideal centreline feasible path with centred outer axle shifts, independent bounded pivot-centre offsets and conservative floating-point allowances. No wheel/rail, arbitrary flange-constrained sideplay, pitch/roll, suspension, reverse-curve/pointwork or physical-running proof.",
+  "inputs": {
+    "track_centreline_radius_mm": 505.0,
+    "outer_axle_chord_mm": 54.0,
+    "pivot_chord_mm": 148.666666666667,
+    "physical_pivot_radial_float_mm": 0.1,
+    "operating_yaw_limit_degrees": 9.5,
+    "middle_axle_one_sided_travel_mm": 0.8
+  },
+  "inherited_evidence": {
+    "path": "/workspace/scratch/c5ee68f4a536/r10_work/Class97302_R10/validation/r10_track_kinematics.json",
+    "sha256": "01e4f44f0fa4f7ccfdfde4c0c7f9985512d5f7bc35a8a568585bf94d572df96d",
+    "accepted_source_sha256": "8b5ac8bc571162cdb76435a50cb6e761ae48f83f39eeb783bd487315dccfa540"
+  },
+  "tangent_entry_exit": {
+    "inherited_continuous_absolute_yaw_upper_bound_deg": 8.495012575728953,
+    "bogie_centre_chord_interval_mm": [
+      148.466666666667,
+      148.866666666667
+    ],
+    "length_perturbation_yaw_allowance_deg": 0.657682192003847,
+    "body_to_bogie_chord_orientation_allowance_deg": 0.0770795472585212,
+    "additional_numerical_allowance_deg": 1e-08,
+    "continuous_absolute_yaw_upper_bound_deg": 9.229774324991322,
+    "margin_to_operating_limit_deg": 0.2702256750086782
+  },
+  "sideplay": {
+    "continuous_absolute_demand_upper_bound_mm": 0.7374020235741757,
+    "declared_envelope_covers_geometric_demand": true,
+    "scope": "The one-bogie outer-chord/centre-axle demand is unchanged by the separation of the body pivots. Outer shifts remain centred on this feasible ideal path."
+  },
+  "derivative_bounds": {
+    "all_root_bracket_tangent_cone_rad": 0.696552660144388,
+    "pivot_speed_upper_per_rear_station": 1.0028749797883794,
+    "pivot_chord_projection_derivative_lower": 0.7648658055982515,
+    "bogie_heading_rate_upper_rad_per_mm": 0.037143517769939974,
+    "relative_yaw_lipschitz_rad_per_pivot_chord_mm": 0.05739359841100326
+  },
+  "derivation": [
+    "Each actual bogie centre is within r of its fixed body pivot, so their joining vector differs from the fixed L-long body-pivot chord by at most 2r. Its length lies in [L-2r,L+2r], and its direction differs by at most asin(2r/L).",
+    "For fixed rear-bogie station, implicit differentiation of |P(v)-P(u)|=Lprime gives |dv/dLprime| <= 1/projection_lower. The front bogie heading derivative is at most 2q/d, and joining-chord heading derivative is at most q/Lmin times the same station derivative. Their sum bounds relative yaw for every chord length in the interval.",
+    "Multiply that derivative bound by 2r and add it to the accepted nominal continuous entry/exit bound. The enlarged tangent cone is evaluated at Lmax. The short extra beginning of the entry interval has zero nominal straight-track yaw, so the accepted bound also covers it.",
+    "Finally add the joining-chord/body orientation bound. Reflection and travel reversal preserve the absolute bound. This is a conservative project allowance, not a railway standard."
+  ],
+  "script_sha256": "c4cd92726dd50b9340a361e39f073d0e1e070e005d46479c911a4de8b4ce997c"
+}

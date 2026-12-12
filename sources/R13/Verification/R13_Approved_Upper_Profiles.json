@@ -1,0 +1,37 @@
+{
+  "master_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "R12_sha256": "9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b",
+  "method": "Direct native three-dimensional ray-to-solid intersections on the fitted shells. Vertical rays use the highest exterior crossing. Transverse rays use both outermost crossings. Sections can intersect window or grille openings. Manufacturing features inside the exterior do not define the visible contour.",
+  "ends": {
+    "A": {
+      "sill_stations_per_side": 121,
+      "upper_profiles": {
+        "cab": {
+          "paired_sections_with_exterior_crossings": 82,
+          "maximum_absolute_difference_mm": 1.4210854715202004e-14,
+          "opening_mismatches": 0
+        },
+        "bonnet": {
+          "paired_sections_with_exterior_crossings": 60,
+          "maximum_absolute_difference_mm": 1.1368683772161603e-13,
+          "opening_mismatches": 0
+        }
+      }
+    },
+    "B": {
+      "sill_stations_per_side": 121,
+      "upper_profiles": {
+        "cab": {
+          "paired_sections_with_exterior_crossings": 82,
+          "maximum_absolute_difference_mm": 1.4210854715202004e-14,
+          "opening_mismatches": 0
+        },
+        "bonnet": {
+          "paired_sections_with_exterior_crossings": 60,
+          "maximum_absolute_difference_mm": 1.2789769243681803e-13,
+          "opening_mismatches": 0
+        }
+      }
+    }
+  }
+}

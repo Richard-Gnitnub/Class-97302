@@ -1,0 +1,688 @@
+{
+  "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "pass": true,
+  "ends": {
+    "A": {
+      "separate_fitted_solids": 9,
+      "fitted_combination_extended": "PASS",
+      "components": [
+        {
+          "name": "R13FaceALowerCover",
+          "volume_mm3": 3.074824971799266,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceALeftLampPad",
+          "volume_mm3": 0.1263127140685572,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceARightLampPad",
+          "volume_mm3": 0.1263130220688346,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceACentrePlate",
+          "volume_mm3": 74.04842291735554,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceALeftTailLamp",
+          "volume_mm3": 2.7485578022773254,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceARightTailLamp",
+          "volume_mm3": 2.7679923149645758,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R12FaceAHeadlight",
+          "volume_mm3": 26.027690921192242,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R12FaceAMUSocketLeft",
+          "volume_mm3": 4.293660029678084,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R12FaceAMUSocketRight",
+          "volume_mm3": 4.293662973708026,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        }
+      ],
+      "all_pairs": [
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R13FaceALeftLampPad"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R13FaceARightLampPad"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R13FaceACentrePlate"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R13FaceALeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R13FaceARightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R12FaceAHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALowerCover",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R13FaceARightLampPad"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R13FaceACentrePlate"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R13FaceALeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R13FaceARightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R12FaceAHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftLampPad",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightLampPad",
+            "R13FaceACentrePlate"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightLampPad",
+            "R13FaceALeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightLampPad",
+            "R13FaceARightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightLampPad",
+            "R12FaceAHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightLampPad",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightLampPad",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceACentrePlate",
+            "R13FaceALeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceACentrePlate",
+            "R13FaceARightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceACentrePlate",
+            "R12FaceAHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceACentrePlate",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceACentrePlate",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftTailLamp",
+            "R13FaceARightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftTailLamp",
+            "R12FaceAHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftTailLamp",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceALeftTailLamp",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightTailLamp",
+            "R12FaceAHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightTailLamp",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceARightTailLamp",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R12FaceAHeadlight",
+            "R12FaceAMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R12FaceAHeadlight",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R12FaceAMUSocketLeft",
+            "R12FaceAMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    "B": {
+      "separate_fitted_solids": 9,
+      "fitted_combination_extended": "PASS",
+      "components": [
+        {
+          "name": "R13FaceBLowerCover",
+          "volume_mm3": 3.074824971799266,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceBLeftLampPad",
+          "volume_mm3": 0.12631271406855718,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceBRightLampPad",
+          "volume_mm3": 0.1263130220688346,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceBCentrePlate",
+          "volume_mm3": 74.09008679847817,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceBLeftTailLamp",
+          "volume_mm3": 2.748557802277326,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R13FaceBRightTailLamp",
+          "volume_mm3": 2.7679923149645753,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R12FaceBHeadlight",
+          "volume_mm3": 26.027690921192246,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R12FaceBMUSocketLeft",
+          "volume_mm3": 4.293660029678084,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "name": "R12FaceBMUSocketRight",
+          "volume_mm3": 4.293662973708026,
+          "solids": 1,
+          "ordinary": true,
+          "extended": "PASS",
+          "overlap_with_bonnet_mm3": 0.0,
+          "pass": true
+        }
+      ],
+      "all_pairs": [
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R13FaceBLeftLampPad"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R13FaceBRightLampPad"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R13FaceBCentrePlate"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R13FaceBLeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R13FaceBRightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R12FaceBHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLowerCover",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R13FaceBRightLampPad"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R13FaceBCentrePlate"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R13FaceBLeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R13FaceBRightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R12FaceBHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftLampPad",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightLampPad",
+            "R13FaceBCentrePlate"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightLampPad",
+            "R13FaceBLeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightLampPad",
+            "R13FaceBRightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightLampPad",
+            "R12FaceBHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightLampPad",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightLampPad",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBCentrePlate",
+            "R13FaceBLeftTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBCentrePlate",
+            "R13FaceBRightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBCentrePlate",
+            "R12FaceBHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBCentrePlate",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBCentrePlate",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftTailLamp",
+            "R13FaceBRightTailLamp"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftTailLamp",
+            "R12FaceBHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftTailLamp",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBLeftTailLamp",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightTailLamp",
+            "R12FaceBHeadlight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightTailLamp",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R13FaceBRightTailLamp",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R12FaceBHeadlight",
+            "R12FaceBMUSocketLeft"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R12FaceBHeadlight",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "parts": [
+            "R12FaceBMUSocketLeft",
+            "R12FaceBMUSocketRight"
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    }
+  }
+}

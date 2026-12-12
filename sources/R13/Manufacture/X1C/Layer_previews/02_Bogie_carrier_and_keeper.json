@@ -1,0 +1,27 @@
+{
+  "gcode": "plate_1.gcode",
+  "populated_layers": 70,
+  "expected_layers": 70,
+  "samples": [
+    {
+      "index": 1,
+      "z_mm": 0.1,
+      "drawn_extrusion_moves": 2920
+    },
+    {
+      "index": 25,
+      "z_mm": 1.54,
+      "drawn_extrusion_moves": 1550
+    },
+    {
+      "index": 47,
+      "z_mm": 3.14,
+      "drawn_extrusion_moves": 1538
+    },
+    {
+      "index": 70,
+      "z_mm": 4.98,
+      "drawn_extrusion_moves": 184
+    }
+  ]
+}

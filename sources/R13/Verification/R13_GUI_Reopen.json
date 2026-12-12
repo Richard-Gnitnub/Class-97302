@@ -1,0 +1,43 @@
+{
+  "gui_environment": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "FCStd": "Class97302_Native_Modular_R13.FCStd",
+  "visible_assembly_components": 220,
+  "active_shells": [
+    "R13RetainedCabA",
+    "R13RetainedCabB",
+    "R13BonnetA",
+    "R13BonnetB"
+  ],
+  "visible_cab_panes": [
+    "R12_Finish_Glazing_A_MinusY_ForwardQuarter",
+    "R12_Finish_Glazing_B_PlusY_ForwardQuarter",
+    "R12_Finish_Glazing_A_MinusY_Driver",
+    "R12_Finish_Glazing_B_PlusY_Driver",
+    "R12_Finish_Glazing_A_PlusY_ForwardQuarter",
+    "R12_Finish_Glazing_B_MinusY_ForwardQuarter",
+    "R12_Finish_Glazing_A_PlusY_Driver",
+    "R12_Finish_Glazing_B_MinusY_Driver",
+    "R12_Finish_Glazing_A_Front_Centre",
+    "R12_Finish_Glazing_B_Front_Centre",
+    "R12_Finish_Glazing_A_Front_Left",
+    "R12_Finish_Glazing_B_Front_Left",
+    "R12_Finish_Glazing_A_Front_Right",
+    "R12_Finish_Glazing_B_Front_Right",
+    "R12_Finish_Glazing_A_MinusY_Door",
+    "R12_Finish_Glazing_B_PlusY_Door",
+    "R12_Finish_Glazing_A_PlusY_Door",
+    "R12_Finish_Glazing_B_MinusY_Door"
+  ],
+  "missing_hidden_or_empty": [],
+  "saved_camera_restored": true,
+  "view_scope": "FreeCAD GUI document restore with off-screen graphics and no interactive viewport"
+}

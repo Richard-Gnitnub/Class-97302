@@ -1,0 +1,30 @@
+{
+  "Class37_37025_Native_R02.FCStd": {
+    "bytes": 44220972,
+    "sha256": "dc91f3e2ee0d7f9a2653e527c8698cc8ca4164a0b407fafc7c17bb2a4627cdd9"
+  },
+  "BR_3D_Modelling_Reference_Guide_R01.pdf": {
+    "bytes": 526982,
+    "sha256": "73f0f59db6c790e951fb43b3d1033a89d321ea7307a89ada37b5189cc5304377"
+  },
+  "Class97302_R13_Engineering_Candidate_Pack.zip": {
+    "bytes": 8353011,
+    "sha256": "50f753865a5ddc72e93206f02dff11b4adf61df7161cb58b2da74743eb0e31c1"
+  },
+  "Class97302_R12_Review_Pack.zip": {
+    "bytes": 2883372,
+    "sha256": "ce210efd1ba046f35697d65646a546ea2740b656e8227e931793dc0db09f22a6"
+  },
+  "BR_3D_Modelling_Standard_R01.txt": {
+    "bytes": 27181,
+    "sha256": "9f6588fdf85a156de56bd62bb40b52af33f8b6ec06e3648385efb4f84af737f4"
+  },
+  "Class97302_Native_Modular_R12.FCStd": {
+    "bytes": 79675897,
+    "sha256": "9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b"
+  },
+  "anchored-donor/Class37_37025_Native_R02.FCStd": {
+    "bytes": 59025999,
+    "sha256": "eb858be79157f673fa086471600d92e9029b5e53f3d2a26417aa2ca0e0ca0c4e"
+  }
+}

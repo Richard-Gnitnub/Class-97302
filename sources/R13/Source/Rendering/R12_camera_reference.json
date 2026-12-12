@@ -1,0 +1,67 @@
+{
+  "blender_version": "5.3.0",
+  "samples": 10,
+  "end_a_sign_x": 1,
+  "views": [
+    {
+      "end": "A",
+      "view": "frontal",
+      "camera_target_mm": [
+        111.83333587646484,
+        0.0,
+        25.997957229614258
+      ],
+      "camera_direction": [
+        1,
+        0,
+        0
+      ],
+      "vertical_field_mm": 63.835097781986825
+    },
+    {
+      "end": "A",
+      "view": "oblique",
+      "camera_target_mm": [
+        94.83333587646484,
+        0.0,
+        27.997957229614258
+      ],
+      "camera_direction": [
+        1,
+        -0.59,
+        0.24
+      ],
+      "vertical_field_mm": 69.15468926381907
+    },
+    {
+      "end": "B",
+      "view": "frontal",
+      "camera_target_mm": [
+        -111.83333587646484,
+        0.0,
+        25.997957229614258
+      ],
+      "camera_direction": [
+        -1,
+        0,
+        0
+      ],
+      "vertical_field_mm": 63.835097781986825
+    },
+    {
+      "end": "B",
+      "view": "oblique",
+      "camera_target_mm": [
+        -94.83333587646484,
+        0.0,
+        27.997957229614258
+      ],
+      "camera_direction": [
+        -1,
+        -0.59,
+        0.24
+      ],
+      "vertical_field_mm": 69.15468926381907
+    }
+  ]
+}

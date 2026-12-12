@@ -1,0 +1,2756 @@
+{
+  "schema_version": 1,
+  "model": "BR Class 97 97302 Super Slug",
+  "revision": "R13",
+  "baseline_status": "CANDIDATE_PENDING_OWNER_APPROVAL",
+  "release_decision": {
+    "date": "2026-11-28",
+    "status": "Digitally verified for physical fit trials",
+    "evidence": "Verification/R13_Release_Decision.json",
+    "scope": "The delivered digital engineering decision permits physical fit trials. Owner acceptance of R13 as the regression baseline remains pending."
+  },
+  "configuration": {
+    "prototype_condition": "Named Network Rail condition with raised nameplates, anchored to the April 2019 appearance. Ploughs unfitted.",
+    "gauge": "OO",
+    "nominal_track_gauge_mm": 16.5,
+    "track_gauge_basis": "Nominal OO running track gauge. The nominal CAD wheel back-to-back is recorded separately.",
+    "scale": "1:76.2",
+    "unit": "mm",
+    "axes": {
+      "X": "longitudinal, End A No. 2 at +X and End B No. 1 at -X",
+      "Y": "transverse",
+      "Z": "vertical, railhead at Z = 0"
+    },
+    "record": "Editing_and_Assembly.md",
+    "prototype_record": "Verification/Prototype_Evidence.md"
+  },
+  "dimensions_mm": {
+    "basis": "Native fitted shape bounding boxes from the original FreeCAD 1.1.4 rendering extraction of the exact master. These describe the nominal assembly.",
+    "fitted_xyz_min_max": [
+      -123.83333333333351,
+      -24.0,
+      -0.5999999999999996,
+      123.83333333333351,
+      24.0,
+      52.6
+    ],
+    "fitted_length_over_coupler_arms": 247.66666666666703,
+    "fitted_length_over_buffers": 246.0,
+    "fitted_width_over_radiator_inserts": 48.0,
+    "fitted_height_including_wheel_flanges": 53.2,
+    "height_above_railhead_to_horns": 52.6,
+    "bogie_pivot_centres": 148.666666666667,
+    "bogie_wheelbase_outer_axle_centres": 54.0,
+    "record": "Verification/Class97302_R13_Render_Record.json",
+    "acquisition_script": "Source/Rendering/prepare_views.py",
+    "fitted_extraction_sha256": "b7debaa72ce665a2c96c2d77abbe62d6072e900bbacc6799f9fa729bdf9f7cc0",
+    "exploded_extraction_sha256": "d99b4551d8216726da5c69301cea253556138fbb7748a95605a433be6a372e76",
+    "nominal_wheelset_back_to_back": 14.5,
+    "wheelset_back_to_back_basis": "R11MechanismParameters cell B5, alias BackToBack. Actual wheelsets await bench measurement.",
+    "cad_wheel_hub_inner_face_gap": 13.5,
+    "wheelset_axle_diameter": 2.0,
+    "wheelset_axle_length": 22.4
+  },
+  "toolchain_at_delivery": {
+    "native_freecad": "1.1.4",
+    "native_freecad_build": "45039 (Git)",
+    "native_freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "native_occt": "7.8.1",
+    "native_evidence": "Verification/R13_Native_Checks_and_Edits.json",
+    "render_blender": "5.3.0",
+    "render_evidence": "Verification/Class97302_R13_Render_Record.json",
+    "slicer_bambu_studio": "2.9.2.62",
+    "slicer_machine": "Bambu Lab X1 Carbon 0.2 nozzle",
+    "slicer_process": "0.08mm Standard @BBL X1C 0.2 nozzle",
+    "slicer_material": "Generic PLA @0.2 nozzle",
+    "slicer_evidence": "Manufacture/X1C/X1C_plate_readback.json"
+  },
+  "native_assembly": {
+    "path": "Class97302_Native_Modular_R13.FCStd",
+    "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+    "bytes": 92535510,
+    "document_object_count": 4362,
+    "default_open_view": "assembled fitted geometry",
+    "reopen_evidence": "Verification/R13_GUI_Reopen.json",
+    "fitted_part_count": 220,
+    "exploded_link_count": 220,
+    "exploded_group": "R13ExplodedAssembly",
+    "view_toggle": "Source/Toggle_R13_Exploded.FCMacro",
+    "assembled_image": "Views/Class97302_R13_Assembled.png",
+    "exploded_image": "Views/Class97302_R13_Exploded.png",
+    "engineering_report": "Class97302_R13_Engineering_Verification.pdf",
+    "fitted_inventory_record": "Verification/R13_Native_Checks_and_Edits.json",
+    "fitted_parts": [
+      {
+        "name": "BodyFinishedNativeDetails",
+        "label": "Central Body | PRINT",
+        "exploded_link": "R13X_BodyFinishedNativeDetails",
+        "native_brep_sha256": "aec26dc1d0f6db82e4b24f0ad053f0344c8dd3b42578220b7143f353b7ae68e2"
+      },
+      {
+        "name": "Buffer_A_Left",
+        "label": "Buffer A Left | PRINT",
+        "exploded_link": "R13X_Buffer_A_Left",
+        "native_brep_sha256": "16a84b9d1e28fb7e1f8c115287c6c4c666282fa54b63f7fb834498d85df11914"
+      },
+      {
+        "name": "Buffer_A_Right",
+        "label": "Buffer A Right | PRINT",
+        "exploded_link": "R13X_Buffer_A_Right",
+        "native_brep_sha256": "85cd89ba168d698d90c803603dc1c97b94aa5bddf0d1bb9dc5a8bbfc404e4920"
+      },
+      {
+        "name": "Buffer_B_Left",
+        "label": "Buffer B Left | PRINT",
+        "exploded_link": "R13X_Buffer_B_Left",
+        "native_brep_sha256": "915f8b9a9541f973083464fa163e0098739127fedd66795dc7832b63e312cadb"
+      },
+      {
+        "name": "Buffer_B_Right",
+        "label": "Buffer B Right | PRINT",
+        "exploded_link": "R13X_Buffer_B_Right",
+        "native_brep_sha256": "51e1b3b8e303727d1d3aebbe9141012f45121c0489ad810415993e74d7bd1853"
+      },
+      {
+        "name": "Cab_A_Interior",
+        "label": "Cab A Interior | PRINT",
+        "exploded_link": "R13X_Cab_A_Interior",
+        "native_brep_sha256": "048bfdb79f17983bfda2f82147de31a94de42a3adf46c93ff4bca16f6ab98f46"
+      },
+      {
+        "name": "Cab_B_Interior",
+        "label": "Cab B Interior | PRINT",
+        "exploded_link": "R13X_Cab_B_Interior",
+        "native_brep_sha256": "a49df52596f43f3aa9ce3c110a503bc649cb7771525a7d68e426f2e6d33200b3"
+      },
+      {
+        "name": "Chassis_A_Final",
+        "label": "Chassis A | PRINT",
+        "exploded_link": "R13X_Chassis_A_Final",
+        "native_brep_sha256": "36d2a430982ed21e18642492e3709fc21621d8a005ee24c23c8f7f8ef1cb09d0"
+      },
+      {
+        "name": "Chassis_B_Final",
+        "label": "Chassis B | PRINT",
+        "exploded_link": "R13X_Chassis_B_Final",
+        "native_brep_sha256": "fae2144f3409e348ac37119a6f4cf9a405194b2aca58b0919a8dd5fd80e32a08"
+      },
+      {
+        "name": "Common_Motor_Tray",
+        "label": "Common Motor Tray | PRINT",
+        "exploded_link": "R13X_Common_Motor_Tray",
+        "native_brep_sha256": "aa191663b35391c4ce7f71216415c2c9b813ef08b3b3dfd8046062007ba860f6"
+      },
+      {
+        "name": "Finish_DoorRail_A_MinusY_Front",
+        "label": "Finish DoorRail A MinusY Front | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_A_MinusY_Front",
+        "native_brep_sha256": "033b67e352982dc65c7901c55a8d6b7b485abd44c2ae80293a3541295f0ca6c8"
+      },
+      {
+        "name": "Finish_DoorRail_A_MinusY_Rear",
+        "label": "Finish DoorRail A MinusY Rear | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_A_MinusY_Rear",
+        "native_brep_sha256": "9a7832fc7099702609166c34b75e94069ff08ac64581c8fea02d7d5777149220"
+      },
+      {
+        "name": "Finish_DoorRail_A_PlusY_Front",
+        "label": "Finish DoorRail A PlusY Front | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_A_PlusY_Front",
+        "native_brep_sha256": "0b784fc5a5cc7b24050a4f0dac00b9c959011636efdc94934cd504909cc0c0b9"
+      },
+      {
+        "name": "Finish_DoorRail_A_PlusY_Rear",
+        "label": "Finish DoorRail A PlusY Rear | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_A_PlusY_Rear",
+        "native_brep_sha256": "f2016a36925b57ac88561149ee309e0b3be76600624bc1fd51c1b06c15b3c8e2"
+      },
+      {
+        "name": "Finish_DoorRail_B_MinusY_Front",
+        "label": "Finish DoorRail B MinusY Front | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_B_MinusY_Front",
+        "native_brep_sha256": "71c5d32eeb7d0fb5bac27e012a3beef1761e7ab1214e7d5c87da3ff9f3858021"
+      },
+      {
+        "name": "Finish_DoorRail_B_MinusY_Rear",
+        "label": "Finish DoorRail B MinusY Rear | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_B_MinusY_Rear",
+        "native_brep_sha256": "79e4a4fa61ce09507e8cb8cfc6294a8ac32ae474b1609dcd39f0806fcdb96b57"
+      },
+      {
+        "name": "Finish_DoorRail_B_PlusY_Front",
+        "label": "Finish DoorRail B PlusY Front | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_B_PlusY_Front",
+        "native_brep_sha256": "078c108ab9c48fb9e6e1c7fe125efeb2a3222e9392ba916b64765a061c413eff"
+      },
+      {
+        "name": "Finish_DoorRail_B_PlusY_Rear",
+        "label": "Finish DoorRail B PlusY Rear | reference only",
+        "exploded_link": "R13X_Finish_DoorRail_B_PlusY_Rear",
+        "native_brep_sha256": "a5bd8ff24684e748517f0e3ccdc83c13d7cc0dbe530f37b29d1a05911429e308"
+      },
+      {
+        "name": "Finish_Glazing_Body_Left1",
+        "label": "Finish Glazing Body Left1 | reference only",
+        "exploded_link": "R13X_Finish_Glazing_Body_Left1",
+        "native_brep_sha256": "f236f1a855f013a5e8ca82743cb475ac00750279820668fb90a9a8fc11eb662e"
+      },
+      {
+        "name": "Finish_Glazing_Body_Left2",
+        "label": "Finish Glazing Body Left2 | reference only",
+        "exploded_link": "R13X_Finish_Glazing_Body_Left2",
+        "native_brep_sha256": "fc356db639aa1e9c7ff9250c495e41e44b757ec0d33897e4446c1d685516398c"
+      },
+      {
+        "name": "Finish_Glazing_Body_Right1",
+        "label": "Finish Glazing Body Right1 | reference only",
+        "exploded_link": "R13X_Finish_Glazing_Body_Right1",
+        "native_brep_sha256": "4f68f67f4fd6faf88125d768792e378572ef11f01199e1ac25e23a7b57cfc0e4"
+      },
+      {
+        "name": "Finish_Glazing_Body_Right2",
+        "label": "Finish Glazing Body Right2 | reference only",
+        "exploded_link": "R13X_Finish_Glazing_Body_Right2",
+        "native_brep_sha256": "cdd0b499d4d67d0b2425c75af9f1e66b436ccc50967a804e49ac371872d39b60"
+      },
+      {
+        "name": "Key_1_1",
+        "label": "Cab Key A R | PRINT",
+        "exploded_link": "R13X_Key_1_1",
+        "native_brep_sha256": "afc73c16a7a6e8c1eb29dc1967029b392e63da48b3a52193cf66e2e73ab23a74"
+      },
+      {
+        "name": "Key_1__1",
+        "label": "Cab Key A L | PRINT",
+        "exploded_link": "R13X_Key_1__1",
+        "native_brep_sha256": "0b261b82bf4090acb8820ce0d7dab7c74b7f1c98a08ff55c611ff7018c226f85"
+      },
+      {
+        "name": "Key__1_1",
+        "label": "Cab Key B R | PRINT",
+        "exploded_link": "R13X_Key__1_1",
+        "native_brep_sha256": "d662a226dc31e948330ab6a64673ca17706e0a774a3f745073e2ee77a2ee5062"
+      },
+      {
+        "name": "Key__1__1",
+        "label": "Cab Key B L | PRINT",
+        "exploded_link": "R13X_Key__1__1",
+        "native_brep_sha256": "80ecad488d142072b5970e6f1eab237e8350297f6dee0b9c4ac6583b4cbaf82c"
+      },
+      {
+        "name": "LeftEave01Insert",
+        "label": "Grille Left Eave01 | PRINT",
+        "exploded_link": "R13X_LeftEave01Insert",
+        "native_brep_sha256": "9e3caa5849f7fcbf774955e90d101ca602cc732efccda56278c0da278631f973"
+      },
+      {
+        "name": "LeftEave02Insert",
+        "label": "Grille Left Eave02 | PRINT",
+        "exploded_link": "R13X_LeftEave02Insert",
+        "native_brep_sha256": "2a7f55fa85deac7dd15405df0a7b6c12ede0cf8afe921f546892cc08b1a034a6"
+      },
+      {
+        "name": "LeftEave03Insert",
+        "label": "Grille Left Eave03 | PRINT",
+        "exploded_link": "R13X_LeftEave03Insert",
+        "native_brep_sha256": "1f61f0be54cb378d3a4281be3fc67e3ba5309069d0fe948f294bbf036b4c5a85"
+      },
+      {
+        "name": "LeftEave04Insert",
+        "label": "Grille Left Eave04 | PRINT",
+        "exploded_link": "R13X_LeftEave04Insert",
+        "native_brep_sha256": "9b5238dfa6d343aedcbb736a4d84e746575875e855a5ce7677d3591bc42f4d4d"
+      },
+      {
+        "name": "LeftEave05Insert",
+        "label": "Grille Left Eave05 | PRINT",
+        "exploded_link": "R13X_LeftEave05Insert",
+        "native_brep_sha256": "dfa79820871040a4fef824d3052868d94d0434fc802bbaeadc126015741a34aa"
+      },
+      {
+        "name": "LeftEave06Insert",
+        "label": "Grille Left Eave06 | PRINT",
+        "exploded_link": "R13X_LeftEave06Insert",
+        "native_brep_sha256": "531e8cc331f5804b6c8291ca42a857209ee1c682ea456d2ceb081e8272d9d462"
+      },
+      {
+        "name": "LeftMidLowerInsert",
+        "label": "Grille Left Midlower | PRINT",
+        "exploded_link": "R13X_LeftMidLowerInsert",
+        "native_brep_sha256": "d83f2fc4b3ceb06d9b0ad26ded2fd8330f872c661275e106e637d18840530514"
+      },
+      {
+        "name": "LeftMidUpperAInsert",
+        "label": "Grille Left Miduppera | PRINT",
+        "exploded_link": "R13X_LeftMidUpperAInsert",
+        "native_brep_sha256": "08589e79a4e318fbce574a8e307c4c6121c611ae51f1e59b218bf3e27035d97e"
+      },
+      {
+        "name": "LeftMidUpperBInsert",
+        "label": "Grille Left Midupperb | PRINT",
+        "exploded_link": "R13X_LeftMidUpperBInsert",
+        "native_brep_sha256": "0fb6f56e198ff442d8dc676d03daaf326c4d2570fbe07d2cd14061cbb58094ec"
+      },
+      {
+        "name": "LeftRadiatorInsert",
+        "label": "Grille Left Radiator | PRINT",
+        "exploded_link": "R13X_LeftRadiatorInsert",
+        "native_brep_sha256": "d64771dbc1d868800f29bfd51c22d1a9ded822048cfca3d8e4cc4dbdeba9b4eb"
+      },
+      {
+        "name": "LeftTallVentInsert",
+        "label": "Grille Left Tallvent | PRINT",
+        "exploded_link": "R13X_LeftTallVentInsert",
+        "native_brep_sha256": "2243325e30431aa9e878cd8a8db7e8267591f59c72ecae35de8d634881ef37b6"
+      },
+      {
+        "name": "Nose_Grille_A_L1",
+        "label": "Nose Grille A L1 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_A_L1",
+        "native_brep_sha256": "d5e0379719d6499eee12e4ecc426953b86aeeb6d8636964daedd8b43fa93c625"
+      },
+      {
+        "name": "Nose_Grille_A_L2",
+        "label": "Nose Grille A L2 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_A_L2",
+        "native_brep_sha256": "dd943eb77107b0ca04cbce0bdb26788677f6d464e1fd885529492d726f67b502"
+      },
+      {
+        "name": "Nose_Grille_A_R1",
+        "label": "Nose Grille A R1 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_A_R1",
+        "native_brep_sha256": "503ce6ba838fc8d30f0a346deb055ba31c0f22383bb9564d1c45c6b91a310718"
+      },
+      {
+        "name": "Nose_Grille_A_R2",
+        "label": "Nose Grille A R2 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_A_R2",
+        "native_brep_sha256": "56268ab33a413dda00fccec1f91a894dde029ab3ac4eb612c0a534053b4b8602"
+      },
+      {
+        "name": "Nose_Grille_B_L1",
+        "label": "Nose Grille B L1 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_B_L1",
+        "native_brep_sha256": "77bbe2782a10101ee94b20da7663e176cf7cb14e39a576efd7b91cf12bcb42fc"
+      },
+      {
+        "name": "Nose_Grille_B_L2",
+        "label": "Nose Grille B L2 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_B_L2",
+        "native_brep_sha256": "0185a3a157f43205d9c60d063a743b730239473127c39fceabbdc51f3800fd84"
+      },
+      {
+        "name": "Nose_Grille_B_R1",
+        "label": "Nose Grille B R1 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_B_R1",
+        "native_brep_sha256": "bd9c90a4459dbec3222b31f110d9e012949b3f940e95baddd4e92a394dfd410d"
+      },
+      {
+        "name": "Nose_Grille_B_R2",
+        "label": "Nose Grille B R2 | PRINT",
+        "exploded_link": "R13X_Nose_Grille_B_R2",
+        "native_brep_sha256": "abd244cb5031c1047f7da8b484e4deb6cafa439e897c63384c45edee0e084554"
+      },
+      {
+        "name": "R03_LeftNameplateLettered",
+        "label": "Nameplate Left | English raised lettering | PRINT",
+        "exploded_link": "R13X_R03_LeftNameplateLettered",
+        "native_brep_sha256": "0dfe13d22bc3ac3e45344109b13b0cd2a6981d2f183ab5be597b0e0510b0f529"
+      },
+      {
+        "name": "R03_RightNameplateLettered",
+        "label": "Nameplate Right | Welsh raised lettering | PRINT",
+        "exploded_link": "R13X_R03_RightNameplateLettered",
+        "native_brep_sha256": "d48563f7301e30f59c834c2468089c67f7c118927d0b168ba00d2ed632aedc9c"
+      },
+      {
+        "name": "R08BeamDetailA",
+        "label": "Bufferbeam A | separate resin cosmetic carrier",
+        "exploded_link": "R13X_R08BeamDetailA",
+        "native_brep_sha256": "4d3349834535842690f0e2b5b2d2a25a34d9960b9d4406788dbb5c670b457e81"
+      },
+      {
+        "name": "R08BeamDetailB",
+        "label": "Bufferbeam B | separate resin cosmetic carrier",
+        "exploded_link": "R13X_R08BeamDetailB",
+        "native_brep_sha256": "b5822225394af247159623bbd59bc067c477626f9fab83107250db028d545049"
+      },
+      {
+        "name": "R09UnderframePanelALeft",
+        "label": "Underframe Panel A Left | PRINT",
+        "exploded_link": "R13X_R09UnderframePanelALeft",
+        "native_brep_sha256": "6aba5dc7c65b53006c239040465006d27f0679c983ec4e1de7afac00f04b155c"
+      },
+      {
+        "name": "R09UnderframePanelARight",
+        "label": "Underframe Panel A Right | PRINT",
+        "exploded_link": "R13X_R09UnderframePanelARight",
+        "native_brep_sha256": "f2e5afbb22b51e2cb09d113971eaf42ca7ba97f6debe09038ed59d9d0ba006a8"
+      },
+      {
+        "name": "R09UnderframePanelBLeft",
+        "label": "Underframe Panel B Left | PRINT",
+        "exploded_link": "R13X_R09UnderframePanelBLeft",
+        "native_brep_sha256": "c95ff41016428b185d88c6768a06a952697e7a1337022c932059d7d2865d43d3"
+      },
+      {
+        "name": "R09UnderframePanelBRight",
+        "label": "Underframe Panel B Right | PRINT",
+        "exploded_link": "R13X_R09UnderframePanelBRight",
+        "native_brep_sha256": "9433886eb78fee485ef7ff8195fc993961b22826a1f0d1babfb4bb22c9c197ce"
+      },
+      {
+        "name": "R10Brake_Cylinder_A_Left_Inner",
+        "label": "Brake Cylinder A Left Inner | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_A_Left_Inner",
+        "native_brep_sha256": "e08ea1007d4a057f59a2c46f04eab2f25f119893cb47a563c122ba042a37c9de"
+      },
+      {
+        "name": "R10Brake_Cylinder_A_Left_Outer",
+        "label": "Brake Cylinder A Left Outer | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_A_Left_Outer",
+        "native_brep_sha256": "b529f3bfbd635c14d351ab1b57851c72dfdbe12512a4862f5ca8afadab6aa0de"
+      },
+      {
+        "name": "R10Brake_Cylinder_A_Right_Inner",
+        "label": "Brake Cylinder A Right Inner | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_A_Right_Inner",
+        "native_brep_sha256": "bd2733d81cb081a0529cce403bbd64c4f4036e84d502b0e3c1c428bdb57f42dd"
+      },
+      {
+        "name": "R10Brake_Cylinder_A_Right_Outer",
+        "label": "Brake Cylinder A Right Outer | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_A_Right_Outer",
+        "native_brep_sha256": "c4290849167b0a3a298015678fa543ec995e38866bb7bf5af14ea6adb0111496"
+      },
+      {
+        "name": "R10Brake_Cylinder_B_Left_Inner",
+        "label": "Brake Cylinder B Left Inner | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_B_Left_Inner",
+        "native_brep_sha256": "9982e83db972b4f536047f35e6181324d147edb3cba7164247f2eede81e018e9"
+      },
+      {
+        "name": "R10Brake_Cylinder_B_Left_Outer",
+        "label": "Brake Cylinder B Left Outer | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_B_Left_Outer",
+        "native_brep_sha256": "58e15cc640c74d98a5d07021cf527e3a4d0b19217ce62ed1a2ef72dd2fd0da26"
+      },
+      {
+        "name": "R10Brake_Cylinder_B_Right_Inner",
+        "label": "Brake Cylinder B Right Inner | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_B_Right_Inner",
+        "native_brep_sha256": "f4844ff5aa460790ce68d55938da6b307c5f2c99e990a2bdff9a50ea69a1f3e0"
+      },
+      {
+        "name": "R10Brake_Cylinder_B_Right_Outer",
+        "label": "Brake Cylinder B Right Outer | PRINT",
+        "exploded_link": "R13X_R10Brake_Cylinder_B_Right_Outer",
+        "native_brep_sha256": "ff9ed410993e42100ce512e0a767607d27d1a710ff41342da0647f34df3fb7d4"
+      },
+      {
+        "name": "R11RevisedPivot_Bridge_A",
+        "label": "Pivot Bridge A | R11 sleeved pivot",
+        "exploded_link": "R13X_R11RevisedPivot_Bridge_A",
+        "native_brep_sha256": "195bc44816058a79dfc4bf0360cfc519a0898076be25e1f2dc842043b3e2e869"
+      },
+      {
+        "name": "R11RevisedPivot_Bridge_B",
+        "label": "Pivot Bridge B | R11 sleeved pivot",
+        "exploded_link": "R13X_R11RevisedPivot_Bridge_B",
+        "native_brep_sha256": "ebd5bbc78c7cb32a9284c654120fcb1b2c22451dfcf952523b5743d567d23df1"
+      },
+      {
+        "name": "R11_A_Axle_0",
+        "label": "R11_A_Axle_0",
+        "exploded_link": "R13X_R11_A_Axle_0",
+        "native_brep_sha256": "fe92bbd11d706af1d51be9e8568a315a3116f2cb7a2f34d6dd1ae31e5cf82721"
+      },
+      {
+        "name": "R11_A_Axle_1",
+        "label": "R11_A_Axle_1",
+        "exploded_link": "R13X_R11_A_Axle_1",
+        "native_brep_sha256": "9ab4395b6af833e4ded357ef4fea3d3e2dff58dcda93dcebc3eda54cc3ebdb0a"
+      },
+      {
+        "name": "R11_A_Axle_2",
+        "label": "R11_A_Axle_2",
+        "exploded_link": "R13X_R11_A_Axle_2",
+        "native_brep_sha256": "d28259cbda0ec4571ce408080448baec534e0df560e072fb951bff37f1b47a23"
+      },
+      {
+        "name": "R11_A_Bearing_0_1",
+        "label": "R11_A_Bearing_0_1",
+        "exploded_link": "R13X_R11_A_Bearing_0_1",
+        "native_brep_sha256": "cde7ee059af206cd87c39875e3f48a3596e110969d64fb68af9d9a9457cc0156"
+      },
+      {
+        "name": "R11_A_Bearing_0__1",
+        "label": "R11_A_Bearing_0__1",
+        "exploded_link": "R13X_R11_A_Bearing_0__1",
+        "native_brep_sha256": "837dc321ddfbbbc5a7b7156bfa3e745d9a92d811d948f05cbac2b54c5c953344"
+      },
+      {
+        "name": "R11_A_Bearing_1_1",
+        "label": "R11_A_Bearing_1_1",
+        "exploded_link": "R13X_R11_A_Bearing_1_1",
+        "native_brep_sha256": "f8ae8b4685d10f9538c99cfd22c077be9e151f7bd0297f9d789e3990f4dbdd2f"
+      },
+      {
+        "name": "R11_A_Bearing_1__1",
+        "label": "R11_A_Bearing_1__1",
+        "exploded_link": "R13X_R11_A_Bearing_1__1",
+        "native_brep_sha256": "be3f235b00dcc88848b53248c6f4b4cfc354e77f1b26b950f25ced7872c337bc"
+      },
+      {
+        "name": "R11_A_Bearing_2_1",
+        "label": "R11_A_Bearing_2_1",
+        "exploded_link": "R13X_R11_A_Bearing_2_1",
+        "native_brep_sha256": "7a5b8be0998eebdf696acb1ae7afd2c1d84788391b29919e13b31196f1a8cfa9"
+      },
+      {
+        "name": "R11_A_Bearing_2__1",
+        "label": "R11_A_Bearing_2__1",
+        "exploded_link": "R13X_R11_A_Bearing_2__1",
+        "native_brep_sha256": "5300b0604c07233cd315754ef44837cdf318c8a597a95b1a8dabeb23532e2a2c"
+      },
+      {
+        "name": "R11_A_M2BolsterNut_1",
+        "label": "R11_A_M2BolsterNut_1",
+        "exploded_link": "R13X_R11_A_M2BolsterNut_1",
+        "native_brep_sha256": "25ea1aa36911a5bc328fc09128416175e7d778410c274010b6aa390e6a4b1cd6"
+      },
+      {
+        "name": "R11_A_M2BolsterNut__1",
+        "label": "R11_A_M2BolsterNut__1",
+        "exploded_link": "R13X_R11_A_M2BolsterNut__1",
+        "native_brep_sha256": "ff6a3e23a684e52d4af381fd50da85916935f393e051521fe9d18eaf1c260460"
+      },
+      {
+        "name": "R11_A_M2BolsterScrew_1",
+        "label": "R11_A_M2BolsterScrew_1",
+        "exploded_link": "R13X_R11_A_M2BolsterScrew_1",
+        "native_brep_sha256": "dab28d2ee39566e73c837a6a73728a193d1a3e32850e82a42c98ea2ffc0fc32d"
+      },
+      {
+        "name": "R11_A_M2BolsterScrew__1",
+        "label": "R11_A_M2BolsterScrew__1",
+        "exploded_link": "R13X_R11_A_M2BolsterScrew__1",
+        "native_brep_sha256": "82ac5b3b7a27106f338a4043b0dd6598a4cb6f6fc0d5c9c5ebfbb9b26f01524e"
+      },
+      {
+        "name": "R11_A_M2CouplerNut",
+        "label": "R11_A_M2CouplerNut",
+        "exploded_link": "R13X_R11_A_M2CouplerNut",
+        "native_brep_sha256": "518088f79a7a2e94726adffbbf99da2c4b0a179beef44e454f8c516c808c9b19"
+      },
+      {
+        "name": "R11_A_M2CouplerScrew",
+        "label": "R11_A_M2CouplerScrew",
+        "exploded_link": "R13X_R11_A_M2CouplerScrew",
+        "native_brep_sha256": "a4b3c1476fb5771a2ed70037cc059c16d436fb17e69de1e0ec31441c012eaf79"
+      },
+      {
+        "name": "R11_A_M2KeeperNut_1",
+        "label": "R11_A_M2KeeperNut_1",
+        "exploded_link": "R13X_R11_A_M2KeeperNut_1",
+        "native_brep_sha256": "c8f221fe124cec33c8c9fc0c97a3fad527be038f353910cbb66cf5e1f3bc811f"
+      },
+      {
+        "name": "R11_A_M2KeeperNut__1",
+        "label": "R11_A_M2KeeperNut__1",
+        "exploded_link": "R13X_R11_A_M2KeeperNut__1",
+        "native_brep_sha256": "4ed597e7e98389ac7d78d869a006569b3c59b5db1ad9f2dfd587a02664c04f80"
+      },
+      {
+        "name": "R11_A_M2KeeperScrew_1",
+        "label": "R11_A_M2KeeperScrew_1",
+        "exploded_link": "R13X_R11_A_M2KeeperScrew_1",
+        "native_brep_sha256": "215f7d1fffba21d0c763d6cd95778a48241d171f397db9611afd90935ac522fc"
+      },
+      {
+        "name": "R11_A_M2KeeperScrew__1",
+        "label": "R11_A_M2KeeperScrew__1",
+        "exploded_link": "R13X_R11_A_M2KeeperScrew__1",
+        "native_brep_sha256": "d1d111885ed6c3c603e9b2f8b9febac6fbbf2ace9153d84cd50f473367f75b4f"
+      },
+      {
+        "name": "R11_A_M3ButtonScrewEnvelope",
+        "label": "R11_A_M3ButtonScrewEnvelope",
+        "exploded_link": "R13X_R11_A_M3ButtonScrewEnvelope",
+        "native_brep_sha256": "7c561c55339ec95dde4c6f366856aee8c7d735a7441f261d4cb9084e7e1aea08"
+      },
+      {
+        "name": "R11_A_M3Nut",
+        "label": "R11_A_M3Nut",
+        "exploded_link": "R13X_R11_A_M3Nut",
+        "native_brep_sha256": "294c1946e33aa58c900555cd6dde215dd040a4df78878cddaeaba388be9c5c2b"
+      },
+      {
+        "name": "R11_A_PTFEWasherModified",
+        "label": "R11_A_PTFEWasherModified",
+        "exploded_link": "R13X_R11_A_PTFEWasherModified",
+        "native_brep_sha256": "decbc41f811e91a034697eaf00b096dc4b6d47f72e5d5da95b93e0a8668e98bc"
+      },
+      {
+        "name": "R11_A_Sleeve",
+        "label": "R11_A_Sleeve",
+        "exploded_link": "R13X_R11_A_Sleeve",
+        "native_brep_sha256": "a3e2d8e26dd4118b2f2670c2945151ba370b0b49d6db814414bd7a04fd5c7ae6"
+      },
+      {
+        "name": "R11_A_SteelWasher",
+        "label": "R11_A_SteelWasher",
+        "exploded_link": "R13X_R11_A_SteelWasher",
+        "native_brep_sha256": "ddef19a44ad1f1a237f26f572e25ab1dde5d74236d3063b364e6b37124579a73"
+      },
+      {
+        "name": "R11_A_ThrustSpacer_0_1",
+        "label": "R11_A_ThrustSpacer_0_1",
+        "exploded_link": "R13X_R11_A_ThrustSpacer_0_1",
+        "native_brep_sha256": "40d928351087698986d3e222b6b0f3c995a3bede1e44e6d99ff9bf46b7e5aff0"
+      },
+      {
+        "name": "R11_A_ThrustSpacer_0__1",
+        "label": "R11_A_ThrustSpacer_0__1",
+        "exploded_link": "R13X_R11_A_ThrustSpacer_0__1",
+        "native_brep_sha256": "449504232420b10a61cd29a89432339b180e778a5a78297d5d0baf2947d3b1bf"
+      },
+      {
+        "name": "R11_A_ThrustSpacer_1_1",
+        "label": "R11_A_ThrustSpacer_1_1",
+        "exploded_link": "R13X_R11_A_ThrustSpacer_1_1",
+        "native_brep_sha256": "cab3ab26da963ea7491c4759ae948591b74c0ae4eac6a9faa807bacea33f51f5"
+      },
+      {
+        "name": "R11_A_ThrustSpacer_1__1",
+        "label": "R11_A_ThrustSpacer_1__1",
+        "exploded_link": "R13X_R11_A_ThrustSpacer_1__1",
+        "native_brep_sha256": "deee341a82ab81354f5d8beb97faabd8871c850c77aa99208610d627991bed14"
+      },
+      {
+        "name": "R11_A_ThrustSpacer_2_1",
+        "label": "R11_A_ThrustSpacer_2_1",
+        "exploded_link": "R13X_R11_A_ThrustSpacer_2_1",
+        "native_brep_sha256": "7a71d7e8fe2faad866007f71565a717ca91bb018e8f9a9648c39340a3fd73858"
+      },
+      {
+        "name": "R11_A_ThrustSpacer_2__1",
+        "label": "R11_A_ThrustSpacer_2__1",
+        "exploded_link": "R13X_R11_A_ThrustSpacer_2__1",
+        "native_brep_sha256": "45aadbcb6f0ff247ae99fe224ec9662986904328d65d606497513a736ef3114d"
+      },
+      {
+        "name": "R11_A_Wheel_0_1",
+        "label": "R11_A_Wheel_0_1",
+        "exploded_link": "R13X_R11_A_Wheel_0_1",
+        "native_brep_sha256": "8b62bbb710703730b7f595d8695903e1664e4074bbdc5a1d1c48f8d52b29c472"
+      },
+      {
+        "name": "R11_A_Wheel_0__1",
+        "label": "R11_A_Wheel_0__1",
+        "exploded_link": "R13X_R11_A_Wheel_0__1",
+        "native_brep_sha256": "e61dd05815aaa0cdee94983124949e6c263c7230326a32ffba2bfe89bf3cd746"
+      },
+      {
+        "name": "R11_A_Wheel_1_1",
+        "label": "R11_A_Wheel_1_1",
+        "exploded_link": "R13X_R11_A_Wheel_1_1",
+        "native_brep_sha256": "2a5415db62314506b1b3a3cf06d394faf496f9a20e32f37e83f3eec62a49ded4"
+      },
+      {
+        "name": "R11_A_Wheel_1__1",
+        "label": "R11_A_Wheel_1__1",
+        "exploded_link": "R13X_R11_A_Wheel_1__1",
+        "native_brep_sha256": "1ad933795622c4866a718f5bf8d90e4c0b6ddaef12790c40b9c3f7dd9bcb5a1c"
+      },
+      {
+        "name": "R11_A_Wheel_2_1",
+        "label": "R11_A_Wheel_2_1",
+        "exploded_link": "R13X_R11_A_Wheel_2_1",
+        "native_brep_sha256": "57ddddd19fe486453e8c6c9435b35900b17ed0f7c5d8c66375eaad566e843853"
+      },
+      {
+        "name": "R11_A_Wheel_2__1",
+        "label": "R11_A_Wheel_2__1",
+        "exploded_link": "R13X_R11_A_Wheel_2__1",
+        "native_brep_sha256": "4d64b2cab517b89f935cc83fad2f667a798dc21d4e0f0cdab6b1a4c845d619f1"
+      },
+      {
+        "name": "R11_B_Axle_0",
+        "label": "R11_B_Axle_0",
+        "exploded_link": "R13X_R11_B_Axle_0",
+        "native_brep_sha256": "1500bf2b5c54e3304d41d16bd12d6398494e568c741dad6a8448f0e365ab9f2b"
+      },
+      {
+        "name": "R11_B_Axle_1",
+        "label": "R11_B_Axle_1",
+        "exploded_link": "R13X_R11_B_Axle_1",
+        "native_brep_sha256": "0b3420fc23279b9413d967a37aa7abd5088e51c8b1c20927b0d4ee3f9cf42595"
+      },
+      {
+        "name": "R11_B_Axle_2",
+        "label": "R11_B_Axle_2",
+        "exploded_link": "R13X_R11_B_Axle_2",
+        "native_brep_sha256": "ba3ab46667b1b1b3e752f32ec513f350a149a89f7e8cd225deb816f852034d28"
+      },
+      {
+        "name": "R11_B_Bearing_0_1",
+        "label": "R11_B_Bearing_0_1",
+        "exploded_link": "R13X_R11_B_Bearing_0_1",
+        "native_brep_sha256": "11abd5d95df2a5cdfbfe23a226097b5e355a112bd5ae767ced9ca4d7668ca2ff"
+      },
+      {
+        "name": "R11_B_Bearing_0__1",
+        "label": "R11_B_Bearing_0__1",
+        "exploded_link": "R13X_R11_B_Bearing_0__1",
+        "native_brep_sha256": "201fa773d471558efb5e8e373a21a031ae105094e8369348db1957e74c59e21a"
+      },
+      {
+        "name": "R11_B_Bearing_1_1",
+        "label": "R11_B_Bearing_1_1",
+        "exploded_link": "R13X_R11_B_Bearing_1_1",
+        "native_brep_sha256": "b02af4ce07a6b4618d6d47025d1106d2d4b2b0e21604d2e17f980ca6a6693dfa"
+      },
+      {
+        "name": "R11_B_Bearing_1__1",
+        "label": "R11_B_Bearing_1__1",
+        "exploded_link": "R13X_R11_B_Bearing_1__1",
+        "native_brep_sha256": "45dd368c1eb7035858ef42a8439a7f5aa23778c81df390070045bf7baa599854"
+      },
+      {
+        "name": "R11_B_Bearing_2_1",
+        "label": "R11_B_Bearing_2_1",
+        "exploded_link": "R13X_R11_B_Bearing_2_1",
+        "native_brep_sha256": "e2a3e93bd95c598c95a20661b8ae2f5b5fa32055fcc4341340193b49be65d6d5"
+      },
+      {
+        "name": "R11_B_Bearing_2__1",
+        "label": "R11_B_Bearing_2__1",
+        "exploded_link": "R13X_R11_B_Bearing_2__1",
+        "native_brep_sha256": "143dcde48d1132f934cff243b4a9889dfacc1ef9562b3455c282a6aa484fb2f4"
+      },
+      {
+        "name": "R11_B_M2BolsterNut_1",
+        "label": "R11_B_M2BolsterNut_1",
+        "exploded_link": "R13X_R11_B_M2BolsterNut_1",
+        "native_brep_sha256": "ba6771174a8600d8a3d565d70dfc297f1a6d7d4f4747267a75c1e835d5c71081"
+      },
+      {
+        "name": "R11_B_M2BolsterNut__1",
+        "label": "R11_B_M2BolsterNut__1",
+        "exploded_link": "R13X_R11_B_M2BolsterNut__1",
+        "native_brep_sha256": "5609e69232fdbee1184490dc6acddc6798cec7a671e6dc2d1ca114592664d1e6"
+      },
+      {
+        "name": "R11_B_M2BolsterScrew_1",
+        "label": "R11_B_M2BolsterScrew_1",
+        "exploded_link": "R13X_R11_B_M2BolsterScrew_1",
+        "native_brep_sha256": "adfad169675fa03edd1f2acc6531ea254471bc679f097dab2006f848bba7b7bf"
+      },
+      {
+        "name": "R11_B_M2BolsterScrew__1",
+        "label": "R11_B_M2BolsterScrew__1",
+        "exploded_link": "R13X_R11_B_M2BolsterScrew__1",
+        "native_brep_sha256": "5abeb9aa74444058af7b3b17eea6f8e7840b669969e80261f02c86ecb673b231"
+      },
+      {
+        "name": "R11_B_M2CouplerNut",
+        "label": "R11_B_M2CouplerNut",
+        "exploded_link": "R13X_R11_B_M2CouplerNut",
+        "native_brep_sha256": "18e1b1be961004ff39201936bb3c04e6ffcdb4cd7ce5a7c5d2784d2fb6753e29"
+      },
+      {
+        "name": "R11_B_M2CouplerScrew",
+        "label": "R11_B_M2CouplerScrew",
+        "exploded_link": "R13X_R11_B_M2CouplerScrew",
+        "native_brep_sha256": "01b7341979f98938a0cfb5db9282359a87688533ee9f525660a9608bf644d45c"
+      },
+      {
+        "name": "R11_B_M2KeeperNut_1",
+        "label": "R11_B_M2KeeperNut_1",
+        "exploded_link": "R13X_R11_B_M2KeeperNut_1",
+        "native_brep_sha256": "9c488052510015126b89530167cfd9d5a9746c09d913e37227f71d1d51798d20"
+      },
+      {
+        "name": "R11_B_M2KeeperNut__1",
+        "label": "R11_B_M2KeeperNut__1",
+        "exploded_link": "R13X_R11_B_M2KeeperNut__1",
+        "native_brep_sha256": "712d5be6919d8dfb10bc9b42bc662858c63fc5ead011d45ed34a100fd6c6f28b"
+      },
+      {
+        "name": "R11_B_M2KeeperScrew_1",
+        "label": "R11_B_M2KeeperScrew_1",
+        "exploded_link": "R13X_R11_B_M2KeeperScrew_1",
+        "native_brep_sha256": "3e35738cbf61553a816d72330278f1d3d15c70fab8f912ea028d27ef879e3849"
+      },
+      {
+        "name": "R11_B_M2KeeperScrew__1",
+        "label": "R11_B_M2KeeperScrew__1",
+        "exploded_link": "R13X_R11_B_M2KeeperScrew__1",
+        "native_brep_sha256": "5c771574a41381bc16df657be9c5c4e63c149e2c4a37b7aa3bbf0eb1c0ba7961"
+      },
+      {
+        "name": "R11_B_M3ButtonScrewEnvelope",
+        "label": "R11_B_M3ButtonScrewEnvelope",
+        "exploded_link": "R13X_R11_B_M3ButtonScrewEnvelope",
+        "native_brep_sha256": "8a634bde5ab1bc00752933f33375cbd9a511de302abc8887e04ff1a40c5630ec"
+      },
+      {
+        "name": "R11_B_M3Nut",
+        "label": "R11_B_M3Nut",
+        "exploded_link": "R13X_R11_B_M3Nut",
+        "native_brep_sha256": "2947c5728031525f82d2f4041390aa9549413708ddb12c2958e8d352c67433c5"
+      },
+      {
+        "name": "R11_B_PTFEWasherModified",
+        "label": "R11_B_PTFEWasherModified",
+        "exploded_link": "R13X_R11_B_PTFEWasherModified",
+        "native_brep_sha256": "cbcd62ab99199566f9ac222870de440c93374e0d33bbc062ff2165c46259974d"
+      },
+      {
+        "name": "R11_B_Sleeve",
+        "label": "R11_B_Sleeve",
+        "exploded_link": "R13X_R11_B_Sleeve",
+        "native_brep_sha256": "d79980d0f94ee0a0f064d8e534fa88567a701c5abbc105f785ddfa247254c3d6"
+      },
+      {
+        "name": "R11_B_SteelWasher",
+        "label": "R11_B_SteelWasher",
+        "exploded_link": "R13X_R11_B_SteelWasher",
+        "native_brep_sha256": "91a4e1bc97dc9f32a263dc3bb2b7b65e34a48760b6195246a79da70c715c80d4"
+      },
+      {
+        "name": "R11_B_ThrustSpacer_0_1",
+        "label": "R11_B_ThrustSpacer_0_1",
+        "exploded_link": "R13X_R11_B_ThrustSpacer_0_1",
+        "native_brep_sha256": "0da9a9a7214a286a8f542730e9f3a95276549e4c9480d127f5de3212ba797b98"
+      },
+      {
+        "name": "R11_B_ThrustSpacer_0__1",
+        "label": "R11_B_ThrustSpacer_0__1",
+        "exploded_link": "R13X_R11_B_ThrustSpacer_0__1",
+        "native_brep_sha256": "9117bb6ed82974293b9e5ca0963303e60512760541d8809804a218d37f264ef8"
+      },
+      {
+        "name": "R11_B_ThrustSpacer_1_1",
+        "label": "R11_B_ThrustSpacer_1_1",
+        "exploded_link": "R13X_R11_B_ThrustSpacer_1_1",
+        "native_brep_sha256": "2b25ac197648dc770652c4fd47e5b9b49e6b616db47a999bfe0af6adf6f48182"
+      },
+      {
+        "name": "R11_B_ThrustSpacer_1__1",
+        "label": "R11_B_ThrustSpacer_1__1",
+        "exploded_link": "R13X_R11_B_ThrustSpacer_1__1",
+        "native_brep_sha256": "4a896cf69dbad8b209bcddf2f575d2109e352de798514277195049d7505cd00e"
+      },
+      {
+        "name": "R11_B_ThrustSpacer_2_1",
+        "label": "R11_B_ThrustSpacer_2_1",
+        "exploded_link": "R13X_R11_B_ThrustSpacer_2_1",
+        "native_brep_sha256": "e91ba58cdce201d94e786225fbe9577c5dbc6653f41a258eb1f930f8a9427a9c"
+      },
+      {
+        "name": "R11_B_ThrustSpacer_2__1",
+        "label": "R11_B_ThrustSpacer_2__1",
+        "exploded_link": "R13X_R11_B_ThrustSpacer_2__1",
+        "native_brep_sha256": "19b901c4569b0b15a4e278e5f145e4d0b5fdb7414c7201957e639e94a3880ed2"
+      },
+      {
+        "name": "R11_B_Wheel_0_1",
+        "label": "R11_B_Wheel_0_1",
+        "exploded_link": "R13X_R11_B_Wheel_0_1",
+        "native_brep_sha256": "a947b84a296fc3b331508b5186df457ea5267b72dce50b72045cfa1b049633a2"
+      },
+      {
+        "name": "R11_B_Wheel_0__1",
+        "label": "R11_B_Wheel_0__1",
+        "exploded_link": "R13X_R11_B_Wheel_0__1",
+        "native_brep_sha256": "ca5bdcd9b89dc9dea512cfcf00735a6418402f7f95235c16756144ea78ce90f6"
+      },
+      {
+        "name": "R11_B_Wheel_1_1",
+        "label": "R11_B_Wheel_1_1",
+        "exploded_link": "R13X_R11_B_Wheel_1_1",
+        "native_brep_sha256": "1cc3fd43e8320a47676ac1e268e00508d41c84cc6f4ff88c0b7ce2dbacc440cf"
+      },
+      {
+        "name": "R11_B_Wheel_1__1",
+        "label": "R11_B_Wheel_1__1",
+        "exploded_link": "R13X_R11_B_Wheel_1__1",
+        "native_brep_sha256": "4488e45aa46689522454ea11959403382997c8d184c84c1e3ae7e14eebc4877d"
+      },
+      {
+        "name": "R11_B_Wheel_2_1",
+        "label": "R11_B_Wheel_2_1",
+        "exploded_link": "R13X_R11_B_Wheel_2_1",
+        "native_brep_sha256": "b593328d2c48fa587b9890e1f09523a10225d13e83466f49c1b5f14d9ad19b14"
+      },
+      {
+        "name": "R11_B_Wheel_2__1",
+        "label": "R11_B_Wheel_2__1",
+        "exploded_link": "R13X_R11_B_Wheel_2__1",
+        "native_brep_sha256": "9d3152856ad74011d6a1c8286322e2f50780591ecada286026aeb062a9554457"
+      },
+      {
+        "name": "R11_Bogie_A_Bearing_Keeper",
+        "label": "Bogie A Bearing Keeper | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_A_Bearing_Keeper",
+        "native_brep_sha256": "4b08f94a3514bfaa27585244b8298fead5fd99baeba73cbc09592901f37f3af5"
+      },
+      {
+        "name": "R11_Bogie_A_Carrier",
+        "label": "Bogie A Carrier | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_A_Carrier",
+        "native_brep_sha256": "1aa04b0f3a8cc17501091e65d9a04254ead0fedacc20b5b9585db0336849f57e"
+      },
+      {
+        "name": "R11_Bogie_A_Coupler_Arm",
+        "label": "Bogie A Coupler Arm | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_A_Coupler_Arm",
+        "native_brep_sha256": "b60951f808c051f2007529e33542b71cfd1b92a63cd9be79965b52ed20b70c99"
+      },
+      {
+        "name": "R11_Bogie_A_Pivot_Bolster",
+        "label": "Bogie A Pivot Bolster | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_A_Pivot_Bolster",
+        "native_brep_sha256": "b386e6a103a1ba65e1910e8c3332891c0b612ee5f9f8618190d9f9c84917f0d9"
+      },
+      {
+        "name": "R11_Bogie_B_Bearing_Keeper",
+        "label": "Bogie B Bearing Keeper | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_B_Bearing_Keeper",
+        "native_brep_sha256": "fae9df79969f39fa0794b230c8d605de3fe5e14b82d2d1454cc702896aaccaee"
+      },
+      {
+        "name": "R11_Bogie_B_Carrier",
+        "label": "Bogie B Carrier | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_B_Carrier",
+        "native_brep_sha256": "7861acd5d89a4a30a234545f52a9daf66e56ec283c9b971e208e347c8074227c"
+      },
+      {
+        "name": "R11_Bogie_B_Coupler_Arm",
+        "label": "Bogie B Coupler Arm | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_B_Coupler_Arm",
+        "native_brep_sha256": "252110ff5376e93b202607753074a0920ed136ca232b80c36711136b1dcb8ee1"
+      },
+      {
+        "name": "R11_Bogie_B_Pivot_Bolster",
+        "label": "Bogie B Pivot Bolster | PRINT prototype",
+        "exploded_link": "R13X_R11_Bogie_B_Pivot_Bolster",
+        "native_brep_sha256": "b1bd257bf3983aeb7d088e4e83b36798435a53049d89ec564088b31672c41b5c"
+      },
+      {
+        "name": "R12DonorBonnetBeamA",
+        "label": "Buffer beam A | 97302 plate and relieved wings",
+        "exploded_link": "R13X_R12DonorBonnetBeamA",
+        "native_brep_sha256": "552d0c1cae1d7f3b501881f47813f53dbf4059266e51418270a2eb5b5a3af8ce"
+      },
+      {
+        "name": "R12DonorBonnetBeamB",
+        "label": "Buffer beam B | 97302 plate and relieved wings",
+        "exploded_link": "R13X_R12DonorBonnetBeamB",
+        "native_brep_sha256": "9abc27d8848fccbb19a63c6c1d671e12977513c18a2bdc29842efbe63f861716"
+      },
+      {
+        "name": "R12FaceEquipmentA",
+        "label": "97302 end A | independent centre-panel and lamp fittings",
+        "exploded_link": "R13X_R12FaceEquipmentA",
+        "native_brep_sha256": "4df3367039a704ae93e81deeb23ab385ec94d62945e11bd0f0860febbdfd96a1"
+      },
+      {
+        "name": "R12FaceEquipmentB",
+        "label": "97302 end B | independent centre-panel and lamp fittings",
+        "exploded_link": "R13X_R12FaceEquipmentB",
+        "native_brep_sha256": "19339bd07e85a64ca2aa304aa043a2019ff444aeea5887fc4f5d0e50ec757bc0"
+      },
+      {
+        "name": "R12FinishCabSealA2590",
+        "label": "Cab A MinusY Driver | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2590",
+        "native_brep_sha256": "6e3ddb96a68424c2e04b13f9928f6d9adaef1091197ed589f1c603ef2513cabb"
+      },
+      {
+        "name": "R12FinishCabSealA2592",
+        "label": "Cab A PlusY Driver | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2592",
+        "native_brep_sha256": "fb393b63a4753b213089de69a518c1d6ab7a3c90838188c73513d7c60847a1e2"
+      },
+      {
+        "name": "R12FinishCabSealA2593",
+        "label": "Cab A Front Centre | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2593",
+        "native_brep_sha256": "79d10e9ab4ec18c1ea99fc2444898c482b31fecf46397b1f455f1d74e4c55c5a"
+      },
+      {
+        "name": "R12FinishCabSealA2594",
+        "label": "Cab A Front Left | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2594",
+        "native_brep_sha256": "b95d33d074684509ce3399bc3ff3a99155f95d73a510b1f2e296b7ffadb462b1"
+      },
+      {
+        "name": "R12FinishCabSealA2595",
+        "label": "Cab A Front Right | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2595",
+        "native_brep_sha256": "40fd38e9eb1d10dd222c70b770d0ce52516fbd8287afd5eafd38b3afb47343f5"
+      },
+      {
+        "name": "R12FinishCabSealA2596",
+        "label": "Cab A MinusY Door | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2596",
+        "native_brep_sha256": "27d561d5f73e3450fba600dd0cae22e0e831c1884a4823b8e89ff0cd199153e6"
+      },
+      {
+        "name": "R12FinishCabSealA2597",
+        "label": "Cab A PlusY Door | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealA2597",
+        "native_brep_sha256": "da0c05ce029a6f70b4f529c9233e01168d328912f2e265eceebdf1bcb7741536"
+      },
+      {
+        "name": "R12FinishCabSealB2590",
+        "label": "Cab B PlusY Driver | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2590",
+        "native_brep_sha256": "77807ada8808242766687bfa36dcfed44c2371dcd770cd67f181e0c088638168"
+      },
+      {
+        "name": "R12FinishCabSealB2592",
+        "label": "Cab B MinusY Driver | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2592",
+        "native_brep_sha256": "034b750f2731d4541e21d98e1676b16b16e8c4c47d46a53c422b3cfa936e6e9a"
+      },
+      {
+        "name": "R12FinishCabSealB2593",
+        "label": "Cab B Front Centre | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2593",
+        "native_brep_sha256": "bba49184fa99ceb8212431ef69da40ade5bcce857ddf3c76bf5444dcf7d66c28"
+      },
+      {
+        "name": "R12FinishCabSealB2594",
+        "label": "Cab B Front Left | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2594",
+        "native_brep_sha256": "fa733c8a59b33c763d3c20e7273d20c7b0b9c7390a1af74749b5b804a5596463"
+      },
+      {
+        "name": "R12FinishCabSealB2595",
+        "label": "Cab B Front Right | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2595",
+        "native_brep_sha256": "5da7cb06d2fe9b181500d28cad24b7fcf731530557c3722d4624982fab5f7c9b"
+      },
+      {
+        "name": "R12FinishCabSealB2596",
+        "label": "Cab B PlusY Door | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2596",
+        "native_brep_sha256": "9ef10c575b3a08e7f7ed4e203a18a140f0e618e26c38f6e14759f16d1c7b6208"
+      },
+      {
+        "name": "R12FinishCabSealB2597",
+        "label": "Cab B MinusY Door | glazing surround",
+        "exploded_link": "R13X_R12FinishCabSealB2597",
+        "native_brep_sha256": "8f2bbca66095b7ed12c4c77c748971e8989b4deb9cd02b3d5365ac28acb96939"
+      },
+      {
+        "name": "R12FinishLampIronAMinusY",
+        "label": "R08 LampIron A MinusY | metal reference only001",
+        "exploded_link": "R13X_R12FinishLampIronAMinusY",
+        "native_brep_sha256": "34321d4ccec9f364cb4a02c43fa268ff8b5969ed804a651e0cebfafe91effb8d"
+      },
+      {
+        "name": "R12FinishLampIronAPlusY",
+        "label": "R08 LampIron A PlusY | metal reference only001",
+        "exploded_link": "R13X_R12FinishLampIronAPlusY",
+        "native_brep_sha256": "78153ff8c6bb454ff2471048d326c91498997e2e406a9e513040de67bfc6fe62"
+      },
+      {
+        "name": "R12FinishLampIronBMinusY",
+        "label": "R08 LampIron B MinusY | metal reference only001",
+        "exploded_link": "R13X_R12FinishLampIronBMinusY",
+        "native_brep_sha256": "0e28e7aa231f6ed4f1970812af3586e10a374d54dbf8d7bfb2c0968078ce7622"
+      },
+      {
+        "name": "R12FinishLampIronBPlusY",
+        "label": "R08 LampIron B PlusY | metal reference only001",
+        "exploded_link": "R13X_R12FinishLampIronBPlusY",
+        "native_brep_sha256": "a91f7652204abc49f891b31e8b23c40efea6972f06e916e0dc87f3e2c40bf6bd"
+      },
+      {
+        "name": "R12FinishNoseRailAMinusY",
+        "label": "Finish NoseRail A MinusY | reference only001",
+        "exploded_link": "R13X_R12FinishNoseRailAMinusY",
+        "native_brep_sha256": "4ed20dba8eb335b47b7a88746dfa79c7b21dce614cf83674f945f228a3fb20b5"
+      },
+      {
+        "name": "R12FinishNoseRailAPlusY",
+        "label": "Finish NoseRail A PlusY | reference only001",
+        "exploded_link": "R13X_R12FinishNoseRailAPlusY",
+        "native_brep_sha256": "6323fd3d2ed964c1c3f21ca69548e93e099e4a590498d0bac2eea355cf85213e"
+      },
+      {
+        "name": "R12FinishNoseRailBMinusY",
+        "label": "Finish NoseRail B MinusY | reference only001",
+        "exploded_link": "R13X_R12FinishNoseRailBMinusY",
+        "native_brep_sha256": "1007afa62e29458e2aa9de6b426f8fdb4a390dbb8adba06022e051f7f5bf3ab0"
+      },
+      {
+        "name": "R12FinishNoseRailBPlusY",
+        "label": "Finish NoseRail B PlusY | reference only001",
+        "exploded_link": "R13X_R12FinishNoseRailBPlusY",
+        "native_brep_sha256": "15b9727a0f937ce78c2456eb32ee86ba9f056db293c55ace4512bc7830da25fe"
+      },
+      {
+        "name": "R12HornAL",
+        "label": "Cab A | twin horn L",
+        "exploded_link": "R13X_R12HornAL",
+        "native_brep_sha256": "fa40d657fc26998adf578a88da6ec5c1e61f6f920c41382d0c8ef874a7151bf0"
+      },
+      {
+        "name": "R12HornAR",
+        "label": "Cab A | twin horn R",
+        "exploded_link": "R13X_R12HornAR",
+        "native_brep_sha256": "71ccdc7b3461ba999d61ac0a753e57b1560682cb264d76b1f8d12db6d4a92851"
+      },
+      {
+        "name": "R12HornBL",
+        "label": "Cab B | twin horn L",
+        "exploded_link": "R13X_R12HornBL",
+        "native_brep_sha256": "b0f1c86270d0a4e2e7f5d5fbc4492da120292e04e2fad58b8d5b2c224c65c33e"
+      },
+      {
+        "name": "R12HornBR",
+        "label": "Cab B | twin horn R",
+        "exploded_link": "R13X_R12HornBR",
+        "native_brep_sha256": "c0eeed797d9c1eba3debc7f55d31c19e40e7a09f6544f8b9a75f9477fa2ea2e9"
+      },
+      {
+        "name": "R12WiperAMinusY",
+        "label": "Cab A | MinusY windscreen wiper",
+        "exploded_link": "R13X_R12WiperAMinusY",
+        "native_brep_sha256": "8ea6eb5821b082e64caf0e6532a8fd736cb0fa94c7eee139740bda20b5fffe4e"
+      },
+      {
+        "name": "R12WiperAPlusY",
+        "label": "Cab A | PlusY windscreen wiper",
+        "exploded_link": "R13X_R12WiperAPlusY",
+        "native_brep_sha256": "5aebfdca0f47788c829def418f50bcfec84382a15a550056b7bb9b5684e4b739"
+      },
+      {
+        "name": "R12WiperBMinusY",
+        "label": "Cab B | MinusY windscreen wiper",
+        "exploded_link": "R13X_R12WiperBMinusY",
+        "native_brep_sha256": "703a59aa83eadd1f3db3448ad7b3bbe3c02e5d4e9274354f61ebe0bef4c02c6c"
+      },
+      {
+        "name": "R12WiperBPlusY",
+        "label": "Cab B | PlusY windscreen wiper",
+        "exploded_link": "R13X_R12WiperBPlusY",
+        "native_brep_sha256": "d8d4ee026d6d0cc6f3292e69828a5e3458b1634b8d863b0b0cdffd63036cdbb9"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_Front_Centre",
+        "label": "Cab A Front Centre | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_Front_Centre",
+        "native_brep_sha256": "e4fc02b09fe15080330d401fd3a19c97f917b6091da1c1820861feb930917522"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_Front_Left",
+        "label": "Cab A Front Left | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_Front_Left",
+        "native_brep_sha256": "17734b844a0ff4d5305b54aabfc5778e05ca2de96341dc4e2c3819d38bcbcf42"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_Front_Right",
+        "label": "Cab A Front Right | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_Front_Right",
+        "native_brep_sha256": "1480da47367381075446a029edbbebb0e8e48855c45c7fc0349f63e7a5b155ff"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_MinusY_Door",
+        "label": "Cab A MinusY Door | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_MinusY_Door",
+        "native_brep_sha256": "000e1457ad7328150f39448aa3699d0e227ea04375df58916c2a32c83ed6c65a"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_MinusY_Driver",
+        "label": "Cab A MinusY Driver | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_MinusY_Driver",
+        "native_brep_sha256": "31579bceebcdf39d57284fd319128a4f51d5fe3de6fd2d7a3dcb0c377d3bfb0c"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_MinusY_ForwardQuarter",
+        "label": "Cab A MinusY ForwardQuarter | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_MinusY_ForwardQuarter",
+        "native_brep_sha256": "aeaf48798dceb4974dc7e5c61fb4f15072fb596d07397782f2b28041b0d8e676"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_PlusY_Door",
+        "label": "Cab A PlusY Door | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_PlusY_Door",
+        "native_brep_sha256": "ddbfca4774a5fff48a004555c8033e51951b6680ea86b63185a63e01400b7a52"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_PlusY_Driver",
+        "label": "Cab A PlusY Driver | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_PlusY_Driver",
+        "native_brep_sha256": "441dfb8c345becbb9984eba195a3037ed35a249d09a9b4b9c171d659466bb23e"
+      },
+      {
+        "name": "R12_Finish_Glazing_A_PlusY_ForwardQuarter",
+        "label": "Cab A PlusY ForwardQuarter | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_A_PlusY_ForwardQuarter",
+        "native_brep_sha256": "c6332c3d21e4d88429e7fd6a7cbca46536fbdcdb6109b3dfa2e89c59de81482e"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_Front_Centre",
+        "label": "Cab B Front Centre | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_Front_Centre",
+        "native_brep_sha256": "c6ff2279509d2ec9dfddd0f0319380e6cb00782916fe8c0ad7b4275714bfd66b"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_Front_Left",
+        "label": "Cab B Front Left | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_Front_Left",
+        "native_brep_sha256": "39d6dc69e2f4337dc6f6e488018225421c25200a73bff259a4ca752aec8f613a"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_Front_Right",
+        "label": "Cab B Front Right | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_Front_Right",
+        "native_brep_sha256": "2f5ba760d1bc62a7abfb5b34a8d665d3af81b4b27cde45a140628eea1fbcf591"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_MinusY_Door",
+        "label": "Cab B MinusY Door | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_MinusY_Door",
+        "native_brep_sha256": "bbeb975e5d3ac2e82acbdf9f3ae24d2104e49e1a5fda378c670a06ee07f6d69a"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_MinusY_Driver",
+        "label": "Cab B MinusY Driver | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_MinusY_Driver",
+        "native_brep_sha256": "f6ea5a76dfc37f0a1d8a03262ead58ff7834e89bf239a89ad757704b42480e89"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_MinusY_ForwardQuarter",
+        "label": "Cab B MinusY ForwardQuarter | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_MinusY_ForwardQuarter",
+        "native_brep_sha256": "f485167f8077142bdca9c43d00747b8167b6c59251495a137cc1be307a73c4cc"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_PlusY_Door",
+        "label": "Cab B PlusY Door | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_PlusY_Door",
+        "native_brep_sha256": "47613b6333c99e00fdff29df4bf1892b61739cc89d9609e538aa64a2e758cfed"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_PlusY_Driver",
+        "label": "Cab B PlusY Driver | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_PlusY_Driver",
+        "native_brep_sha256": "223c14fcc51b797c1b0d618a965adab578385d7c3203ceb3614f80a591efb16b"
+      },
+      {
+        "name": "R12_Finish_Glazing_B_PlusY_ForwardQuarter",
+        "label": "Cab B PlusY ForwardQuarter | clear PET",
+        "exploded_link": "R13X_R12_Finish_Glazing_B_PlusY_ForwardQuarter",
+        "native_brep_sha256": "4b1c4cc74b46cc5233018dd46f94372e708b0ef27318e97507e0a59249f06f61"
+      },
+      {
+        "name": "R13BonnetA",
+        "label": "Bonnet A | removable, pinned",
+        "exploded_link": "R13X_R13BonnetA",
+        "native_brep_sha256": "befa9603081c34d3747a49e8841c0a2123733208499ce6ba7402521cd235ddf2"
+      },
+      {
+        "name": "R13BonnetB",
+        "label": "Bonnet B | removable, pinned",
+        "exploded_link": "R13X_R13BonnetB",
+        "native_brep_sha256": "1ccea6d54bf16cc0660ef2824b52c316239aee1c729c96b9039e765a8f4e7213"
+      },
+      {
+        "name": "R13BonnetPinAMinusY",
+        "label": "Bonnet A | removable brass retainer MinusY",
+        "exploded_link": "R13X_R13BonnetPinAMinusY",
+        "native_brep_sha256": "628e1e372e20c4669f3cf083d44c3a4bfd9d33096c607a2fff16f325ce8896bf"
+      },
+      {
+        "name": "R13BonnetPinAPlusY",
+        "label": "Bonnet A | removable brass retainer PlusY",
+        "exploded_link": "R13X_R13BonnetPinAPlusY",
+        "native_brep_sha256": "ffcf48adbbabe831e59666466b81d87cfb7a2a5237c5c656d1322333482da860"
+      },
+      {
+        "name": "R13BonnetPinBMinusY",
+        "label": "Bonnet B | removable brass retainer MinusY",
+        "exploded_link": "R13X_R13BonnetPinBMinusY",
+        "native_brep_sha256": "da8c3fa4d8b8e73f00c4ad8cc38f569720e6677cef89a6447553c03df6aefe81"
+      },
+      {
+        "name": "R13BonnetPinBPlusY",
+        "label": "Bonnet B | removable brass retainer PlusY",
+        "exploded_link": "R13X_R13BonnetPinBPlusY",
+        "native_brep_sha256": "b72fc49e3939dba196892dca96f49079bf88f24ca6ccc8ac9d769d8b09bbc218"
+      },
+      {
+        "name": "R13RetainedCabA",
+        "label": "Cab A | bonnet receivers",
+        "exploded_link": "R13X_R13RetainedCabA",
+        "native_brep_sha256": "1afd50f988dff1521262f15981bf3cbb795a4837e13c2db3b8ce7b5e283d7bfd"
+      },
+      {
+        "name": "R13RetainedCabB",
+        "label": "Cab B | bonnet receivers",
+        "exploded_link": "R13X_R13RetainedCabB",
+        "native_brep_sha256": "25eddf6b415a2887863538996e308c38bd300829aebc7b315b656f6f1af17fdc"
+      },
+      {
+        "name": "RightEave01Insert",
+        "label": "Grille Right Eave01 | PRINT",
+        "exploded_link": "R13X_RightEave01Insert",
+        "native_brep_sha256": "2a6603bd6758dde666756fdaaae893327305489c438fa355ea6f18ef8ad0cb2a"
+      },
+      {
+        "name": "RightEave02Insert",
+        "label": "Grille Right Eave02 | PRINT",
+        "exploded_link": "R13X_RightEave02Insert",
+        "native_brep_sha256": "e5a134b0d089a95a829c0c7b0953bff0f96301834df4d6a1ee9bc26318a0047d"
+      },
+      {
+        "name": "RightEave03Insert",
+        "label": "Grille Right Eave03 | PRINT",
+        "exploded_link": "R13X_RightEave03Insert",
+        "native_brep_sha256": "a0966751b4ffc030e8506657a69ba56d7796c94a6175cf53d2fccedb1b94f687"
+      },
+      {
+        "name": "RightEave04Insert",
+        "label": "Grille Right Eave04 | PRINT",
+        "exploded_link": "R13X_RightEave04Insert",
+        "native_brep_sha256": "5450f7457f21c72411b2d10a0590e39dbae6062671f11c71eddc918dfcbc9ded"
+      },
+      {
+        "name": "RightEave05Insert",
+        "label": "Grille Right Eave05 | PRINT",
+        "exploded_link": "R13X_RightEave05Insert",
+        "native_brep_sha256": "ceca822c44a468a25e6e17971cd78c5c71c2dd07b34324d068e3a45e9ac38351"
+      },
+      {
+        "name": "RightMidLowerInsert",
+        "label": "Grille Right Midlower | PRINT",
+        "exploded_link": "R13X_RightMidLowerInsert",
+        "native_brep_sha256": "e7752425df4e831628e0d8a9889105ce1f3d77858d5eddc450f2d675d58da916"
+      },
+      {
+        "name": "RightMidUpperAInsert",
+        "label": "Grille Right Miduppera | PRINT",
+        "exploded_link": "R13X_RightMidUpperAInsert",
+        "native_brep_sha256": "a227b33c219360062575dde3f12519dc0d39ea13d7519bbbc910a8fa743dc3a2"
+      },
+      {
+        "name": "RightMidUpperBInsert",
+        "label": "Grille Right Midupperb | PRINT",
+        "exploded_link": "R13X_RightMidUpperBInsert",
+        "native_brep_sha256": "d1e8da169a06d3a1c7247180d051c3af4ba969fa5a8cc537f001884d2e935eac"
+      },
+      {
+        "name": "RightRadiatorInsert",
+        "label": "Grille Right Radiator | PRINT",
+        "exploded_link": "R13X_RightRadiatorInsert",
+        "native_brep_sha256": "f9e3788653bb3a860b8cfca2662f802355ed8ef9d7c48134667179fc60116cfb"
+      },
+      {
+        "name": "RightTallVentInsert",
+        "label": "Grille Right Tallvent | PRINT",
+        "exploded_link": "R13X_RightTallVentInsert",
+        "native_brep_sha256": "12ce5495d5e01b4cfe6a864847ddac4439662a1cd0768ba54de282dbe68247cd"
+      },
+      {
+        "name": "RoofFanGrilleNative",
+        "label": "Roof Fan Grille | PRINT",
+        "exploded_link": "R13X_RoofFanGrilleNative",
+        "native_brep_sha256": "0a3b681090d0603ebd63b0b34d96b0e553772b3aca65f28667ad5af15e187cc6"
+      },
+      {
+        "name": "RoofFinishedNativeDetails",
+        "label": "Central Roof | PRINT",
+        "exploded_link": "R13X_RoofFinishedNativeDetails",
+        "native_brep_sha256": "0f7514029a5796b49eb9e169a53e0f4c21088a6ffddf2932b7ba109045df40ae"
+      },
+      {
+        "name": "Sideframe_A_Left",
+        "label": "Sideframe B Left | PRINT001",
+        "exploded_link": "R13X_Sideframe_A_Left",
+        "native_brep_sha256": "2909637efe49f05478ad874b5672abe5a7403a3d61920339a2ecf8114d92fee2"
+      },
+      {
+        "name": "Sideframe_A_Right",
+        "label": "Sideframe B Right | PRINT001",
+        "exploded_link": "R13X_Sideframe_A_Right",
+        "native_brep_sha256": "908ab924216a11020fc6b322c45c1fabaefa0524e76d6bb226115119f2447f2c"
+      },
+      {
+        "name": "Sideframe_B_Left",
+        "label": "Sideframe A Left | PRINT",
+        "exploded_link": "R13X_Sideframe_B_Left",
+        "native_brep_sha256": "b5fc8740903a268758bce667a2c3439392f7dda3e23f4fa7726996a6877f5686"
+      },
+      {
+        "name": "Sideframe_B_Right",
+        "label": "Sideframe A Right | PRINT",
+        "exploded_link": "R13X_Sideframe_B_Right",
+        "native_brep_sha256": "565259581ec1fedfd41e667a127c0e44500a621aee3e9a0edf9ecc3e846a18be"
+      },
+      {
+        "name": "TankModule",
+        "label": "TankModule | PRINT",
+        "exploded_link": "R13X_TankModule",
+        "native_brep_sha256": "703bb5448376dbf549b20f043fc0297e0f997f8007057369af7de91d8d3362b3"
+      }
+    ]
+  },
+  "manufacturing": {
+    "stl_counts": {
+      "Resin_visible": 87,
+      "FDM_structural": 17,
+      "Fit_mechanism": 10,
+      "Fit_sill": 8,
+      "Fit_bonnet": 8,
+      "Fit_glazing": 5,
+      "PET_templates": 2
+    },
+    "stl_index": "Manufacture/Parts_and_fit_trials.csv",
+    "template_panes": 18,
+    "print_plates": [
+      "Manufacture/X1C/R13_X1C_01_Interface_gauges.3mf",
+      "Manufacture/X1C/R13_X1C_02_Bogie_carrier_and_keeper.3mf",
+      "Manufacture/X1C/R13_X1C_03_Pivot_bridge_mount.3mf"
+    ],
+    "physical_trials": "NOT RUN"
+  },
+  "provenance": {
+    "release_packages": [
+      {
+        "file": "Class97302_R13_Complete_Project.zip",
+        "bytes": 152806002,
+        "sha256": "73e55ac78258d4b04c47a7afa0177f4ef8b23581a6a48b54eea5208ec840eb88",
+        "entries": 254,
+        "repository_content": "All 254 members preserved byte-for-byte under sources/R13."
+      },
+      {
+        "file": "Class97302_R13_First_Fit_Trials.zip",
+        "bytes": 1699356,
+        "sha256": "ae32e4c358b7d14d9e21def2d4728314fc084859a75d47eaf0eb1f2c1ca355d1",
+        "entries": 49,
+        "repository_content": "Original companion archive recorded for provenance."
+      }
+    ],
+    "delivered_checksum_file": {
+      "path": "SHA256SUMS.txt",
+      "sha256": "b67def7928f48ef79dc7c629843778e2a26a853b563357b03f2015c371c4335f",
+      "bytes": 28124
+    },
+    "native_rebuild": {
+      "entry_point": "Source/rebuild_release.py",
+      "immediate_input": "Class97302_Native_Modular_R12.FCStd",
+      "verified_independent_rebuild": "Verification/R13_Independent_Source_Rebuild.json",
+      "identity_record": "Verification/Source_identity.json",
+      "historical_inputs": {
+        "Class37_37025_Native_R02.FCStd": {
+          "bytes": 44220972,
+          "sha256": "dc91f3e2ee0d7f9a2653e527c8698cc8ca4164a0b407fafc7c17bb2a4627cdd9"
+        },
+        "BR_3D_Modelling_Reference_Guide_R01.pdf": {
+          "bytes": 526982,
+          "sha256": "73f0f59db6c790e951fb43b3d1033a89d321ea7307a89ada37b5189cc5304377"
+        },
+        "Class97302_R13_Engineering_Candidate_Pack.zip": {
+          "bytes": 8353011,
+          "sha256": "50f753865a5ddc72e93206f02dff11b4adf61df7161cb58b2da74743eb0e31c1"
+        },
+        "Class97302_R12_Review_Pack.zip": {
+          "bytes": 2883372,
+          "sha256": "ce210efd1ba046f35697d65646a546ea2740b656e8227e931793dc0db09f22a6"
+        },
+        "BR_3D_Modelling_Standard_R01.txt": {
+          "bytes": 27181,
+          "sha256": "9f6588fdf85a156de56bd62bb40b52af33f8b6ec06e3648385efb4f84af737f4"
+        },
+        "Class97302_Native_Modular_R12.FCStd": {
+          "bytes": 79675897,
+          "sha256": "9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b"
+        },
+        "anchored-donor/Class37_37025_Native_R02.FCStd": {
+          "bytes": 59025999,
+          "sha256": "eb858be79157f673fa086471600d92e9029b5e53f3d2a26417aa2ca0e0ca0c4e"
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "Class97302_Native_Modular_R13.FCStd",
+      "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+      "bytes": 92535510
+    },
+    {
+      "path": "Class97302_R13_Engineering_Verification.pdf",
+      "sha256": "46faad21fa01ad3be1cc5f3d49a2f9f8540ced465c14f496b4519a55df941933",
+      "bytes": 1490105
+    },
+    {
+      "path": "Editing_and_Assembly.md",
+      "sha256": "69e66f1d6f9c6324584e23700b7d12785dd2456ca7ff5e9f47119d511535da4d",
+      "bytes": 3697
+    },
+    {
+      "path": "Manufacture/Candidate_to_release_17_trials.csv",
+      "sha256": "550f46c8815738602c03b368afa5a57d4e93bdef3fc1924fb46747d29c7c85f7",
+      "bytes": 5268
+    },
+    {
+      "path": "Manufacture/End_and_trial_mesh_intersections.json",
+      "sha256": "264a16c0de0302ceab964412ad8ef791a6cb41b335341e9ce342deab45931faf",
+      "bytes": 34544
+    },
+    {
+      "path": "Manufacture/End_shell_mesh_surface_samples.json",
+      "sha256": "e807f811bcf1031372b6a1e7aa45f2226f9fc6489eee4cc09ce7841250d277eb",
+      "bytes": 41584
+    },
+    {
+      "path": "Manufacture/FDM_structural/Chassis_A_Final.stl",
+      "sha256": "1f42b1d7fce75c50264f6c1e17622bedb1122d92e20968d0b042bbec27940782",
+      "bytes": 287484
+    },
+    {
+      "path": "Manufacture/FDM_structural/Chassis_B_Final.stl",
+      "sha256": "ffabf93e0f0193297df29859eb1ae4b070491643d2894c1789cef0073fa5b1cc",
+      "bytes": 287084
+    },
+    {
+      "path": "Manufacture/FDM_structural/Common_Motor_Tray.stl",
+      "sha256": "31b8434dd7cfb6511f540084bfa740f74fdddbf859047eb96ddfec796a51caaf",
+      "bytes": 134884
+    },
+    {
+      "path": "Manufacture/FDM_structural/Key_1_1.stl",
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "bytes": 684
+    },
+    {
+      "path": "Manufacture/FDM_structural/Key_1__1.stl",
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "bytes": 684
+    },
+    {
+      "path": "Manufacture/FDM_structural/Key__1_1.stl",
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "bytes": 684
+    },
+    {
+      "path": "Manufacture/FDM_structural/Key__1__1.stl",
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "bytes": 684
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11RevisedPivot_Bridge_A.stl",
+      "sha256": "e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5",
+      "bytes": 117284
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11RevisedPivot_Bridge_B.stl",
+      "sha256": "e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5",
+      "bytes": 117284
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_A_Bearing_Keeper.stl",
+      "sha256": "c778753964f56c8b5302351604a51d0464d60527d58304bddb538c39e0b05d2f",
+      "bytes": 331284
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_A_Carrier.stl",
+      "sha256": "5d741d5fcb33c6beab94d484ddf5e3813e510c200222c9f083694e4d67dca475",
+      "bytes": 528884
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_A_Coupler_Arm.stl",
+      "sha256": "df1da1f08f522cee4aee7abd36cb18c327bf42312a19002f973aca20b8359ea3",
+      "bytes": 31484
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_A_Pivot_Bolster.stl",
+      "sha256": "e973c6c7abb29cb993b5e24beea1cb54634436c7d9ad9df4762365e2af563b42",
+      "bytes": 119284
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_B_Bearing_Keeper.stl",
+      "sha256": "3b408b27062eddd221e6712dad9d4689a6864b7041652061050c1d5ad8eaf38f",
+      "bytes": 331284
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_B_Carrier.stl",
+      "sha256": "b5e0fb91745c4cfa55054f4a3a9d717b173afd5c480c7e45bbb70a14729a7c44",
+      "bytes": 528884
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_B_Coupler_Arm.stl",
+      "sha256": "0600b0cf25ac147a0aa906de7e12efc89767badd091e59787eb5b8843a5f7afc",
+      "bytes": 31484
+    },
+    {
+      "path": "Manufacture/FDM_structural/R11_Bogie_B_Pivot_Bolster.stl",
+      "sha256": "2e6ed6ed8e9cf24e9f4d7d77799bb328d7399622d74703510fa3dbff7ff553f1",
+      "bytes": 119284
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_A_MinusY_Bonnet.stl",
+      "sha256": "cfb4dab202b7ec05384427646ae0e9edfbe73c02693a1a5b78cf116a0afc83b0",
+      "bytes": 31784
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_A_MinusY_Cab.stl",
+      "sha256": "966e819495c02f135a3ed3b0ea3f2da1b7f7ea131567a4daf1489d0ebb9e960e",
+      "bytes": 3084
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_A_PlusY_Bonnet.stl",
+      "sha256": "eefbf401e23af35c8a629c751d474d08ce944aea569b76175a39546bc26c8fb2",
+      "bytes": 31084
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_A_PlusY_Cab.stl",
+      "sha256": "cabf73756b636235cadf8a8ab8daf519b0bbc4b5dd77f19a19cd0d083167ca60",
+      "bytes": 2884
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_gauge_total_100um.stl",
+      "sha256": "d81557479175f238f313ac7e8d0da678236df8c7129eaec3fb37838acc939999",
+      "bytes": 1484
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_gauge_total_200um.stl",
+      "sha256": "f5992047a5b53941bb90972b1773b9642e9080f4593d2be90b0501baaddd53dc",
+      "bytes": 1484
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_gauge_total_300um.stl",
+      "sha256": "152ccc7453249df32b14ae8f800ceacff75e182578d68a755fff62e26dea5613",
+      "bytes": 1484
+    },
+    {
+      "path": "Manufacture/Fit_bonnet/Lock_tongue_2000x1400um.stl",
+      "sha256": "f97c58a31dad6d0fa913ccfa602dbb6c7e7f4c7cda816ab75961a6a1073cd1da",
+      "bytes": 1484
+    },
+    {
+      "path": "Manufacture/Fit_glazing/Glazing_Seat_A_Driver_MinusY.stl",
+      "sha256": "03efe64fb76284c2e5d0f970282490467c42d19a8850a4ed416b9b19b8ecbc65",
+      "bytes": 936784
+    },
+    {
+      "path": "Manufacture/Fit_glazing/Glazing_Seat_A_Front_Centre.stl",
+      "sha256": "5cb35566c251537371e0f058027eff57db88f9ad30f5afb1c3d93934db8f1def",
+      "bytes": 494284
+    },
+    {
+      "path": "Manufacture/Fit_glazing/PET_flat_gauge_100um.stl",
+      "sha256": "d5b16c63aa57a264cc0241fb279106c73e6db04678d07726e3e86150e8db59b9",
+      "bytes": 2484
+    },
+    {
+      "path": "Manufacture/Fit_glazing/PET_flat_gauge_200um.stl",
+      "sha256": "79fafe4d5d1967dabea711d7ff8391b35e714a1f2900093c49a73a719685e8b6",
+      "bytes": 2484
+    },
+    {
+      "path": "Manufacture/Fit_glazing/PET_flat_gauge_300um.stl",
+      "sha256": "c240b5aad83bfa2398eab8ea50047662ed1ed53e11b9fd86cbc2409d0c98fbef",
+      "bytes": 2484
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/Coupon_Actual_Key.stl",
+      "sha256": "4f1068860b1bc03596597b3932ef93ff6bd1e3cf947ca3dfcc643d192a9df888",
+      "bytes": 684
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/Coupon_Body_Key_Receiver.stl",
+      "sha256": "589149b9b65466183bad54b374eec5d13f730baa9373a2a5c263dff4774a9852",
+      "bytes": 1484
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/Coupon_Cab_Key_Receiver.stl",
+      "sha256": "aac8d841235afab174c5dfeb4025e659a5f7194459c7e4df31b12fad98d7b8f1",
+      "bytes": 1484
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/Coupon_M2_Final.stl",
+      "sha256": "d771a951bee375261a6ce5d420f1544d5c4e28fd991a3a6b3f0c81612b813549",
+      "bytes": 30884
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/R11BearingCouponLower.stl",
+      "sha256": "65c43da3c2e70cdc149178780daaec51b92cde17bf361b95861d11423542db0b",
+      "bytes": 187084
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/R11BearingCouponUpper.stl",
+      "sha256": "9bc9ae29c590924abf4fc17d3655144e00f1d09d4acb69c25015bab6f39d1a1c",
+      "bytes": 190084
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/R11NEMCoupon.stl",
+      "sha256": "22a9e16551541876be869bf57da58f5a171efc0d2da5e076b21587d93ea97b15",
+      "bytes": 1684
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/R11PivotCoupon.stl",
+      "sha256": "1442811aa94bc669843ac45b97e78c9f17215eb2ff41e6c9ac1762eb30df103b",
+      "bytes": 87684
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/R13_Mount_A_Right_Bridge.stl",
+      "sha256": "357aecdd5a35273ebabc4b3a345d9ed77e58e5439a351f0aa05cc1dbdfdf426b",
+      "bytes": 30084
+    },
+    {
+      "path": "Manufacture/Fit_mechanism/R13_Mount_A_Right_Chassis.stl",
+      "sha256": "e27aa5c1c89d26131f03c5da26d27f75b63a0e573c1f6b64ccc5f1477f0fc28c",
+      "bytes": 32584
+    },
+    {
+      "path": "Manufacture/Fit_sill/Registered_sill_A_MinusY.stl",
+      "sha256": "056770b69b64dc81df91cd61b418e8516e6d7f7bad4926fa718ec0a6762e0f4c",
+      "bytes": 192584
+    },
+    {
+      "path": "Manufacture/Fit_sill/Registered_sill_A_PlusY.stl",
+      "sha256": "fe009473c2ae43fa2cc1726627c7810c5caf5ba43176f896dad1e3f572188575",
+      "bytes": 200284
+    },
+    {
+      "path": "Manufacture/Fit_sill/Registered_sill_B_MinusY.stl",
+      "sha256": "ffd0c91ce96a07030e0d4d74f700f73ef4d050dd0aed15a213d34fac3f2b7a34",
+      "bytes": 200284
+    },
+    {
+      "path": "Manufacture/Fit_sill/Registered_sill_B_PlusY.stl",
+      "sha256": "c1a54adad343b32827a4f4359df906246d3738122c627c1d0c15678f57d6cfb7",
+      "bytes": 192584
+    },
+    {
+      "path": "Manufacture/Fit_sill/Sill_A_Bonnet.stl",
+      "sha256": "859f16656fc53750c0dbb301e897f55c9e41cb2be717aa92d3bf354a3c931534",
+      "bytes": 149784
+    },
+    {
+      "path": "Manufacture/Fit_sill/Sill_A_Cab.stl",
+      "sha256": "8773291294637884cc252884cacb28d1e52c3c7ddd5645d0eb257ba77a22c69f",
+      "bytes": 66984
+    },
+    {
+      "path": "Manufacture/Fit_sill/Sill_B_Bonnet.stl",
+      "sha256": "84d1985338a3896e5e60d32aa570186e68fa52a24865f9347cc9a94dcc6b2ee3",
+      "bytes": 149784
+    },
+    {
+      "path": "Manufacture/Fit_sill/Sill_B_Cab.stl",
+      "sha256": "d2ef90b12c6fd21f5847c2b4d32b3de16ce9d2b2b3cb95dde946cec1b35540b9",
+      "bytes": 66984
+    },
+    {
+      "path": "Manufacture/Lower_roll_distance_witnesses.json",
+      "sha256": "48a5d49060f071831bc782c1b0e91794765bb01347161db02fbdb6cb26c11675",
+      "bytes": 1243
+    },
+    {
+      "path": "Manufacture/Meshes_all.json",
+      "sha256": "6be70f362eb34b7c8535060c7f9a65da0c680d33407c1743f9584c1b82e28dba",
+      "bytes": 170054
+    },
+    {
+      "path": "Manufacture/PET_templates/Cab_glazing_18_panes_A4_1to1.pdf",
+      "sha256": "d74468c7e41ab8442800d5379652886aca4150fb4b3457923990053a82eef059",
+      "bytes": 25730
+    },
+    {
+      "path": "Manufacture/PET_templates/Cab_glazing_18_panes_true_plane_1to1.svg",
+      "sha256": "3dc2daba8762a9f5c1a4b81b5d6b44ee25da51f1fb40893adf98df89af0f9361",
+      "bytes": 41540
+    },
+    {
+      "path": "Manufacture/PET_templates/Cab_glazing_outline_dimensions.json",
+      "sha256": "513b081396931731685f2dd35d07ce1c804da7603417595f183eb6546cead07a",
+      "bytes": 5457
+    },
+    {
+      "path": "Manufacture/PET_templates/Film_A_Front_Centre.stl",
+      "sha256": "8d0cfc4339537f336b2622b176c705718e1737cd9c99160f12cb81a407936f90",
+      "bytes": 132184
+    },
+    {
+      "path": "Manufacture/PET_templates/Film_A_MinusY_Driver.stl",
+      "sha256": "fc90b94ce7ad6e749821100ccab2831184fc8c82bd50fd40c5e17b17314d9822",
+      "bytes": 198384
+    },
+    {
+      "path": "Manufacture/Parts_and_fit_trials.csv",
+      "sha256": "9e2b024c0d27b178033b8003310c34dda6245ea9e64f18a191817c5df3bd4c8f",
+      "bytes": 27511
+    },
+    {
+      "path": "Manufacture/Print_and_fit_trials.md",
+      "sha256": "2aa6ce7d6cf973fb730e5c92790e2551faa283987cc83f53ca0fa4837a1ebea8",
+      "bytes": 5904
+    },
+    {
+      "path": "Manufacture/Resin_visible/BodyFinishedNativeDetails.stl",
+      "sha256": "8a6cc1614a31d5dc57f2d129eed876fdb3baaad8ba032ddade6aad9af0e40b71",
+      "bytes": 3661484
+    },
+    {
+      "path": "Manufacture/Resin_visible/Buffer_A_Left.stl",
+      "sha256": "249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa",
+      "bytes": 143884
+    },
+    {
+      "path": "Manufacture/Resin_visible/Buffer_A_Right.stl",
+      "sha256": "249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa",
+      "bytes": 143884
+    },
+    {
+      "path": "Manufacture/Resin_visible/Buffer_B_Left.stl",
+      "sha256": "342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274",
+      "bytes": 143884
+    },
+    {
+      "path": "Manufacture/Resin_visible/Buffer_B_Right.stl",
+      "sha256": "342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274",
+      "bytes": 143884
+    },
+    {
+      "path": "Manufacture/Resin_visible/Cab_A_Interior.stl",
+      "sha256": "739d9cfeed3bc225f11ef6bd68c172379919c9b0fb214077cd06d2da01a00c8a",
+      "bytes": 6284
+    },
+    {
+      "path": "Manufacture/Resin_visible/Cab_B_Interior.stl",
+      "sha256": "c646ee7a317c8facb718878485480f443e6506cf6e163ad0d228e0c704bdad12",
+      "bytes": 6284
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftEave01Insert.stl",
+      "sha256": "05bc1b0a6583ce41cdf9dec760dfacef8afe8f3dd2a9bab39605ced343b165e8",
+      "bytes": 17084
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftEave02Insert.stl",
+      "sha256": "8ba8b64f3a56b52ebd423a1e8d7c06472b546de54dd02e401332566fb1cd310e",
+      "bytes": 17084
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftEave03Insert.stl",
+      "sha256": "9c3206ae16881ca772458cefb9e08556823adf9cca82dedde0e995a951f32123",
+      "bytes": 17084
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftEave04Insert.stl",
+      "sha256": "97b92ced69b18175028b1e48cc89eecb7e215a70e80d299b205565a04fb6b311",
+      "bytes": 17084
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftEave05Insert.stl",
+      "sha256": "a462afe8391dddbc235a61af262df4992df86972634288a4667ad62bec756319",
+      "bytes": 17084
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftEave06Insert.stl",
+      "sha256": "c17c0f8453ebc1a08d26f294daa5609492953f78b93e4bc8972cf66911448b85",
+      "bytes": 17084
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftMidLowerInsert.stl",
+      "sha256": "1651f1f826a995fb443333c8413ed70b0554efbf8e1f8b77b8c97b884d9023d0",
+      "bytes": 14284
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftMidUpperAInsert.stl",
+      "sha256": "6d9d1718c9a0770ec62905b25beea88b8cdaef839a64c68c0666b815f969b8b5",
+      "bytes": 14284
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftMidUpperBInsert.stl",
+      "sha256": "e221ad39e9ebfd691a9dde655ad311283c6b32f4907c536ca9067d2f3adf657b",
+      "bytes": 14284
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftRadiatorInsert.stl",
+      "sha256": "272acfb79ec7d7a669cfde4909712548e5004fab30b3fcebbf3ea00d0f172da7",
+      "bytes": 30484
+    },
+    {
+      "path": "Manufacture/Resin_visible/LeftTallVentInsert.stl",
+      "sha256": "4f6b6e5aa6c87625a09542a20011100eff8444e8fef717b3e7eb77b878fd2948",
+      "bytes": 21484
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_A_L1.stl",
+      "sha256": "640e30c7c2fb035ba3f59ca9f1632593f2ce1f7518ab23f628cc206bbd846e39",
+      "bytes": 26684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_A_L2.stl",
+      "sha256": "71af0fb87eca69efe57bec3a64eb8c4c41c8ecb6a03dd4125d53cebd9e1ca4a4",
+      "bytes": 26684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_A_R1.stl",
+      "sha256": "0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545",
+      "bytes": 52684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_A_R2.stl",
+      "sha256": "0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545",
+      "bytes": 52684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_B_L1.stl",
+      "sha256": "79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6",
+      "bytes": 26684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_B_L2.stl",
+      "sha256": "79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6",
+      "bytes": 26684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_B_R1.stl",
+      "sha256": "e4989681e81c97aae0872571a8f8171c9c8fac7da8f32d84240f54bdde144158",
+      "bytes": 52684
+    },
+    {
+      "path": "Manufacture/Resin_visible/Nose_Grille_B_R2.stl",
+      "sha256": "4ff99af5390e8ce4f582f6fb17bdd1e9274b046c3aaa45c52ae26276ef06f721",
+      "bytes": 52684
+    },
+    {
+      "path": "Manufacture/Resin_visible/R03_LeftNameplateLettered.stl",
+      "sha256": "416f78d2bebb0ed30ab997d404b58e6564aeb2a03611b96a91d6ea2b2333047f",
+      "bytes": 2154684
+    },
+    {
+      "path": "Manufacture/Resin_visible/R03_RightNameplateLettered.stl",
+      "sha256": "e20a154cf8b7f345782756aca00f2764e7825cf21838a60c4aa5a6f743abf5cc",
+      "bytes": 1468684
+    },
+    {
+      "path": "Manufacture/Resin_visible/R08BeamDetailA.stl",
+      "sha256": "d810eac1fd80d6d6378d4f4951b36036f8db43c301cc82ee9b07f1237a3f834c",
+      "bytes": 174284
+    },
+    {
+      "path": "Manufacture/Resin_visible/R08BeamDetailB.stl",
+      "sha256": "b7f58daac949d2a0b04e11b181f0e6dd2d4bb02432a3deca12c271aae481bb30",
+      "bytes": 174284
+    },
+    {
+      "path": "Manufacture/Resin_visible/R09UnderframePanelALeft.stl",
+      "sha256": "0a18e1fef844f65714577617daf5afbcc2a6845e4c8fa2ce91484cd0eb8c5f7a",
+      "bytes": 89684
+    },
+    {
+      "path": "Manufacture/Resin_visible/R09UnderframePanelARight.stl",
+      "sha256": "8e8b655d45e93b64df9804da461f891886bc8f98b8de6f4170a984cf1fb22d1d",
+      "bytes": 89684
+    },
+    {
+      "path": "Manufacture/Resin_visible/R09UnderframePanelBLeft.stl",
+      "sha256": "1f20f10084684bb5bdda838f9d200fb488f87582a6c6b68644df53ad753976bf",
+      "bytes": 59084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R09UnderframePanelBRight.stl",
+      "sha256": "cc7944cdc696c8ccf7ac7c625a80151f5adacf26636502c226b56d6f0d8ecf5c",
+      "bytes": 59084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_A_Left_Inner.stl",
+      "sha256": "216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_A_Left_Outer.stl",
+      "sha256": "2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_A_Right_Inner.stl",
+      "sha256": "bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_A_Right_Outer.stl",
+      "sha256": "90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_B_Left_Inner.stl",
+      "sha256": "2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_B_Left_Outer.stl",
+      "sha256": "216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_B_Right_Inner.stl",
+      "sha256": "90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R10Brake_Cylinder_B_Right_Outer.stl",
+      "sha256": "bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46",
+      "bytes": 236084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12DonorBonnetBeamA.stl",
+      "sha256": "a88c7fc7618b81b1058dc19760dd07ffb800b0b0028a40861c25c492c3433e98",
+      "bytes": 151284
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12DonorBonnetBeamB.stl",
+      "sha256": "0199236d49b9b24953d1118281ae069a9c25ce62394b05839edefa488a309c0a",
+      "bytes": 151284
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12FaceAHeadlight.stl",
+      "sha256": "9d8025e1f26f6298dd4cc8cefbf9b3c28507e016a0463d081c25fa67dfe36359",
+      "bytes": 60284
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12FaceAMUSocketLeft.stl",
+      "sha256": "a88709096ee739d2b35c9f50b3860d10177935ed7c73cf3292999497d5fde171",
+      "bytes": 7184
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12FaceAMUSocketRight.stl",
+      "sha256": "79deb421c2052d2b9ca2c79d5548a3e4b1844f18c790c7101a0be9f3e1ae50d9",
+      "bytes": 5084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12FaceBHeadlight.stl",
+      "sha256": "289b87a7c913e75a2bca37895f9fc3580b3b09f198ad1082550436db05cd046f",
+      "bytes": 60284
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12FaceBMUSocketLeft.stl",
+      "sha256": "db629fc6cffcde9120d9b0772eeaf8772b9ae89a2beb9650fc76bbf1e6104e99",
+      "bytes": 7184
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12FaceBMUSocketRight.stl",
+      "sha256": "733898ee2f6fc9fd85fc02ed9604c713da8ea0af8379f376765fbfb748bfce24",
+      "bytes": 5084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12HornAL.stl",
+      "sha256": "09beafc9b010b9714053118e7e10b9778f557449d9c29e11c38cb1afc953a117",
+      "bytes": 176084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12HornAR.stl",
+      "sha256": "3e57cf7830e31acfdf6dae9ba7ce29b9e71f97b8ff93295ad34a0aa1a6d37e7e",
+      "bytes": 175984
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12HornBL.stl",
+      "sha256": "42f5adcf96c55c54d360357892761189780d0b1189b3d383ce419a99c1e8c9e6",
+      "bytes": 176084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R12HornBR.stl",
+      "sha256": "1df9f795ce67a5c0f696ac2cd6648269ea2c83651b7b53e08b6906976f84728d",
+      "bytes": 175984
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13BonnetA.stl",
+      "sha256": "15ff157b53d2c6a4555e0a9fc0f6d361c886bfdb26a4da53812e6903211d6136",
+      "bytes": 8588484
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13BonnetB.stl",
+      "sha256": "07dc3cd4a0711a051d228640e279e3fbb4096a8b62d6933200c8572d3f9cca36",
+      "bytes": 8588484
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceACentrePlate.stl",
+      "sha256": "49a9fddab5ab8cb3faa6dba4926aa2b6d6f6186178baaced977fa8aae5e0351d",
+      "bytes": 148884
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceALeftLampPad.stl",
+      "sha256": "32e6d9ec9342472a642e806209de9190b9cf67a467dffc51c0c103951d456dd4",
+      "bytes": 88184
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceALeftTailLamp.stl",
+      "sha256": "71028f5ddfb635c50d9fbf8f68b81a89ba5adb1a2048b5606fb868b7a096f7e7",
+      "bytes": 82484
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceALowerCover.stl",
+      "sha256": "2854d9d8ec7358c5020822f694bf16b519f6045ce090614abe3a19a1416cc41e",
+      "bytes": 152584
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceARightLampPad.stl",
+      "sha256": "814d6f46253e66a6809c46ab5894ca2086f2418de5fd3d2c82586d78b159f7a0",
+      "bytes": 88384
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceARightTailLamp.stl",
+      "sha256": "c2e3e1677dd65eec2e22b7fb425c5c7b4c1499e26ac9ab4aae48235c1c2f8c15",
+      "bytes": 83584
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceBCentrePlate.stl",
+      "sha256": "fe4dec86578dfa5ef59659d5d19d4bb8d138738b40f8485bb0ffc82c22d7def7",
+      "bytes": 150884
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceBLeftLampPad.stl",
+      "sha256": "b87e8138e6b612fb5ed34d76b7ab1d1c987f8b787fa6214614cba4583a042342",
+      "bytes": 88184
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceBLeftTailLamp.stl",
+      "sha256": "6354655a61fe8f62127f794f7875dd718116dccddec442c1d6d6225422908b13",
+      "bytes": 82484
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceBLowerCover.stl",
+      "sha256": "fa45de25e5338d1f78fe36dfa33f0e6d4baa63bbea6a28b18fc1cb8f982eed18",
+      "bytes": 152584
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceBRightLampPad.stl",
+      "sha256": "67206ece5b7856c606fb212653286c6a0c5cef745b3e12bacf0369b3babf9020",
+      "bytes": 88384
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13FaceBRightTailLamp.stl",
+      "sha256": "4cffe8f4e22fe9d0b1ee0cc3a724c8e2f9dcec7e82bd0d0059e26363f80a400c",
+      "bytes": 83584
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13RetainedCabA.stl",
+      "sha256": "78222a1a46b8e5b80989bdbb4fa9bdd0f392e9fa727b0d7894099f53bf260410",
+      "bytes": 6778084
+    },
+    {
+      "path": "Manufacture/Resin_visible/R13RetainedCabB.stl",
+      "sha256": "ebd1c9680a9cdd212b0c89f92cdcf74248d2caf0470d0dea4563a821f608d6bd",
+      "bytes": 6778484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightEave01Insert.stl",
+      "sha256": "eb099352c03ebbcdf991b6e115643859f871c02d3df542803bc5ef4e9eb72674",
+      "bytes": 15484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightEave02Insert.stl",
+      "sha256": "b14be941e8ff2d3f884139812ecdc07324194533f0fecb403531a6db6559228c",
+      "bytes": 15484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightEave03Insert.stl",
+      "sha256": "1b4aaf321672e3757246fd51fa02d88636df8d4a78e33e31d40a939c693d4c9a",
+      "bytes": 15484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightEave04Insert.stl",
+      "sha256": "02a6d4cf4328cda1f7a9654f4895b9cd20a3fd6839728e501f3f63b4caba9360",
+      "bytes": 15484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightEave05Insert.stl",
+      "sha256": "4a3375a0ea2610189a8888d6cf22b1f9fda05321ab55a5d948bbc50704a5b57c",
+      "bytes": 15484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightMidLowerInsert.stl",
+      "sha256": "0f5c47977b351b78e889f80e3371d7154504115a7585a1a850f2ea05c36bbf48",
+      "bytes": 14284
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightMidUpperAInsert.stl",
+      "sha256": "25446812b3ddce42bfbef5ae40d14c41089c795fdeab2f2405f153f05be92c7a",
+      "bytes": 14284
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightMidUpperBInsert.stl",
+      "sha256": "35ab295df241323fa4a79dc6cf918e718b0191695aa3568e648a101bc216cae8",
+      "bytes": 14284
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightRadiatorInsert.stl",
+      "sha256": "5c54159c60ca6d438865e8f244302319f3fda82799dedcc2df04d53ca9478195",
+      "bytes": 30484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RightTallVentInsert.stl",
+      "sha256": "2685b84c67dc3982cdd8b84ea7b11a945e6680dd0350c0921514d276a3968e03",
+      "bytes": 21484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RoofFanGrilleNative.stl",
+      "sha256": "27371f0a107675154eb6689afb2cc407e5293e0af9a4250fee77c0578143aed0",
+      "bytes": 498484
+    },
+    {
+      "path": "Manufacture/Resin_visible/RoofFinishedNativeDetails.stl",
+      "sha256": "1baf08a59a9e649ca544fd9a0d2d479cb40716c7f58fa2d028af356529a08e9e",
+      "bytes": 3597884
+    },
+    {
+      "path": "Manufacture/Resin_visible/Sideframe_A_Left.stl",
+      "sha256": "59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3",
+      "bytes": 20144184
+    },
+    {
+      "path": "Manufacture/Resin_visible/Sideframe_A_Right.stl",
+      "sha256": "ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c",
+      "bytes": 20144184
+    },
+    {
+      "path": "Manufacture/Resin_visible/Sideframe_B_Left.stl",
+      "sha256": "59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3",
+      "bytes": 20144184
+    },
+    {
+      "path": "Manufacture/Resin_visible/Sideframe_B_Right.stl",
+      "sha256": "ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c",
+      "bytes": 20144184
+    },
+    {
+      "path": "Manufacture/Resin_visible/TankModule.stl",
+      "sha256": "4cbe0c01d8af83ef155002ac09da0e73d45ed4821206a11e422d22bc7853baee",
+      "bytes": 478484
+    },
+    {
+      "path": "Manufacture/X1C/Layer_previews/01_Interface_gauges.json",
+      "sha256": "8e1c1f4b685b1f92d2a56a0fc020a1b175cc904c8b4b593923884cfd1ec0f0b3",
+      "bytes": 444
+    },
+    {
+      "path": "Manufacture/X1C/Layer_previews/01_Interface_gauges.png",
+      "sha256": "07130b7165c970e203fc4cc0e2deaf88ad1c37b76b4d41a996e65f106f412824",
+      "bytes": 32153
+    },
+    {
+      "path": "Manufacture/X1C/Layer_previews/02_Bogie_carrier_and_keeper.json",
+      "sha256": "1d91a605f5b70956dff91f9709e245f3ee10227ef3472f0399a6983b2ac0f9ea",
+      "bytes": 450
+    },
+    {
+      "path": "Manufacture/X1C/Layer_previews/02_Bogie_carrier_and_keeper.png",
+      "sha256": "833dfda64378b6fc070075c85359f89793a7d9bf3d8a450847ae4993e10d629f",
+      "bytes": 38168
+    },
+    {
+      "path": "Manufacture/X1C/Layer_previews/03_Pivot_bridge_mount.json",
+      "sha256": "2a6438cca0821d72896068065164a7c6433582d2f86030031223439152f926c6",
+      "bytes": 449
+    },
+    {
+      "path": "Manufacture/X1C/Layer_previews/03_Pivot_bridge_mount.png",
+      "sha256": "b6f49f317962a6b84761a8c43a920a2e852a1eef3e1071cd34a582249933befd",
+      "bytes": 37978
+    },
+    {
+      "path": "Manufacture/X1C/R13_X1C_01_Interface_gauges.3mf",
+      "sha256": "8173f0914afe0cc680431c54a475e8dcd336f68ebdccc00dd5f92987fd813be2",
+      "bytes": 17724
+    },
+    {
+      "path": "Manufacture/X1C/R13_X1C_02_Bogie_carrier_and_keeper.3mf",
+      "sha256": "7130b2e6512764494e64d9ebdb84d6679a8bdae602d27b808ad28c9ad14b845c",
+      "bytes": 174711
+    },
+    {
+      "path": "Manufacture/X1C/R13_X1C_03_Pivot_bridge_mount.3mf",
+      "sha256": "ebdfe654cb2ef773add4c20d2f25fab6604a61803214dc6226a45f7e90eec004",
+      "bytes": 28893
+    },
+    {
+      "path": "Manufacture/X1C/X1C_plate_readback.json",
+      "sha256": "39f04aa502877be64382f150e2d93185929ac4338265e31643c480918a0acab8",
+      "bytes": 2226
+    },
+    {
+      "path": "README.md",
+      "sha256": "ee4f468ce3fb04f339a54ad4eeb61b587e9ecd25af6779fc1ac93878f9dbd83c",
+      "bytes": 1287
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "sha256": "b67def7928f48ef79dc7c629843778e2a26a853b563357b03f2015c371c4335f",
+      "bytes": 28124
+    },
+    {
+      "path": "Source/Manufacture/print_bonnet.py",
+      "sha256": "122a04a3974cf86f92381a80f54dc31625716543fc10b7d4f50a2df51cea8a32",
+      "bytes": 2117
+    },
+    {
+      "path": "Source/Manufacture/print_bridge_trial.py",
+      "sha256": "d110ce9c89738b5bf0a20a84eac3741952c6ee878fed8bd507b00c227f46366a",
+      "bytes": 974
+    },
+    {
+      "path": "Source/Manufacture/print_kernel_readback.py",
+      "sha256": "922070f6eda12a80a1ff3ba752033f7403201be793fe4db674870dceb4503949",
+      "bytes": 1547
+    },
+    {
+      "path": "Source/Manufacture/print_layers.py",
+      "sha256": "dbf40cb96737835c1f57ac978dc5f58c536c8a886a4a1cb9d63ad9d4ccc1be28",
+      "bytes": 3251
+    },
+    {
+      "path": "Source/Manufacture/print_parts_index.py",
+      "sha256": "cf553fb3770df67b38b66d5997f0f4c93a78fb0e19f2d731d34d2c76a66f582a",
+      "bytes": 1068
+    },
+    {
+      "path": "Source/Manufacture/print_pet_pdf.py",
+      "sha256": "b39f56b9897eb2a322609f4ae8ec44ade516abb90a2e23589a2ec34bd93c4e28",
+      "bytes": 1462
+    },
+    {
+      "path": "Source/Manufacture/print_plate.py",
+      "sha256": "da19979fea38a493e81498956301e5ffc4dd3d60519036da94dfbfd6c8147395",
+      "bytes": 3607
+    },
+    {
+      "path": "Source/Manufacture/print_r13.py",
+      "sha256": "25be4294aa1f217f411fc30c552597c20421b6d69b6008f1cc088ecc272082a8",
+      "bytes": 17682
+    },
+    {
+      "path": "Source/Manufacture/print_reuse.py",
+      "sha256": "ccfda8ecc198ea668b2b5751d763138b817a6456f8cca9dea6160becebdd7e57",
+      "bytes": 2409
+    },
+    {
+      "path": "Source/Manufacture/print_roll_witness.py",
+      "sha256": "d9cadf0b5148f08e50e79819f2dcc9ba90d22e6816c6a52353676f0d6739d025",
+      "bytes": 1992
+    },
+    {
+      "path": "Source/Manufacture/print_seams.py",
+      "sha256": "2f1725894a06c274e0edf6db98a8dd1768ad2ed18e3077b0c9a748888b6f12ee",
+      "bytes": 5851
+    },
+    {
+      "path": "Source/Manufacture/print_slice.py",
+      "sha256": "e480c017c9c67603b7868b0017f23e878a354f4d029af950a5e9d3fbcb8c4a88",
+      "bytes": 6358
+    },
+    {
+      "path": "Source/Manufacture/print_surface_readback.py",
+      "sha256": "03b661e0ce8fc0c664865896b06db5e7414910d2bc97f6e71bc6ed99a84eb80e",
+      "bytes": 3900
+    },
+    {
+      "path": "Source/Manufacture/print_trial_map.py",
+      "sha256": "e29846c0a8aac844bd6607f6453eba03001a9c84b0bc4ce0e054d89e549c29b3",
+      "bytes": 2872
+    },
+    {
+      "path": "Source/Manufacture/print_triangle_intersection.py",
+      "sha256": "a4aab5a712dca8348e2831a501af7617dce517a88b089925da12fba787c9bf64",
+      "bytes": 3210
+    },
+    {
+      "path": "Source/Manufacture/print_workflow.sh",
+      "sha256": "2880a02ca17eea113b771f43f04daea0075219611f425a738735d45d6808c87e",
+      "bytes": 2292
+    },
+    {
+      "path": "Source/Rendering/R12_camera_reference.json",
+      "sha256": "bdf2804682b5bc0f67622d4fe27b1edd89fbeb19d02e40c551b988d0d6898fae",
+      "bytes": 1206
+    },
+    {
+      "path": "Source/Rendering/finish_views.py",
+      "sha256": "92051fb1c7c943fbb30b4f2ce49b75625545670538fd536a2feb11c27f8bcfd1",
+      "bytes": 8405
+    },
+    {
+      "path": "Source/Rendering/prepare_baseline.py",
+      "sha256": "f1ff83b69681ce33994f8e0956cdfe28de38e290b2e1c53be1b8d87ea0a2bef1",
+      "bytes": 303
+    },
+    {
+      "path": "Source/Rendering/prepare_views.py",
+      "sha256": "3fca5fcf9ba55b6a1787cfeed6820f9fc45870b2dcab3121b9722af1b3e3e371",
+      "bytes": 5572
+    },
+    {
+      "path": "Source/Rendering/rebuild_views.py",
+      "sha256": "05fea412f4d340aa4ce79c97e565366eda29cace149f95b9c78e2fd4cad6a3b2",
+      "bytes": 3661
+    },
+    {
+      "path": "Source/Rendering/render_comparison.py",
+      "sha256": "731fca79c6c06bb43e6749bd28417eb9ec925159bd4fce529fd3134ad600a56a",
+      "bytes": 19028
+    },
+    {
+      "path": "Source/Rendering/render_views.py",
+      "sha256": "8e21445da3d4a171155f3c8dc0403db4b5d04feceb9fa9cbc94a8869035190b4",
+      "bytes": 6397
+    },
+    {
+      "path": "Source/Rendering/sill_plot.py",
+      "sha256": "96026b54abcfd1568b708eb011ac3b64958608c61dd9fe61998795a293573671",
+      "bytes": 3596
+    },
+    {
+      "path": "Source/Sill_Regeneration/reproduce_sill_edit.py",
+      "sha256": "4559ccb79490f2b4e9eb4e73f618ef4f5bb601398078858565be76a56e65389f",
+      "bytes": 820
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_axial.py",
+      "sha256": "8a09cdba2c2747db8359a2aa3c74e357ed1ea284d98dff2977f0a1aa8cda40ab",
+      "bytes": 786
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_capture.py",
+      "sha256": "130961b6e769b3916825f8529dbf33ef7cd0094c56deb330dec01940dda80d05",
+      "bytes": 1859
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_integral.py",
+      "sha256": "05d9fbae7acb16c6b2f5008701a58fb94756235f37c453486623138acffe0e0e",
+      "bytes": 988
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_quadrature.py",
+      "sha256": "a2d208b7e7f678b4a9fb12445559af57b3eacb6d8d6407e5cef942f14426ca2b",
+      "bytes": 618
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_report.py",
+      "sha256": "36e404b1c99483f4025f879254614c8e8151d3fec2f3fe8fef5366188a176ffe",
+      "bytes": 5926
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_solids.py",
+      "sha256": "6d76e7076837a69615d0d940f919747331df9d56cc8e12b62eb249af5f11e45b",
+      "bytes": 1316
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_surfaces.py",
+      "sha256": "9c81a953faf86364834af164d7a4cfae70c6ff8382430ea33ee7e86c45b32cc1",
+      "bytes": 3535
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_trims.py",
+      "sha256": "db53bfd45cae972abd3e464ce2f002a1a7362de5e0dbc701846c97251bec3ccd",
+      "bytes": 1498
+    },
+    {
+      "path": "Source/Sill_Regeneration/sill_edit_wiper.py",
+      "sha256": "0693046dba67e8296f412b049f0e75c7e8f6170cc1d2c17460bda734b9156c38",
+      "bytes": 966
+    },
+    {
+      "path": "Source/Toggle_R13_Exploded.FCMacro",
+      "sha256": "d56740d712ae1feabcb4435495f003f755f9e725e292cdc85c35ccd3c24183f3",
+      "bytes": 738
+    },
+    {
+      "path": "Source/apply_service_correction.py",
+      "sha256": "75f9e501f8e8146a684490a7972f5fb95cfb23dacf09ecbcf5745577625125fb",
+      "bytes": 1493
+    },
+    {
+      "path": "Source/bonnet_repair.py",
+      "sha256": "74c9ff0f1e8f4d0724f8ace785e003eab56279e365f95fc4770e4c7f78923f6f",
+      "bytes": 8734
+    },
+    {
+      "path": "Source/bonnet_verify.py",
+      "sha256": "f8c4068a3bea7b3ac08dbccb8e6d1e1182fb63e94d738b9472eee25027bbc232",
+      "bytes": 5168
+    },
+    {
+      "path": "Source/cab_repair.py",
+      "sha256": "e21e2b3d390d21862f65630a77fccd32a26f0c4b083352e04a2c18aebbd52522",
+      "bytes": 1128
+    },
+    {
+      "path": "Source/cab_trace_verification.py",
+      "sha256": "5eb1abbaad8667b9f32579036e973428433af5a2a629fe287c58fce7bd6df5bf",
+      "bytes": 2385
+    },
+    {
+      "path": "Source/check_fitted_extended.py",
+      "sha256": "f554bc842f3bcd7e66c5fe80667d7db2d5286eb4677069cb74e88e0469467fbb",
+      "bytes": 1324
+    },
+    {
+      "path": "Source/compare_reproduction.py",
+      "sha256": "a6d3e2a9316acb86eab9640aed5a7756c3a592f491508d592a6aeb6485dcea0a",
+      "bytes": 2609
+    },
+    {
+      "path": "Source/face_repair.py",
+      "sha256": "db83b292633ac1e09728c9b9098736bab6a994c8a1ee32222ade7cca840895e5",
+      "bytes": 819
+    },
+    {
+      "path": "Source/face_units.py",
+      "sha256": "2ee335244e3dce5b76bfd32b97f3a2fcca5eb2825ee326eabfc99a40fc9ecd27",
+      "bytes": 3517
+    },
+    {
+      "path": "Source/final_assemble.py",
+      "sha256": "41574aadd29cdb4482e894ae41de5021826dbdf52e2475b740915d9b60b21c09",
+      "bytes": 3320
+    },
+    {
+      "path": "Source/final_verification.py",
+      "sha256": "4e1e423b38f887105ec4fb010c7c784fbc770ba4b8922cfe2656d4fcf438a6c8",
+      "bytes": 5055
+    },
+    {
+      "path": "Source/fitted_face_verify.py",
+      "sha256": "682ed5c9d6b645b5559e466af425f32a92d429860c8fe0d929f19d4d7f173e47",
+      "bytes": 2123
+    },
+    {
+      "path": "Source/gui_verify.py",
+      "sha256": "023e0edf5d26c76acf53aec051b0fc6cf384bfe2f01acd7a20f28042baa01bc7",
+      "bytes": 1475
+    },
+    {
+      "path": "Source/interface_patch.py",
+      "sha256": "591e444f530bdbf338827c4875ebc0eefeabe6206d25206b8a1d10fb23a39c09",
+      "bytes": 1905
+    },
+    {
+      "path": "Source/interfaces.py",
+      "sha256": "d05857dfdb47e4958b02283aa430533e0c3155cc7e74520ae0b6ac8d1443f664",
+      "bytes": 14767
+    },
+    {
+      "path": "Source/native_build/R12_Final_Assembly_Interfaces.json",
+      "sha256": "02d1b8897e5d97f61e8c56e4e604abe5c1210e2a8d4430f0afe9bc54d8ae0f88",
+      "bytes": 258687
+    },
+    {
+      "path": "Source/native_build/R13_Apply_Repair.FCMacro",
+      "sha256": "318581de671bc4e7641a23c08b95aaef48ece25005d6ca16d08d56308200394f",
+      "bytes": 12185
+    },
+    {
+      "path": "Source/native_build/R13_Apply_Repair_GroupFix.FCMacro",
+      "sha256": "1312a047e4a5d439791e360d2d0a77ff11f14344b31aac1967dda0ee8b1cb34e",
+      "bytes": 12258
+    },
+    {
+      "path": "Source/native_build/audit_97302_interfaces.py",
+      "sha256": "01d9a139d5fc969a0bb70368c967718946c17fa7566a4c776f598ea85841b550",
+      "bytes": 20952
+    },
+    {
+      "path": "Source/presentation.py",
+      "sha256": "967f42a54960874233d379a5cf8799402af6b38371f4cb32410e463a9aff5323",
+      "bytes": 7403
+    },
+    {
+      "path": "Source/profile_verification.py",
+      "sha256": "9882cd258a21adf4f0a14bc1b30d4d1df10544a802e9852b47f64ec4889a86dd",
+      "bytes": 2689
+    },
+    {
+      "path": "Source/rebuild_release.py",
+      "sha256": "51f18f7aeb5f82b74f8368243e79b7ebfc84d3e122d4144df2cfff42c4e97612",
+      "bytes": 1656
+    },
+    {
+      "path": "Source/sill_probe.py",
+      "sha256": "40cccd498fa10f0f9503b63291ec82729c9e476197d2a9170ac7d1939aff4157",
+      "bytes": 1312
+    },
+    {
+      "path": "Source/sill_repair.py",
+      "sha256": "c33ff2ac487fb00fefda3461fcf8aa1d6c78c8bcdf14111cc529aaedb95d83f0",
+      "bytes": 2440
+    },
+    {
+      "path": "Source/verify_bridge_parameter_edit.py",
+      "sha256": "fb65afe2e66b820c1fdaf4ad2b54f56f9b021f18aeb502af893fbc18315e43a1",
+      "bytes": 5012
+    },
+    {
+      "path": "Source/verify_interfaces.py",
+      "sha256": "92285097d2139e7b61e2f084abc6009dba273bfa9bcc8ca79fb13892ebcf52cf",
+      "bytes": 1458
+    },
+    {
+      "path": "Source/verify_saved_bridge.py",
+      "sha256": "66b8b636bd6c38d72cfdfd3c2efbf466b4b56c5acd415e3a73977f5573a5d6d9",
+      "bytes": 7040
+    },
+    {
+      "path": "Verification/Bonnet_Retention_and_Service.json",
+      "sha256": "f40c52448f55da519097ce1496292ade4f472c11fff5c5df2d0cbf21a1053215",
+      "bytes": 8430
+    },
+    {
+      "path": "Verification/Candidate_run/Candidate_reopened_interfaces.json",
+      "sha256": "b0ca411618950befb9ebb85e456834f13908730389eb873f6876d040624b8d0d",
+      "bytes": 258883
+    },
+    {
+      "path": "Verification/Candidate_run/Corrected_group_transfer.json",
+      "sha256": "f3fab0b81f606783e280c850282a1db20e8e92a52b0d32536050362e6e14eafc",
+      "bytes": 7972
+    },
+    {
+      "path": "Verification/Candidate_run/README.md",
+      "sha256": "60c0519fb47138b077901fc80746b4fe5336bebafa8732ce94f29cf2ae59fcb7",
+      "bytes": 511
+    },
+    {
+      "path": "Verification/Candidate_run/Supplied_macro_result.json",
+      "sha256": "4b96a660c65591ee714bc62d19d598bd614890aa287e76312ba378999e3143d7",
+      "bytes": 7529
+    },
+    {
+      "path": "Verification/Class97302_R13_Render_Record.json",
+      "sha256": "2e0e944805eb95b04453885d747719b5d6e6aa220b36c2fce16e520c1fac3c23",
+      "bytes": 6735
+    },
+    {
+      "path": "Verification/Face_Fittings_and_Interfaces.json",
+      "sha256": "8b98f98cf99260f4c2ec00856b3d85ad188f70af010da1f9a5225b0bb3514dee",
+      "bytes": 16043
+    },
+    {
+      "path": "Verification/Full_Fitted_Extended_BOP.json",
+      "sha256": "253ab4027d9cf3733448f8c5034764b649829e0f1ea0f59150f4737dd5836dce",
+      "bytes": 38373
+    },
+    {
+      "path": "Verification/Prototype_Evidence.md",
+      "sha256": "26d92bc7c2f34cac3cec0ae3224b83642754596e0a657bab18799771c7e285c3",
+      "bytes": 6334
+    },
+    {
+      "path": "Verification/R12_Cab_Vertex_Locations.json",
+      "sha256": "c2b61c5fd43e47a4502fcae7e629b1de83fcce9a3ff7e921fd11748b0ceb83ca",
+      "bytes": 1434
+    },
+    {
+      "path": "Verification/R12_Fitted_Extended_Baseline.json",
+      "sha256": "1443fb968635ed32945bfbd97e1b5b988e0a231873c16872d6aaf0d5a7fb27de",
+      "bytes": 84937
+    },
+    {
+      "path": "Verification/R13_Approved_Upper_Profiles.json",
+      "sha256": "44fcaf19c8ad2f6a8fbec34040b93d087b3e47aad637f64de85daf2de1c8bf0e",
+      "bytes": 1439
+    },
+    {
+      "path": "Verification/R13_Bridge_Parameter_Edit.json",
+      "sha256": "4fddb2ac94480c45ed9ec2fbe0ee52824daef7e0fd2fa67c3936bd8b0fa5631d",
+      "bytes": 16297
+    },
+    {
+      "path": "Verification/R13_Cab_Quarter_Light_Diagnosis.json",
+      "sha256": "fab42eca1dd35af2a9c56c384b1e677dc85a02aba47e8fb702f13b905faeec32",
+      "bytes": 4124
+    },
+    {
+      "path": "Verification/R13_Complete_Assembly_Interfaces.json",
+      "sha256": "5b444b04d8599a98e29d88d03776c9013caa6d0bc889e55f813f7ccc442246d6",
+      "bytes": 972251
+    },
+    {
+      "path": "Verification/R13_Direct_Section_Measurements.json",
+      "sha256": "910676293ab38cf3b8b86f19c58605543e9c0fc540672f33b00480da7dc54d38",
+      "bytes": 218805
+    },
+    {
+      "path": "Verification/R13_GUI_Reopen.json",
+      "sha256": "fa71e40f012a3af8a067e867d0901b697c10062f5a7a9f1bcc7b42c2a4df9cbd",
+      "bytes": 1382
+    },
+    {
+      "path": "Verification/R13_Independent_Source_Rebuild.json",
+      "sha256": "540de866f9bf2a523c9830107503b64320d2485abf52aaee1ca54191d1f3a4f3",
+      "bytes": 2768
+    },
+    {
+      "path": "Verification/R13_Native_Assembly_Build.json",
+      "sha256": "657556c4138df8650f38492a7de9a679959a0e333c00e4b2d1e959c123ba83ff",
+      "bytes": 893
+    },
+    {
+      "path": "Verification/R13_Native_Checks_and_Edits.json",
+      "sha256": "e3f08da374557e7b8988f18326ab0e7a4f7922f8cd670f0a3d7e5bc2f35c2051",
+      "bytes": 35401
+    },
+    {
+      "path": "Verification/R13_Pivot_Bridge_Hardware.json",
+      "sha256": "983b7939d41c46a57bb65e963319a7b886d1ec8197054895c1e1922e20c3b161",
+      "bytes": 5541
+    },
+    {
+      "path": "Verification/R13_Release_Decision.json",
+      "sha256": "40adef0bbff7c957f7d9389264d859b739bedea0a88c1791113779445b57db4b",
+      "bytes": 2275
+    },
+    {
+      "path": "Verification/R13_Sill_Edit_Regeneration.json",
+      "sha256": "2510a412abd323d468b59e433f079c7ee3785b9394bc2eeaeb937197974d5318",
+      "bytes": 43032
+    },
+    {
+      "path": "Verification/Source_identity.json",
+      "sha256": "110977a9ebd397524e1f66a9c535072b77945b588deffd485cc8beb00cc594f0",
+      "bytes": 1071
+    },
+    {
+      "path": "Views/Class97302_R12_R13_End_A.png",
+      "sha256": "80a2f6ddba32c5277ebf2cfd9a2acb32644088be2eae2e0acdd4ade05a5750cd",
+      "bytes": 1115002
+    },
+    {
+      "path": "Views/Class97302_R12_R13_End_B.png",
+      "sha256": "a6bd6cb24187b6ae20347e83475b07a08fa6adfca60669cc8137ab16e82b79f5",
+      "bytes": 1111359
+    },
+    {
+      "path": "Views/Class97302_R13_Assembled.png",
+      "sha256": "896c0f98e8aaf1c7e966c7b26b0780c5c4e5a6899190604d8882b8c81f154ed8",
+      "bytes": 623202
+    },
+    {
+      "path": "Views/Class97302_R13_Bonnet_Retention.png",
+      "sha256": "126b5524c62fd5d782afddb1d1bad39f444f366d7b5b551884b34585b00d739a",
+      "bytes": 726091
+    },
+    {
+      "path": "Views/Class97302_R13_Exploded.png",
+      "sha256": "928ec657209bc40aa219420b3f3f1eb0b496a0a51555110f8c6db5879e93996f",
+      "bytes": 563947
+    },
+    {
+      "path": "Views/Class97302_R13_Sill_Sections.png",
+      "sha256": "e4f15639411c5123c01251832c5648330a898866ac0e496e98a2b576283c6925",
+      "bytes": 168866
+    }
+  ]
+}

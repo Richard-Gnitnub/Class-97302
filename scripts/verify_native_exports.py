@@ -9,14 +9,14 @@ import FreeCAD as App
 import Mesh
 import MeshPart
 import Part
-import PartDesign
+import PartDesign  # Load saved PartDesign types before document restore.
 import Sketcher
 import Spreadsheet
 
 
 DIRECT_FOLDERS = {"FDM_structural", "Resin_visible"}
 REFERENCE_ONLY = {"R13 locator section", "Candidate flat calibration dimensions"}
-# This is a numerical comparison tolerance, not a fitted interface allowance.
+# FreeCAD bounding-box tolerance is numerical, not a part fit allowance.
 BOUND_TOLERANCE_MM = 1e-6
 
 

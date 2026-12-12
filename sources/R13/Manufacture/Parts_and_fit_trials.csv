@@ -1,0 +1,138 @@
+STL,Process,Native source or construction,Purpose,X mm,Y mm,Z mm,Facets,Volume mm3,SHA256
+Resin_visible/LeftEave01Insert.stl,Fine resin,LeftEave01Insert,Grille Left Eave01 | PRINT,6.4,3.0137,4.27,340,24.5489,05bc1b0a6583ce41cdf9dec760dfacef8afe8f3dd2a9bab39605ced343b165e8
+Resin_visible/LeftEave02Insert.stl,Fine resin,LeftEave02Insert,Grille Left Eave02 | PRINT,11.6,3.0137,4.27,340,44.3976,8ba8b64f3a56b52ebd423a1e8d7c06472b546de54dd02e401332566fb1cd310e
+Resin_visible/LeftEave03Insert.stl,Fine resin,LeftEave03Insert,Grille Left Eave03 | PRINT,10.6,3.0137,4.27,340,40.5806,9c3206ae16881ca772458cefb9e08556823adf9cca82dedde0e995a951f32123
+Resin_visible/LeftEave04Insert.stl,Fine resin,LeftEave04Insert,Grille Left Eave04 | PRINT,11.0,3.0137,4.27,340,42.1073,97b92ced69b18175028b1e48cc89eecb7e215a70e80d299b205565a04fb6b311
+Resin_visible/LeftEave05Insert.stl,Fine resin,LeftEave05Insert,Grille Left Eave05 | PRINT,5.8,3.0137,4.27,340,22.2587,a462afe8391dddbc235a61af262df4992df86972634288a4667ad62bec756319
+Resin_visible/LeftEave06Insert.stl,Fine resin,LeftEave06Insert,Grille Left Eave06 | PRINT,10.15,3.0137,4.27,340,38.8628,c17c0f8453ebc1a08d26f294daa5609492953f78b93e4bc8972cf66911448b85
+Resin_visible/LeftMidUpperAInsert.stl,Fine resin,LeftMidUpperAInsert,Grille Left Miduppera | PRINT,10.3,1.1374,8.64,284,79.3495,6d9d1718c9a0770ec62905b25beea88b8cdaef839a64c68c0666b815f969b8b5
+Resin_visible/LeftMidUpperBInsert.stl,Fine resin,LeftMidUpperBInsert,Grille Left Midupperb | PRINT,9.87,1.1374,8.64,284,76.0503,e221ad39e9ebfd691a9dde655ad311283c6b32f4907c536ca9067d2f3adf657b
+Resin_visible/LeftMidLowerInsert.stl,Fine resin,LeftMidLowerInsert,Grille Left Midlower | PRINT,9.87,1.1376,8.65,284,76.1341,1651f1f826a995fb443333c8413ed70b0554efbf8e1f8b77b8c97b884d9023d0
+Resin_visible/LeftTallVentInsert.stl,Fine resin,LeftTallVentInsert,Grille Left Tallvent | PRINT,6.09,1.2385,13.3,428,72.214,4f6b6e5aa6c87625a09542a20011100eff8444e8fef717b3e7eb77b878fd2948
+Resin_visible/LeftRadiatorInsert.stl,Fine resin,LeftRadiatorInsert,Grille Left Radiator | PRINT,21.45,1.3251,17.29,608,328.8544,272acfb79ec7d7a669cfde4909712548e5004fab30b3fcebbf3ea00d0f172da7
+Resin_visible/RightEave01Insert.stl,Fine resin,RightEave01Insert,Grille Right Eave01 | PRINT,5.6,3.0137,4.27,308,21.5049,eb099352c03ebbcdf991b6e115643859f871c02d3df542803bc5ef4e9eb72674
+Resin_visible/RightEave02Insert.stl,Fine resin,RightEave02Insert,Grille Right Eave02 | PRINT,11.0,3.0137,4.27,308,42.1265,b14be941e8ff2d3f884139812ecdc07324194533f0fecb403531a6db6559228c
+Resin_visible/RightEave03Insert.stl,Fine resin,RightEave03Insert,Grille Right Eave03 | PRINT,10.7,3.0137,4.27,308,40.9808,1b4aaf321672e3757246fd51fa02d88636df8d4a78e33e31d40a939c693d4c9a
+Resin_visible/RightEave04Insert.stl,Fine resin,RightEave04Insert,Grille Right Eave04 | PRINT,10.9,3.0137,4.27,308,41.7446,02a6d4cf4328cda1f7a9654f4895b9cd20a3fd6839728e501f3f63b4caba9360
+Resin_visible/RightEave05Insert.stl,Fine resin,RightEave05Insert,Grille Right Eave05 | PRINT,11.1,3.0137,4.27,308,42.5084,4a3375a0ea2610189a8888d6cf22b1f9fda05321ab55a5d948bbc50704a5b57c
+Resin_visible/RightMidUpperAInsert.stl,Fine resin,RightMidUpperAInsert,Grille Right Miduppera | PRINT,10.3,1.1374,8.64,284,79.3495,25446812b3ddce42bfbef5ae40d14c41089c795fdeab2f2405f153f05be92c7a
+Resin_visible/RightMidUpperBInsert.stl,Fine resin,RightMidUpperBInsert,Grille Right Midupperb | PRINT,9.87,1.1374,8.64,284,76.0503,35ab295df241323fa4a79dc6cf918e718b0191695aa3568e648a101bc216cae8
+Resin_visible/RightMidLowerInsert.stl,Fine resin,RightMidLowerInsert,Grille Right Midlower | PRINT,9.87,1.1376,8.65,284,76.1341,0f5c47977b351b78e889f80e3371d7154504115a7585a1a850f2ea05c36bbf48
+Resin_visible/RightTallVentInsert.stl,Fine resin,RightTallVentInsert,Grille Right Tallvent | PRINT,6.09,1.2385,13.3,428,72.214,2685b84c67dc3982cdd8b84ea7b11a945e6680dd0350c0921514d276a3968e03
+Resin_visible/RightRadiatorInsert.stl,Fine resin,RightRadiatorInsert,Grille Right Radiator | PRINT,21.45,1.3251,17.29,608,328.8543,5c54159c60ca6d438865e8f244302319f3fda82799dedcc2df04d53ca9478195
+Resin_visible/BodyFinishedNativeDetails.stl,Fine resin,BodyFinishedNativeDetails,Central Body | PRINT,129.4,35.373,33.5,73228,9853.6797,8a6cc1614a31d5dc57f2d129eed876fdb3baaad8ba032ddade6aad9af0e40b71
+Resin_visible/RoofFanGrilleNative.stl,Fine resin,RoofFanGrilleNative,Roof Fan Grille | PRINT,17.6998,17.6994,2.6436,9968,236.0804,27371f0a107675154eb6689afb2cc407e5293e0af9a4250fee77c0578143aed0
+Resin_visible/RoofFinishedNativeDetails.stl,Fine resin,RoofFinishedNativeDetails,Central Roof | PRINT,129.4,28.5504,7.01,71956,4577.6777,1baf08a59a9e649ca544fd9a0d2d479cb40716c7f58fa2d028af356529a08e9e
+Resin_visible/Nose_Grille_A_L1.stl,Fine resin,Nose_Grille_A_L1,Nose Grille A L1 | PRINT,8.0786,1.438,8.4111,532,34.9419,640e30c7c2fb035ba3f59ca9f1632593f2ce1f7518ab23f628cc206bbd846e39
+Resin_visible/Nose_Grille_B_L1.stl,Fine resin,Nose_Grille_B_L1,Nose Grille B L1 | PRINT,8.0786,1.438,8.4111,532,34.9419,79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6
+Resin_visible/Nose_Grille_A_L2.stl,Fine resin,Nose_Grille_A_L2,Nose Grille A L2 | PRINT,8.0786,1.438,8.4111,532,34.9419,71af0fb87eca69efe57bec3a64eb8c4c41c8ecb6a03dd4125d53cebd9e1ca4a4
+Resin_visible/Nose_Grille_B_L2.stl,Fine resin,Nose_Grille_B_L2,Nose Grille B L2 | PRINT,8.0786,1.438,8.4111,532,34.9419,79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6
+Resin_visible/Nose_Grille_A_R1.stl,Fine resin,Nose_Grille_A_R1,Nose Grille A R1 | PRINT,8.0888,1.5672,14.9098,1052,62.56,0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545
+Resin_visible/Nose_Grille_B_R1.stl,Fine resin,Nose_Grille_B_R1,Nose Grille B R1 | PRINT,8.0888,1.5672,14.9098,1052,62.56,e4989681e81c97aae0872571a8f8171c9c8fac7da8f32d84240f54bdde144158
+Resin_visible/Nose_Grille_A_R2.stl,Fine resin,Nose_Grille_A_R2,Nose Grille A R2 | PRINT,8.0888,1.5672,14.9098,1052,62.56,0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545
+Resin_visible/Nose_Grille_B_R2.stl,Fine resin,Nose_Grille_B_R2,Nose Grille B R2 | PRINT,8.0888,1.5672,14.9098,1052,62.56,4ff99af5390e8ce4f582f6fb17bdd1e9274b046c3aaa45c52ae26276ef06f721
+FDM_structural/Key__1__1.stl,FDM,Key__1__1,Cab Key B L | PRINT,8.0,2.4,2.4,12,23.04,1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7
+FDM_structural/Key__1_1.stl,FDM,Key__1_1,Cab Key B R | PRINT,8.0,2.4,2.4,12,23.04,1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7
+FDM_structural/Key_1__1.stl,FDM,Key_1__1,Cab Key A L | PRINT,8.0,2.4,2.4,12,23.04,1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7
+FDM_structural/Key_1_1.stl,FDM,Key_1_1,Cab Key A R | PRINT,8.0,2.4,2.4,12,23.04,1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7
+FDM_structural/Chassis_B_Final.stl,FDM,Chassis_B_Final,Chassis B | PRINT,118.0,31.0,5.0,5740,3131.6282,ffabf93e0f0193297df29859eb1ae4b070491643d2894c1789cef0073fa5b1cc
+FDM_structural/Chassis_A_Final.stl,FDM,Chassis_A_Final,Chassis A | PRINT,113.9,31.0,5.0,5748,3031.2258,1f42b1d7fce75c50264f6c1e17622bedb1122d92e20968d0b042bbec27940782
+FDM_structural/Common_Motor_Tray.stl,FDM,Common_Motor_Tray,Common Motor Tray | PRINT,48.0,26.0,8.2,2696,3647.4675,31b8434dd7cfb6511f540084bfa740f74fdddbf859047eb96ddfec796a51caaf
+Resin_visible/Sideframe_A_Right.stl,Fine resin,Sideframe_A_Right,Sideframe B Right | PRINT001,72.0,3.09,9.3,402882,745.321,ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c
+Resin_visible/Sideframe_A_Left.stl,Fine resin,Sideframe_A_Left,Sideframe B Left | PRINT001,72.0,3.09,9.3,402882,745.3212,59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3
+Resin_visible/Sideframe_B_Right.stl,Fine resin,Sideframe_B_Right,Sideframe A Right | PRINT,72.0,3.09,9.3,402882,745.321,ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c
+Resin_visible/Sideframe_B_Left.stl,Fine resin,Sideframe_B_Left,Sideframe A Left | PRINT,72.0,3.09,9.3,402882,745.3212,59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3
+Resin_visible/TankModule.stl,Fine resin,TankModule,TankModule | PRINT,62.0,32.2,14.6,9568,5285.3301,4cbe0c01d8af83ef155002ac09da0e73d45ed4821206a11e422d22bc7853baee
+Resin_visible/R12DonorBonnetBeamA.stl,Fine resin,R12DonorBonnetBeamA,Buffer beam A | 97302 plate and relieved wings,7.1,32.5,6.5,3024,284.7401,a88c7fc7618b81b1058dc19760dd07ffb800b0b0028a40861c25c492c3433e98
+Resin_visible/R12DonorBonnetBeamB.stl,Fine resin,R12DonorBonnetBeamB,Buffer beam B | 97302 plate and relieved wings,7.1,32.5,6.5,3024,284.7401,0199236d49b9b24953d1118281ae069a9c25ce62394b05839edefa488a309c0a
+Resin_visible/Buffer_A_Left.stl,Fine resin,Buffer_A_Left,Buffer A Left | PRINT,8.1,5.7,5.7,2876,52.5198,249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa
+Resin_visible/Buffer_A_Right.stl,Fine resin,Buffer_A_Right,Buffer A Right | PRINT,8.1,5.7,5.7,2876,52.5198,249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa
+Resin_visible/Buffer_B_Right.stl,Fine resin,Buffer_B_Right,Buffer B Right | PRINT,8.1,5.7,5.7,2876,52.5198,342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274
+Resin_visible/Buffer_B_Left.stl,Fine resin,Buffer_B_Left,Buffer B Left | PRINT,8.1,5.7,5.7,2876,52.5198,342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274
+Resin_visible/Cab_A_Interior.stl,Fine resin,Cab_A_Interior,Cab A Interior | PRINT,22.9,28.2,7.0,124,1085.9598,739d9cfeed3bc225f11ef6bd68c172379919c9b0fb214077cd06d2da01a00c8a
+Resin_visible/Cab_B_Interior.stl,Fine resin,Cab_B_Interior,Cab B Interior | PRINT,22.9,28.2,7.0,124,1085.9598,c646ee7a317c8facb718878485480f443e6506cf6e163ad0d228e0c704bdad12
+Resin_visible/R03_LeftNameplateLettered.stl,Fine resin,R03_LeftNameplateLettered,Nameplate Left | English raised lettering | PRINT,18.34,0.5367,5.1,43092,32.825,416f78d2bebb0ed30ab997d404b58e6564aeb2a03611b96a91d6ea2b2333047f
+Resin_visible/R03_RightNameplateLettered.stl,Fine resin,R03_RightNameplateLettered,Nameplate Right | Welsh raised lettering | PRINT,18.34,0.5367,5.1,29372,32.3212,e20a154cf8b7f345782756aca00f2764e7825cf21838a60c4aa5a6f743abf5cc
+Resin_visible/R08BeamDetailA.stl,Fine resin,R08BeamDetailA,Bufferbeam A | separate resin cosmetic carrier,1.45,17.0,3.2,3484,26.9555,d810eac1fd80d6d6378d4f4951b36036f8db43c301cc82ee9b07f1237a3f834c
+Resin_visible/R08BeamDetailB.stl,Fine resin,R08BeamDetailB,Bufferbeam B | separate resin cosmetic carrier,1.45,17.0,3.2,3484,26.9555,b7f58daac949d2a0b04e11b181f0e6dd2d4bb02432a3deca12c271aae481bb30
+Resin_visible/R09UnderframePanelARight.stl,Fine resin,R09UnderframePanelARight,Underframe Panel A Right | PRINT,29.05,1.66,9.1,1792,178.0292,8e8b655d45e93b64df9804da461f891886bc8f98b8de6f4170a984cf1fb22d1d
+Resin_visible/R09UnderframePanelALeft.stl,Fine resin,R09UnderframePanelALeft,Underframe Panel A Left | PRINT,29.05,1.66,9.1,1792,178.0292,0a18e1fef844f65714577617daf5afbcc2a6845e4c8fa2ce91484cd0eb8c5f7a
+Resin_visible/R09UnderframePanelBRight.stl,Fine resin,R09UnderframePanelBRight,Underframe Panel B Right | PRINT,29.05,1.66,9.1,1180,207.5096,cc7944cdc696c8ccf7ac7c625a80151f5adacf26636502c226b56d6f0d8ecf5c
+Resin_visible/R09UnderframePanelBLeft.stl,Fine resin,R09UnderframePanelBLeft,Underframe Panel B Left | PRINT,29.05,1.66,9.1,1180,207.5096,1f20f10084684bb5bdda838f9d200fb488f87582a6c6b68644df53ad753976bf
+Resin_visible/R10Brake_Cylinder_A_Left_Outer.stl,Fine resin,R10Brake_Cylinder_A_Left_Outer,Brake Cylinder A Left Outer | PRINT,9.0,3.9,3.1998,4720,46.7216,2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66
+Resin_visible/R10Brake_Cylinder_A_Left_Inner.stl,Fine resin,R10Brake_Cylinder_A_Left_Inner,Brake Cylinder A Left Inner | PRINT,9.0,3.9,3.1998,4720,46.7216,216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9
+Resin_visible/R10Brake_Cylinder_A_Right_Inner.stl,Fine resin,R10Brake_Cylinder_A_Right_Inner,Brake Cylinder A Right Inner | PRINT,9.0,3.9,3.1998,4720,46.7216,bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46
+Resin_visible/R10Brake_Cylinder_A_Right_Outer.stl,Fine resin,R10Brake_Cylinder_A_Right_Outer,Brake Cylinder A Right Outer | PRINT,9.0,3.9,3.1998,4720,46.7216,90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0
+Resin_visible/R10Brake_Cylinder_B_Left_Inner.stl,Fine resin,R10Brake_Cylinder_B_Left_Inner,Brake Cylinder B Left Inner | PRINT,9.0,3.9,3.1998,4720,46.7216,2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66
+Resin_visible/R10Brake_Cylinder_B_Left_Outer.stl,Fine resin,R10Brake_Cylinder_B_Left_Outer,Brake Cylinder B Left Outer | PRINT,9.0,3.9,3.1998,4720,46.7216,216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9
+Resin_visible/R10Brake_Cylinder_B_Right_Outer.stl,Fine resin,R10Brake_Cylinder_B_Right_Outer,Brake Cylinder B Right Outer | PRINT,9.0,3.9,3.1998,4720,46.7216,bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46
+Resin_visible/R10Brake_Cylinder_B_Right_Inner.stl,Fine resin,R10Brake_Cylinder_B_Right_Inner,Brake Cylinder B Right Inner | PRINT,9.0,3.9,3.1998,4720,46.7216,90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0
+FDM_structural/R11_Bogie_A_Carrier.stl,FDM,R11_Bogie_A_Carrier,Bogie A Carrier | PRINT prototype,66.0,25.9,4.9833,10576,2036.3373,5d741d5fcb33c6beab94d484ddf5e3813e510c200222c9f083694e4d67dca475
+FDM_structural/R11_Bogie_A_Bearing_Keeper.stl,FDM,R11_Bogie_A_Bearing_Keeper,Bogie A Bearing Keeper | PRINT prototype,66.0,11.2,3.6667,6624,1683.1332,c778753964f56c8b5302351604a51d0464d60527d58304bddb538c39e0b05d2f
+FDM_structural/R11_Bogie_A_Pivot_Bolster.stl,FDM,R11_Bogie_A_Pivot_Bolster,Bogie A Pivot Bolster | PRINT prototype,20.0,11.2,16.5,2384,964.5278,e973c6c7abb29cb993b5e24beea1cb54634436c7d9ad9df4762365e2af563b42
+FDM_structural/R11_Bogie_A_Coupler_Arm.stl,FDM,R11_Bogie_A_Coupler_Arm,Bogie A Coupler Arm | PRINT prototype,16.5,5.55,6.525,628,283.7835,df1da1f08f522cee4aee7abd36cb18c327bf42312a19002f973aca20b8359ea3
+FDM_structural/R11_Bogie_B_Carrier.stl,FDM,R11_Bogie_B_Carrier,Bogie B Carrier | PRINT prototype,66.0,25.9,4.9833,10576,2036.3373,b5e0fb91745c4cfa55054f4a3a9d717b173afd5c480c7e45bbb70a14729a7c44
+FDM_structural/R11_Bogie_B_Bearing_Keeper.stl,FDM,R11_Bogie_B_Bearing_Keeper,Bogie B Bearing Keeper | PRINT prototype,66.0,11.2,3.6667,6624,1683.1329,3b408b27062eddd221e6712dad9d4689a6864b7041652061050c1d5ad8eaf38f
+FDM_structural/R11_Bogie_B_Pivot_Bolster.stl,FDM,R11_Bogie_B_Pivot_Bolster,Bogie B Pivot Bolster | PRINT prototype,20.0,11.2,16.5,2384,964.5278,2e6ed6ed8e9cf24e9f4d7d77799bb328d7399622d74703510fa3dbff7ff553f1
+FDM_structural/R11_Bogie_B_Coupler_Arm.stl,FDM,R11_Bogie_B_Coupler_Arm,Bogie B Coupler Arm | PRINT prototype,16.5,5.55,6.525,628,283.7835,0600b0cf25ac147a0aa906de7e12efc89767badd091e59787eb5b8843a5f7afc
+FDM_structural/R11RevisedPivot_Bridge_B.stl,FDM,R11RevisedPivot_Bridge_B,Pivot Bridge B | R11 sleeved pivot,8.0,28.0,10.0,2344,904.3676,e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5
+FDM_structural/R11RevisedPivot_Bridge_A.stl,FDM,R11RevisedPivot_Bridge_A,Pivot Bridge A | R11 sleeved pivot,8.0,28.0,10.0,2344,904.3676,e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5
+Resin_visible/R13RetainedCabA.stl,Fine resin,R13RetainedCabA,Cab A | bonnet receivers,30.55,35.875,44.45,135560,4299.2124,78222a1a46b8e5b80989bdbb4fa9bdd0f392e9fa727b0d7894099f53bf260410
+Resin_visible/R12HornAL.stl,Fine resin,R12HornAL,Cab A | twin horn L,2.8,1.3999,1.3764,3520,1.8668,09beafc9b010b9714053118e7e10b9778f557449d9c29e11c38cb1afc953a117
+Resin_visible/R12HornAR.stl,Fine resin,R12HornAR,Cab A | twin horn R,2.8,1.3999,1.3764,3518,1.8668,3e57cf7830e31acfdf6dae9ba7ce29b9e71f97b8ff93295ad34a0aa1a6d37e7e
+Resin_visible/R13RetainedCabB.stl,Fine resin,R13RetainedCabB,Cab B | bonnet receivers,30.55,35.875,44.45,135568,4299.2158,ebd1c9680a9cdd212b0c89f92cdcf74248d2caf0470d0dea4563a821f608d6bd
+Resin_visible/R12HornBL.stl,Fine resin,R12HornBL,Cab B | twin horn L,2.8,1.3999,1.3764,3520,1.8668,42f5adcf96c55c54d360357892761189780d0b1189b3d383ce419a99c1e8c9e6
+Resin_visible/R12HornBR.stl,Fine resin,R12HornBR,Cab B | twin horn R,2.8,1.3999,1.3764,3518,1.8668,1df9f795ce67a5c0f696ac2cd6648269ea2c83651b7b53e08b6906976f84728d
+Resin_visible/R13FaceALowerCover.stl,Fine resin,R13FaceALowerCover,End A | LowerCover,0.38,5.8,2.4,3050,3.0856,2854d9d8ec7358c5020822f694bf16b519f6045ce090614abe3a19a1416cc41e
+Resin_visible/R13FaceALeftLampPad.stl,Fine resin,R13FaceALeftLampPad,End A | LeftLampPad,0.2676,0.8,1.4,1762,0.1269,32e6d9ec9342472a642e806209de9190b9cf67a467dffc51c0c103951d456dd4
+Resin_visible/R13FaceARightLampPad.stl,Fine resin,R13FaceARightLampPad,End A | RightLampPad,0.2676,0.8,1.4,1766,0.1269,814d6f46253e66a6809c46ab5894ca2086f2418de5fd3d2c82586d78b159f7a0
+Resin_visible/R13FaceACentrePlate.stl,Fine resin,R13FaceACentrePlate,End A | CentrePlate,1.1994,17.1,8.29,2976,74.135,49a9fddab5ab8cb3faa6dba4926aa2b6d6f6186178baaced977fa8aae5e0351d
+Resin_visible/R13FaceALeftTailLamp.stl,Fine resin,R13FaceALeftTailLamp,End A | LeftTailLamp,0.85,2.8491,3.0,1648,2.7595,71028f5ddfb635c50d9fbf8f68b81a89ba5adb1a2048b5606fb868b7a096f7e7
+Resin_visible/R13FaceARightTailLamp.stl,Fine resin,R13FaceARightTailLamp,End A | RightTailLamp,0.845,2.8751,3.0,1670,2.7811,c2e3e1677dd65eec2e22b7fb425c5c7b4c1499e26ac9ab4aae48235c1c2f8c15
+Resin_visible/R12FaceAHeadlight.stl,Fine resin,R12FaceAHeadlight,97302 A | Headlight,1.9792,3.75,3.95,1204,26.0414,9d8025e1f26f6298dd4cc8cefbf9b3c28507e016a0463d081c25fa67dfe36359
+Resin_visible/R12FaceAMUSocketLeft.stl,Fine resin,R12FaceAMUSocketLeft,97302 A | MUSocketLeft,1.25,1.6,2.35,142,4.2929,a88709096ee739d2b35c9f50b3860d10177935ed7c73cf3292999497d5fde171
+Resin_visible/R12FaceAMUSocketRight.stl,Fine resin,R12FaceAMUSocketRight,97302 A | MUSocketRight,1.25,1.6,2.35,100,4.2928,79deb421c2052d2b9ca2c79d5548a3e4b1844f18c790c7101a0be9f3e1ae50d9
+Resin_visible/R13FaceBLowerCover.stl,Fine resin,R13FaceBLowerCover,End B | LowerCover,0.38,5.8,2.4,3050,3.0856,fa45de25e5338d1f78fe36dfa33f0e6d4baa63bbea6a28b18fc1cb8f982eed18
+Resin_visible/R13FaceBLeftLampPad.stl,Fine resin,R13FaceBLeftLampPad,End B | LeftLampPad,0.2676,0.8,1.4,1762,0.1269,b87e8138e6b612fb5ed34d76b7ab1d1c987f8b787fa6214614cba4583a042342
+Resin_visible/R13FaceBRightLampPad.stl,Fine resin,R13FaceBRightLampPad,End B | RightLampPad,0.2676,0.8,1.4,1766,0.1269,67206ece5b7856c606fb212653286c6a0c5cef745b3e12bacf0369b3babf9020
+Resin_visible/R13FaceBCentrePlate.stl,Fine resin,R13FaceBCentrePlate,End B | CentrePlate,1.1994,17.1,8.29,3016,74.1768,fe4dec86578dfa5ef59659d5d19d4bb8d138738b40f8485bb0ffc82c22d7def7
+Resin_visible/R13FaceBLeftTailLamp.stl,Fine resin,R13FaceBLeftTailLamp,End B | LeftTailLamp,0.85,2.8491,3.0,1648,2.7595,6354655a61fe8f62127f794f7875dd718116dccddec442c1d6d6225422908b13
+Resin_visible/R13FaceBRightTailLamp.stl,Fine resin,R13FaceBRightTailLamp,End B | RightTailLamp,0.845,2.8751,3.0,1670,2.7811,4cffe8f4e22fe9d0b1ee0cc3a724c8e2f9dcec7e82bd0d0059e26363f80a400c
+Resin_visible/R12FaceBHeadlight.stl,Fine resin,R12FaceBHeadlight,97302 B | Headlight,1.9792,3.75,3.95,1204,26.0414,289b87a7c913e75a2bca37895f9fc3580b3b09f198ad1082550436db05cd046f
+Resin_visible/R12FaceBMUSocketLeft.stl,Fine resin,R12FaceBMUSocketLeft,97302 B | MUSocketLeft,1.25,1.6,2.35,142,4.2929,db629fc6cffcde9120d9b0772eeaf8772b9ae89a2beb9650fc76bbf1e6104e99
+Resin_visible/R12FaceBMUSocketRight.stl,Fine resin,R12FaceBMUSocketRight,97302 B | MUSocketRight,1.25,1.6,2.35,100,4.2928,733898ee2f6fc9fd85fc02ed9604c713da8ea0af8379f376765fbfb748bfce24
+Resin_visible/R13BonnetA.stl,Fine resin,R13BonnetA,"Bonnet A | removable, pinned",24.1904,33.98,27.8627,171768,2405.6812,15ff157b53d2c6a4555e0a9fc0f6d361c886bfdb26a4da53812e6903211d6136
+Resin_visible/R13BonnetB.stl,Fine resin,R13BonnetB,"Bonnet B | removable, pinned",24.1904,33.98,27.8627,171768,2405.2869,07dc3cd4a0711a051d228640e279e3fbb4096a8b62d6933200c8572d3f9cca36
+Fit_mechanism/Coupon_Body_Key_Receiver.stl,"FDM, trial",Coupon_Body_Key_Receiver,Fit Coupon Body Receiver | FIT SAMPLE,5.0,4.5,5.2,28,98.0901,589149b9b65466183bad54b374eec5d13f730baa9373a2a5c263dff4774a9852
+Fit_mechanism/Coupon_Cab_Key_Receiver.stl,"FDM, trial",Coupon_Cab_Key_Receiver,Fit Coupon Cab Receiver | FIT SAMPLE,5.1,4.5,5.2,28,100.4301,aac8d841235afab174c5dfeb4025e659a5f7194459c7e4df31b12fad98d7b8f1
+Fit_mechanism/Coupon_Actual_Key.stl,"FDM, trial",Coupon_Actual_Key,Fit Coupon Key | FIT SAMPLE,8.0,2.4,2.4,12,23.04,4f1068860b1bc03596597b3932ef93ff6bd1e3cf947ca3dfcc643d192a9df888
+Fit_mechanism/Coupon_M2_Final.stl,"FDM, trial",Coupon_M2_Final,Fit Coupon M2 | FIT SAMPLE,9.0,9.0,3.4,616,241.257,d771a951bee375261a6ce5d420f1544d5c4e28fd991a3a6b3f0c81612b813549
+Fit_mechanism/R11BearingCouponUpper.stl,"FDM, trial",R11BearingCouponUpper,R11BearingCouponUpper,32.0,7.0,3.7333,3800,620.6443,9bc9ae29c590924abf4fc17d3655144e00f1d09d4acb69c25015bab6f39d1a1c
+Fit_mechanism/R11BearingCouponLower.stl,"FDM, trial",R11BearingCouponLower,R11BearingCouponLower,32.0,7.0,3.5667,3740,594.6205,65c43da3c2e70cdc149178780daaec51b92cde17bf361b95861d11423542db0b
+Fit_mechanism/R11PivotCoupon.stl,"FDM, trial",R11PivotCoupon,R11PivotCoupon,25.0,8.0,3.0,1752,475.3032,1442811aa94bc669843ac45b97e78c9f17215eb2ff41e6c9ac1762eb30df103b
+Fit_mechanism/R11NEMCoupon.stl,"FDM, trial",R11NEMCoupon,R11NEMCoupon,7.05,5.55,4.125,32,123.093,22a9e16551541876be869bf57da58f5a171efc0d2da5e076b21587d93ea97b15
+Fit_sill/Sill_A_Cab.stl,"Fine resin, trial",R13RetainedCabA,"Actual lower seam fragment, upper cab / body omitted",5.45,4.18,8.8,1338,62.5377,8773291294637884cc252884cacb28d1e52c3c7ddd5645d0eb257ba77a22c69f
+Fit_sill/Sill_A_Bonnet.stl,"Fine resin, trial",R13BonnetA,"Actual lower seam fragment, upper cab / body omitted",5.43,1.4572,8.4615,2994,48.3991,859f16656fc53750c0dbb301e897f55c9e41cb2be717aa92d3bf354a3c931534
+Fit_sill/Sill_B_Cab.stl,"Fine resin, trial",R13RetainedCabB,"Actual lower seam fragment, upper cab / body omitted",5.45,4.18,8.8,1338,62.5377,d2ef90b12c6fd21f5847c2b4d32b3de16ce9d2b2b3cb95dde946cec1b35540b9
+Fit_sill/Sill_B_Bonnet.stl,"Fine resin, trial",R13BonnetB,"Actual lower seam fragment, upper cab / body omitted",5.43,1.4572,8.4615,2994,48.3991,84d1985338a3896e5e60d32aa570186e68fa52a24865f9347cc9a94dcc6b2ee3
+Fit_sill/Registered_sill_A_PlusY.stl,"Fine resin, trial",R13RetainedCabA + R13BonnetA,Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.,11.0,4.93,8.8,4004,147.2686,fe009473c2ae43fa2cc1726627c7810c5caf5ba43176f896dad1e3f572188575
+Fit_sill/Registered_sill_A_MinusY.stl,"Fine resin, trial",R13RetainedCabA + R13BonnetA,Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.,11.0,4.93,8.8,3850,150.9492,056770b69b64dc81df91cd61b418e8516e6d7f7bad4926fa718ec0a6762e0f4c
+Fit_sill/Registered_sill_B_PlusY.stl,"Fine resin, trial",R13RetainedCabB + R13BonnetB,Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.,11.0,4.93,8.8,3850,150.9492,c1a54adad343b32827a4f4359df906246d3738122c627c1d0c15678f57d6cfb7
+Fit_sill/Registered_sill_B_MinusY.stl,"Fine resin, trial",R13RetainedCabB + R13BonnetB,Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.,11.0,4.93,8.8,4004,147.2686,ffd0c91ce96a07030e0d4d74f700f73ef4d050dd0aed15a213d34fac3f2b7a34
+Fit_bonnet/Lock_A_PlusY_Cab.stl,"Fine resin, trial",R13RetainedCabA,Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.,3.95,6.4,6.0,56,56.4199,cabf73756b636235cadf8a8ab8daf519b0bbc4b5dd77f19a19cd0d083167ca60
+Fit_bonnet/Lock_A_PlusY_Bonnet.stl,"Fine resin, trial",R13BonnetA,Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.,5.06,4.1943,6.0,620,29.4889,eefbf401e23af35c8a629c751d474d08ce944aea569b76175a39546bc26c8fb2
+Fit_bonnet/Lock_A_MinusY_Cab.stl,"Fine resin, trial",R13RetainedCabA,Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.,3.95,6.4,6.0,60,56.4304,966e819495c02f135a3ed3b0ea3f2da1b7f7ea131567a4daf1489d0ebb9e960e
+Fit_bonnet/Lock_A_MinusY_Bonnet.stl,"Fine resin, trial",R13BonnetA,Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.,5.06,4.2,6.0,634,30.3197,cfb4dab202b7ec05384427646ae0e9edfbe73c02693a1a5b78cf116a0afc83b0
+Fit_bonnet/Lock_tongue_2000x1400um.stl,"Fine resin, trial",R13 locator section,2.00 x 1.40 mm working tongue used with each of the three gauges,7.0,5.0,4.13,28,63.084,f97c58a31dad6d0fa913ccfa602dbb6c7e7f4c7cda816ab75961a6a1073cd1da
+Fit_bonnet/Lock_gauge_total_100um.stl,"Fine resin, trial",R13 locator section,Bench comparison of total width and height clearance. Open pocket uppermost.,7.0,5.0,3.5,28,113.68,d81557479175f238f313ac7e8d0da678236df8c7129eaec3fb37838acc939999
+Fit_bonnet/Lock_gauge_total_200um.stl,"Fine resin, trial",R13 locator section,Bench comparison of total width and height clearance. Open pocket uppermost.,7.0,5.0,3.5,28,112.644,f5992047a5b53941bb90972b1773b9642e9080f4593d2be90b0501baaddd53dc
+Fit_bonnet/Lock_gauge_total_300um.stl,"Fine resin, trial",R13 locator section,Bench comparison of total width and height clearance. Open pocket uppermost.,7.0,5.0,3.5,28,111.552,152ccc7453249df32b14ae8f800ceacff75e182578d68a755fff62e26dea5613
+Fit_glazing/Glazing_Seat_A_Front_Centre.stl,"Fine resin, trial",R13RetainedCabA,Actual cab cut-out including a complete glazing aperture,7.35,11.8,10.2,9884,79.2287,5cb35566c251537371e0f058027eff57db88f9ad30f5afb1c3d93934db8f1def
+Fit_glazing/Glazing_Seat_A_Driver_MinusY.stl,"Fine resin, trial",R13RetainedCabA,Actual cab cut-out including a complete glazing aperture,12.0012,5.5502,14.2676,18734,142.4277,03efe64fb76284c2e5d0f970282490467c42d19a8850a4ed416b9b19b8ecbc65
+PET_templates/Film_A_MinusY_Driver.stl,Cut from clear 0.25 mm PET,R12_Finish_Glazing_A_MinusY_Driver,PET outline geometry reference. Cut 0.25 mm clear sheet.,6.9784,0.6862,8.3197,3966,14.3761,fc90b94ce7ad6e749821100ccab2831184fc8c82bd50fd40c5e17b17314d9822
+PET_templates/Film_A_Front_Centre.stl,Cut from clear 0.25 mm PET,R12_Finish_Glazing_A_Front_Centre,PET outline geometry reference. Cut 0.25 mm clear sheet.,3.5193,9.6043,8.1875,2642,19.7123,8d0cfc4339537f336b2622b176c705718e1737cd9c99160f12cb81a407936f90
+Fit_glazing/PET_flat_gauge_100um.stl,"Fine resin, trial",Candidate flat calibration dimensions,"9 x 5 x 0.25 mm PET, total planar clearance 0.1 mm. Rear rebate 0.35 mm.",14.0,10.0,2.4,48,254.1565,d5b16c63aa57a264cc0241fb279106c73e6db04678d07726e3e86150e8db59b9
+Fit_glazing/PET_flat_gauge_200um.stl,"Fine resin, trial",Candidate flat calibration dimensions,"9 x 5 x 0.25 mm PET, total planar clearance 0.2 mm. Rear rebate 0.35 mm.",14.0,10.0,2.4,48,253.6561,79fafe4d5d1967dabea711d7ff8391b35e714a1f2900093c49a73a719685e8b6
+Fit_glazing/PET_flat_gauge_300um.stl,"Fine resin, trial",Candidate flat calibration dimensions,"9 x 5 x 0.25 mm PET, total planar clearance 0.3 mm. Rear rebate 0.35 mm.",14.0,10.0,2.4,48,253.1484,c240b5aad83bfa2398eab8ea50047662ed1ed53e11b9fd86cbc2409d0c98fbef
+Fit_mechanism/R13_Mount_A_Right_Chassis.stl,"FDM, trial",Chassis_A_Final,"R13 matched 11.75 mm-centre bridge/chassis fixing, A end, +Y leg and nut trap",10.6,6.35,4.6,650,127.8095,e27aa5c1c89d26131f03c5da26d27f75b63a0e573c1f6b64ccc5f1477f0fc28c
+Fit_mechanism/R13_Mount_A_Right_Bridge.stl,"FDM, trial",R11RevisedPivot_Bridge_A,"R13 matched 11.75 mm-centre bridge/chassis fixing, A end, +Y leg and nut trap",8.0,5.6,10.0,600,336.0657,357aecdd5a35273ebabc4b3a345d9ed77e58e5439a351f0aa05cc1dbdfdf426b

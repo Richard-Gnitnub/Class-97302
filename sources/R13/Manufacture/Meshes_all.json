@@ -1,0 +1,5687 @@
+{
+  "source_file": "Class97302_Native_Modular_R13.FCStd",
+  "source_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "FreeCAD": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "OCCT": "7.8.1",
+  "units": "mm",
+  "shape_to_mesh": "MeshPart.meshFromShape; absolute deflection; see individual values",
+  "result_checked": "Reopen individual binary STL; closed one-component manifold; orientation consistent; positive volume.",
+  "files": [
+    {
+      "part": "LeftEave01Insert",
+      "source": "LeftEave01Insert",
+      "purpose": "Grille Left Eave01 | PRINT",
+      "native_bounds_xyz_mm": [
+        -0.3000001000000016,
+        -17.06558231693788,
+        41.6999999,
+        6.100000100000006,
+        -14.051852160891558,
+        45.97000010000001
+      ],
+      "native_volume_mm3": 24.53892631026757,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        6.400000095367432,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -2.900000000000003,
+        15.558717200056204,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 340,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 24.54892921447754,
+      "sha256": "05bc1b0a6583ce41cdf9dec760dfacef8afe8f3dd2a9bab39605ced343b165e8",
+      "file": "Resin_visible/LeftEave01Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "9e3caa5849f7fcbf774955e90d101ca602cc732efccda56278c0da278631f973",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftEave02Insert",
+      "source": "LeftEave02Insert",
+      "purpose": "Grille Left Eave02 | PRINT",
+      "native_bounds_xyz_mm": [
+        7.799999899999997,
+        -17.065582316937885,
+        41.6999999,
+        19.4000001,
+        -14.05185216089156,
+        45.97000010000001
+      ],
+      "native_volume_mm3": 44.37884071136901,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.600000381469727,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -13.600000000000001,
+        15.558717200056208,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 340,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 44.397552490234375,
+      "sha256": "8ba8b64f3a56b52ebd423a1e8d7c06472b546de54dd02e401332566fb1cd310e",
+      "file": "Resin_visible/LeftEave02Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "2a7f55fa85deac7dd15405df0a7b6c12ede0cf8afe921f546892cc08b1a034a6",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftEave03Insert",
+      "source": "LeftEave03Insert",
+      "purpose": "Grille Left Eave03 | PRINT",
+      "native_bounds_xyz_mm": [
+        20.9999999,
+        -17.065582316937885,
+        41.6999999,
+        31.600000100000003,
+        -14.05185216089156,
+        45.97000010000001
+      ],
+      "native_volume_mm3": 40.56347255731096,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.600000381469727,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -26.300000000000004,
+        15.558717200056208,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 340,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 40.58055114746094,
+      "sha256": "9c3206ae16881ca772458cefb9e08556823adf9cca82dedde0e995a951f32123",
+      "file": "Resin_visible/LeftEave03Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "1f61f0be54cb378d3a4281be3fc67e3ba5309069d0fe948f294bbf036b4c5a85",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftEave04Insert",
+      "source": "LeftEave04Insert",
+      "purpose": "Grille Left Eave04 | PRINT",
+      "native_bounds_xyz_mm": [
+        33.1999999,
+        -17.065582316937885,
+        41.6999999,
+        44.200000100000004,
+        -14.05185216089156,
+        45.97000010000001
+      ],
+      "native_volume_mm3": 42.08961981893413,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.0,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -38.7,
+        15.558717200056208,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 340,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 42.107330322265625,
+      "sha256": "97b92ced69b18175028b1e48cc89eecb7e215a70e80d299b205565a04fb6b311",
+      "file": "Resin_visible/LeftEave04Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "9b5238dfa6d343aedcbb736a4d84e746575875e855a5ce7677d3591bc42f4d4d",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftEave05Insert",
+      "source": "LeftEave05Insert",
+      "purpose": "Grille Left Eave05 | PRINT",
+      "native_bounds_xyz_mm": [
+        45.8999999,
+        -17.06558231693788,
+        41.6999999,
+        51.7000001,
+        -14.05185216089156,
+        45.97000010000001
+      ],
+      "native_volume_mm3": 22.2497054178328,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.800000190734863,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -48.8,
+        15.558717200056204,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 340,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 22.25873565673828,
+      "sha256": "a462afe8391dddbc235a61af262df4992df86972634288a4667ad62bec756319",
+      "file": "Resin_visible/LeftEave05Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "dfa79820871040a4fef824d3052868d94d0434fc802bbaeadc126015741a34aa",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftEave06Insert",
+      "source": "LeftEave06Insert",
+      "purpose": "Grille Left Eave06 | PRINT",
+      "native_bounds_xyz_mm": [
+        53.299999899999996,
+        -17.065582316937885,
+        41.6999999,
+        63.4500001,
+        -14.05185216089156,
+        45.97000010000001
+      ],
+      "native_volume_mm3": 38.846556887984796,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.149999618530273,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -58.375,
+        15.558717200056208,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 340,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 38.86281967163086,
+      "sha256": "c17c0f8453ebc1a08d26f294daa5609492953f78b93e4bc8972cf66911448b85",
+      "file": "Resin_visible/LeftEave06Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "531e8cc331f5804b6c8291ca42a857209ee1c682ea456d2ceb081e8272d9d462",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftMidUpperAInsert",
+      "source": "LeftMidUpperAInsert",
+      "purpose": "Grille Left Miduppera | PRINT",
+      "native_bounds_xyz_mm": [
+        -0.3100000000000023,
+        -17.315345179593486,
+        31.31,
+        9.990000000000002,
+        -16.177919977433326,
+        39.95
+      ],
+      "native_volume_mm3": 79.34950499999995,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.300000190734863,
+        1.137425184249878,
+        8.640000343322754
+      ],
+      "translation_mm": [
+        -4.84,
+        16.746632578513406,
+        -31.31
+      ],
+      "rotation": null,
+      "facets": 284,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 79.34952545166016,
+      "sha256": "6d9d1718c9a0770ec62905b25beea88b8cdaef839a64c68c0666b815f969b8b5",
+      "file": "Resin_visible/LeftMidUpperAInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "08589e79a4e318fbce574a8e307c4c6121c611ae51f1e59b218bf3e27035d97e",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftMidUpperBInsert",
+      "source": "LeftMidUpperBInsert",
+      "purpose": "Grille Left Midupperb | PRINT",
+      "native_bounds_xyz_mm": [
+        11.079999999999998,
+        -17.315345179593486,
+        31.31,
+        20.950000000000003,
+        -16.177919977433326,
+        39.95
+      ],
+      "native_volume_mm3": 76.05026550000005,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.869999885559082,
+        1.137425184249878,
+        8.640000343322754
+      ],
+      "translation_mm": [
+        -16.015,
+        16.746632578513406,
+        -31.31
+      ],
+      "rotation": null,
+      "facets": 284,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 76.0502700805664,
+      "sha256": "e221ad39e9ebfd691a9dde655ad311283c6b32f4907c536ca9067d2f3adf657b",
+      "file": "Resin_visible/LeftMidUpperBInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "0fb6f56e198ff442d8dc676d03daaf326c4d2570fbe07d2cd14061cbb58094ec",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftMidLowerInsert",
+      "source": "LeftMidLowerInsert",
+      "purpose": "Grille Left Midlower | PRINT",
+      "native_bounds_xyz_mm": [
+        11.079999999999998,
+        -17.519256857869586,
+        21.91,
+        20.950000000000003,
+        -16.381614728392112,
+        30.560000000000002
+      ],
+      "native_volume_mm3": 76.13406524999994,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.869999885559082,
+        1.1376421451568604,
+        8.649999618530273
+      ],
+      "translation_mm": [
+        -16.015,
+        16.95043579313085,
+        -21.91
+      ],
+      "rotation": null,
+      "facets": 284,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 76.13409423828125,
+      "sha256": "1651f1f826a995fb443333c8413ed70b0554efbf8e1f8b77b8c97b884d9023d0",
+      "file": "Resin_visible/LeftMidLowerInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d83f2fc4b3ceb06d9b0ad26ded2fd8330f872c661275e106e637d18840530514",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftTallVentInsert",
+      "source": "LeftTallVentInsert",
+      "purpose": "Grille Left Tallvent | PRINT",
+      "native_bounds_xyz_mm": [
+        57.36999999999999,
+        -17.51752143933107,
+        21.99,
+        63.459999999999994,
+        -16.27900810730212,
+        35.29
+      ],
+      "native_volume_mm3": 72.21394649999986,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        6.090000152587891,
+        1.2385133504867554,
+        13.300000190734863
+      ],
+      "translation_mm": [
+        -60.41499999999999,
+        16.898264773316594,
+        -21.99
+      ],
+      "rotation": null,
+      "facets": 428,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 72.21400451660156,
+      "sha256": "4f6b6e5aa6c87625a09542a20011100eff8444e8fef717b3e7eb77b878fd2948",
+      "file": "Resin_visible/LeftTallVentInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "2243325e30431aa9e878cd8a8db7e8267591f59c72ecae35de8d634881ef37b6",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "LeftRadiatorInsert",
+      "source": "LeftRadiatorInsert",
+      "purpose": "Grille Left Radiator | PRINT",
+      "native_bounds_xyz_mm": [
+        -62.7600001,
+        -17.48650093295502,
+        23.4199999,
+        -41.3099999,
+        -16.16143350131739,
+        40.7100001
+      ],
+      "native_volume_mm3": 328.8534854067777,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        21.450000762939453,
+        1.3250672817230225,
+        17.290000915527344
+      ],
+      "translation_mm": [
+        52.035,
+        16.82396723989362,
+        -23.42
+      ],
+      "rotation": null,
+      "facets": 608,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 328.8543701171875,
+      "sha256": "272acfb79ec7d7a669cfde4909712548e5004fab30b3fcebbf3ea00d0f172da7",
+      "file": "Resin_visible/LeftRadiatorInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d64771dbc1d868800f29bfd51c22d1a9ded822048cfca3d8e4cc4dbdeba9b4eb",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightEave01Insert",
+      "source": "RightEave01Insert",
+      "purpose": "Grille Right Eave01 | PRINT",
+      "native_bounds_xyz_mm": [
+        -0.9000001000000003,
+        14.051852160891565,
+        41.6999999,
+        4.700000100000001,
+        17.06558231693789,
+        45.9700001
+      ],
+      "native_volume_mm3": 21.48658652773342,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.599999904632568,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -1.899999999999988,
+        -15.558717200056215,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 308,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 21.504907608032227,
+      "sha256": "eb099352c03ebbcdf991b6e115643859f871c02d3df542803bc5ef4e9eb72674",
+      "file": "Resin_visible/RightEave01Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "2a6603bd6758dde666756fdaaae893327305489c438fa355ea6f18ef8ad0cb2a",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightEave02Insert",
+      "source": "RightEave02Insert",
+      "purpose": "Grille Right Eave02 | PRINT",
+      "native_bounds_xyz_mm": [
+        6.699999899999997,
+        14.051852160891565,
+        41.6999999,
+        17.7000001,
+        17.06558231693789,
+        45.9700001
+      ],
+      "native_volume_mm3": 42.08953091676169,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.0,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -12.200000000000001,
+        -15.558717200056215,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 308,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 42.1264762878418,
+      "sha256": "b14be941e8ff2d3f884139812ecdc07324194533f0fecb403531a6db6559228c",
+      "file": "Resin_visible/RightEave02Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "e5a134b0d089a95a829c0c7b0953bff0f96301834df4d6a1ee9bc26318a0047d",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightEave03Insert",
+      "source": "RightEave03Insert",
+      "purpose": "Grille Right Eave03 | PRINT",
+      "native_bounds_xyz_mm": [
+        19.5999999,
+        14.051852160891565,
+        41.6999999,
+        30.300000100000005,
+        17.06558231693789,
+        45.9700001
+      ],
+      "native_volume_mm3": 40.94492289514899,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.699999809265137,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -24.950000000000003,
+        -15.558717200056215,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 308,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 40.980831146240234,
+      "sha256": "1b4aaf321672e3757246fd51fa02d88636df8d4a78e33e31d40a939c693d4c9a",
+      "file": "Resin_visible/RightEave03Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "a0966751b4ffc030e8506657a69ba56d7796c94a6175cf53d2fccedb1b94f687",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightEave04Insert",
+      "source": "RightEave04Insert",
+      "purpose": "Grille Right Eave04 | PRINT",
+      "native_bounds_xyz_mm": [
+        32.299999899999996,
+        14.051852160891563,
+        41.6999999,
+        43.200000100000004,
+        17.06558231693789,
+        45.9700001
+      ],
+      "native_volume_mm3": 41.70799490955749,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.899999618530273,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -37.75,
+        -15.558717200056215,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 308,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 41.74458694458008,
+      "sha256": "02a6d4cf4328cda1f7a9654f4895b9cd20a3fd6839728e501f3f63b4caba9360",
+      "file": "Resin_visible/RightEave04Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "5450f7457f21c72411b2d10a0590e39dbae6062671f11c71eddc918dfcbc9ded",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightEave05Insert",
+      "source": "RightEave05Insert",
+      "purpose": "Grille Right Eave05 | PRINT",
+      "native_bounds_xyz_mm": [
+        45.0999999,
+        14.051852160891565,
+        41.6999999,
+        56.200000100000004,
+        17.06558231693789,
+        45.9700001
+      ],
+      "native_volume_mm3": 42.47106692396598,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.100000381469727,
+        3.013730049133301,
+        4.269999980926514
+      ],
+      "translation_mm": [
+        -50.65,
+        -15.558717200056215,
+        -41.7
+      ],
+      "rotation": null,
+      "facets": 308,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 42.50835037231445,
+      "sha256": "4a3375a0ea2610189a8888d6cf22b1f9fda05321ab55a5d948bbc50704a5b57c",
+      "file": "Resin_visible/RightEave05Insert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "ceca822c44a468a25e6e17971cd78c5c71c2dd07b34324d068e3a45e9ac38351",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightMidUpperAInsert",
+      "source": "RightMidUpperAInsert",
+      "purpose": "Grille Right Miduppera | PRINT",
+      "native_bounds_xyz_mm": [
+        -0.3100000000000023,
+        16.177919977433337,
+        31.31,
+        9.990000000000002,
+        17.315345179593493,
+        39.95
+      ],
+      "native_volume_mm3": 79.34950499999985,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.300000190734863,
+        1.137425184249878,
+        8.640000343322754
+      ],
+      "translation_mm": [
+        -4.84,
+        -16.746632578513413,
+        -31.31
+      ],
+      "rotation": null,
+      "facets": 284,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 79.34953308105469,
+      "sha256": "25446812b3ddce42bfbef5ae40d14c41089c795fdeab2f2405f153f05be92c7a",
+      "file": "Resin_visible/RightMidUpperAInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "a227b33c219360062575dde3f12519dc0d39ea13d7519bbbc910a8fa743dc3a2",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightMidUpperBInsert",
+      "source": "RightMidUpperBInsert",
+      "purpose": "Grille Right Midupperb | PRINT",
+      "native_bounds_xyz_mm": [
+        11.079999999999998,
+        16.177919977433337,
+        31.31,
+        20.950000000000003,
+        17.315345179593493,
+        39.95
+      ],
+      "native_volume_mm3": 76.0502655,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.869999885559082,
+        1.137425184249878,
+        8.640000343322754
+      ],
+      "translation_mm": [
+        -16.015,
+        -16.746632578513413,
+        -31.31
+      ],
+      "rotation": null,
+      "facets": 284,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 76.05026245117188,
+      "sha256": "35ab295df241323fa4a79dc6cf918e718b0191695aa3568e648a101bc216cae8",
+      "file": "Resin_visible/RightMidUpperBInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d1e8da169a06d3a1c7247180d051c3af4ba969fa5a8cc537f001884d2e935eac",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightMidLowerInsert",
+      "source": "RightMidLowerInsert",
+      "purpose": "Grille Right Midlower | PRINT",
+      "native_bounds_xyz_mm": [
+        11.079999999999998,
+        16.38161472839212,
+        21.91,
+        20.950000000000003,
+        17.51925685786959,
+        30.560000000000002
+      ],
+      "native_volume_mm3": 76.13406525000005,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.869999885559082,
+        1.1376421451568604,
+        8.649999618530273
+      ],
+      "translation_mm": [
+        -16.015,
+        -16.950435793130854,
+        -21.91
+      ],
+      "rotation": null,
+      "facets": 284,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 76.13409423828125,
+      "sha256": "0f5c47977b351b78e889f80e3371d7154504115a7585a1a850f2ea05c36bbf48",
+      "file": "Resin_visible/RightMidLowerInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "e7752425df4e831628e0d8a9889105ce1f3d77858d5eddc450f2d675d58da916",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightTallVentInsert",
+      "source": "RightTallVentInsert",
+      "purpose": "Grille Right Tallvent | PRINT",
+      "native_bounds_xyz_mm": [
+        57.36999999999999,
+        16.279008107302122,
+        21.99,
+        63.459999999999994,
+        17.51752143933107,
+        35.29
+      ],
+      "native_volume_mm3": 72.21394649999976,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        6.090000152587891,
+        1.2385133504867554,
+        13.300000190734863
+      ],
+      "translation_mm": [
+        -60.41499999999999,
+        -16.898264773316598,
+        -21.99
+      ],
+      "rotation": null,
+      "facets": 428,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 72.2140121459961,
+      "sha256": "2685b84c67dc3982cdd8b84ea7b11a945e6680dd0350c0921514d276a3968e03",
+      "file": "Resin_visible/RightTallVentInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "12ce5495d5e01b4cfe6a864847ddac4439662a1cd0768ba54de282dbe68247cd",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RightRadiatorInsert",
+      "source": "RightRadiatorInsert",
+      "purpose": "Grille Right Radiator | PRINT",
+      "native_bounds_xyz_mm": [
+        -62.7600001,
+        16.161433501317397,
+        23.4199999,
+        -41.3099999,
+        17.486500932955025,
+        40.7100001
+      ],
+      "native_volume_mm3": 328.85348540677677,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        21.450000762939453,
+        1.3250672817230225,
+        17.290000915527344
+      ],
+      "translation_mm": [
+        52.035,
+        -16.823967239893623,
+        -23.42
+      ],
+      "rotation": null,
+      "facets": 608,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 328.8543395996094,
+      "sha256": "5c54159c60ca6d438865e8f244302319f3fda82799dedcc2df04d53ca9478195",
+      "file": "Resin_visible/RightRadiatorInsert.stl",
+      "result": "PASS",
+      "native_brep_sha256": "f9e3788653bb3a860b8cfca2662f802355ed8ef9d7c48134667179fc60116cfb",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "BodyFinishedNativeDetails",
+      "source": "BodyFinishedNativeDetails",
+      "purpose": "Central Body | PRINT",
+      "native_bounds_xyz_mm": [
+        -64.70000010000001,
+        -17.686504326237237,
+        12.999999899999999,
+        64.70000010000004,
+        17.68650432623724,
+        46.500000100013615
+      ],
+      "native_volume_mm3": 9853.581744823303,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        129.39999389648438,
+        35.373008728027344,
+        33.5
+      ],
+      "translation_mm": [
+        2.842170943040401e-14,
+        2.8421709430404007e-13,
+        -12.999999999999998
+      ],
+      "rotation": null,
+      "facets": 73228,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 9853.6796875,
+      "sha256": "8a6cc1614a31d5dc57f2d129eed876fdb3baaad8ba032ddade6aad9af0e40b71",
+      "file": "Resin_visible/BodyFinishedNativeDetails.stl",
+      "result": "PASS",
+      "native_brep_sha256": "aec26dc1d0f6db82e4b24f0ad053f0344c8dd3b42578220b7143f353b7ae68e2",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RoofFanGrilleNative",
+      "source": "RoofFanGrilleNative",
+      "purpose": "Roof Fan Grille | PRINT",
+      "native_bounds_xyz_mm": [
+        -61.000000099966584,
+        -8.850000100533899,
+        49.05635531481447,
+        -43.299999899999996,
+        8.850000100039026,
+        51.700000100002
+      ],
+      "native_volume_mm3": 235.9306320925666,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        17.69977378845215,
+        17.699420928955078,
+        2.643596649169922
+      ],
+      "translation_mm": [
+        52.14988681177701,
+        0.00015847173227001576,
+        -49.05640336710324
+      ],
+      "rotation": null,
+      "facets": 9968,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 236.0803680419922,
+      "sha256": "27371f0a107675154eb6689afb2cc407e5293e0af9a4250fee77c0578143aed0",
+      "file": "Resin_visible/RoofFanGrilleNative.stl",
+      "result": "PASS",
+      "native_brep_sha256": "0a3b681090d0603ebd63b0b34d96b0e553772b3aca65f28667ad5af15e187cc6",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "RoofFinishedNativeDetails",
+      "source": "RoofFinishedNativeDetails",
+      "purpose": "Central Roof | PRINT",
+      "native_bounds_xyz_mm": [
+        -64.7000001,
+        -14.275201465488161,
+        44.5999999,
+        64.7000001,
+        14.275201465488164,
+        51.6100001
+      ],
+      "native_volume_mm3": 4578.002467996362,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        129.39999389648438,
+        28.550403594970703,
+        7.010000228881836
+      ],
+      "translation_mm": [
+        -1.4210854715202004e-14,
+        7.993605777301127e-15,
+        -44.6
+      ],
+      "rotation": null,
+      "facets": 71956,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4577.677734375,
+      "sha256": "1baf08a59a9e649ca544fd9a0d2d479cb40716c7f58fa2d028af356529a08e9e",
+      "file": "Resin_visible/RoofFinishedNativeDetails.stl",
+      "result": "PASS",
+      "native_brep_sha256": "0f7514029a5796b49eb9e169a53e0f4c21088a6ffddf2932b7ba109045df40ae",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Nose_Grille_A_L1",
+      "source": "Nose_Grille_A_L1",
+      "purpose": "Nose Grille A L1 | PRINT",
+      "native_bounds_xyz_mm": [
+        94.60531734566283,
+        -17.653823645768455,
+        24.6936955149642,
+        102.68392536221937,
+        -16.215826186338873,
+        33.10478414054561
+      ],
+      "native_volume_mm3": 34.94192000000004,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.078607559204102,
+        1.4379974603652954,
+        8.411088943481445
+      ],
+      "translation_mm": [
+        -98.64462135394109,
+        16.934824916053664,
+        -24.6936955149642
+      ],
+      "rotation": null,
+      "facets": 532,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 34.94189453125,
+      "sha256": "640e30c7c2fb035ba3f59ca9f1632593f2ce1f7518ab23f628cc206bbd846e39",
+      "file": "Resin_visible/Nose_Grille_A_L1.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d5e0379719d6499eee12e4ecc426953b86aeeb6d8636964daedd8b43fa93c625",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Nose_Grille_B_L1",
+      "source": "Nose_Grille_B_L1",
+      "purpose": "Nose Grille B L1 | PRINT",
+      "native_bounds_xyz_mm": [
+        -102.68392536221937,
+        16.215826186338884,
+        24.6936955149642,
+        -94.60531734566283,
+        17.653823645768465,
+        33.10478414054561
+      ],
+      "native_volume_mm3": 34.94192,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.078607559204102,
+        1.4379974603652954,
+        8.411088943481445
+      ],
+      "translation_mm": [
+        98.64462135394109,
+        -16.934824916053675,
+        -24.6936955149642
+      ],
+      "rotation": null,
+      "facets": 532,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 34.94189453125,
+      "sha256": "79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6",
+      "file": "Resin_visible/Nose_Grille_B_L1.stl",
+      "result": "PASS",
+      "native_brep_sha256": "77bbe2782a10101ee94b20da7663e176cf7cb14e39a576efd7b91cf12bcb42fc",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Nose_Grille_A_L2",
+      "source": "Nose_Grille_A_L2",
+      "purpose": "Nose Grille A L2 | PRINT",
+      "native_bounds_xyz_mm": [
+        103.10531734566283,
+        -16.982323645768453,
+        24.6936955149642,
+        111.18392536221937,
+        -15.54432618633887,
+        33.10478414054561
+      ],
+      "native_volume_mm3": 34.94192000000001,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.078607559204102,
+        1.4379974603652954,
+        8.411088943481445
+      ],
+      "translation_mm": [
+        -107.14462135394109,
+        16.263324916053662,
+        -24.6936955149642
+      ],
+      "rotation": null,
+      "facets": 532,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 34.94189453125,
+      "sha256": "71af0fb87eca69efe57bec3a64eb8c4c41c8ecb6a03dd4125d53cebd9e1ca4a4",
+      "file": "Resin_visible/Nose_Grille_A_L2.stl",
+      "result": "PASS",
+      "native_brep_sha256": "dd943eb77107b0ca04cbce0bdb26788677f6d464e1fd885529492d726f67b502",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Nose_Grille_B_L2",
+      "source": "Nose_Grille_B_L2",
+      "purpose": "Nose Grille B L2 | PRINT",
+      "native_bounds_xyz_mm": [
+        -111.18392536221937,
+        15.544326186338886,
+        24.6936955149642,
+        -103.10531734566283,
+        16.982323645768467,
+        33.10478414054561
+      ],
+      "native_volume_mm3": 34.94192000000017,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.078607559204102,
+        1.4379974603652954,
+        8.411088943481445
+      ],
+      "translation_mm": [
+        107.14462135394109,
+        -16.263324916053676,
+        -24.6936955149642
+      ],
+      "rotation": null,
+      "facets": 532,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 34.94189453125,
+      "sha256": "79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6",
+      "file": "Resin_visible/Nose_Grille_B_L2.stl",
+      "result": "PASS",
+      "native_brep_sha256": "0185a3a157f43205d9c60d063a743b730239473127c39fceabbdc51f3800fd84",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Nose_Grille_A_R1",
+      "source": "Nose_Grille_A_R1",
+      "purpose": "Nose Grille A R1 | PRINT",
+      "native_bounds_xyz_mm": [
+        94.618504408056,
+        16.214784408409766,
+        18.194987066938026,
+        102.70731669908345,
+        17.781949899116718,
+        33.10478414054805
+      ],
+      "native_volume_mm3": 62.559999999999626,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.088811874389648,
+        1.567165493965149,
+        14.909796714782715
+      ],
+      "translation_mm": [
+        -98.66291055356973,
+        -16.99836715376324,
+        -18.194987066938026
+      ],
+      "rotation": null,
+      "facets": 1052,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 62.55999755859375,
+      "sha256": "0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545",
+      "file": "Resin_visible/Nose_Grille_A_R1.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Nose_Grille_B_R1",
+      "source": "Nose_Grille_B_R1",
+      "purpose": "Nose Grille B R1 | PRINT",
+      "native_bounds_xyz_mm": [
+        -102.70731669908345,
+        -17.781949899116707,
+        18.194987066938026,
+        -94.618504408056,
+        -16.214784408409752,
+        33.10478414054805
+      ],
+      "native_volume_mm3": 62.55999999999969,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.088811874389648,
+        1.567165493965149,
+        14.909796714782715
+      ],
+      "translation_mm": [
+        98.66291055356973,
+        16.99836715376323,
+        -18.194987066938026
+      ],
+      "rotation": null,
+      "facets": 1052,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 62.55999755859375,
+      "sha256": "e4989681e81c97aae0872571a8f8171c9c8fac7da8f32d84240f54bdde144158",
+      "file": "Resin_visible/Nose_Grille_B_R1.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Nose_Grille_A_R2",
+      "source": "Nose_Grille_A_R2",
+      "purpose": "Nose Grille A R2 | PRINT",
+      "native_bounds_xyz_mm": [
+        103.118504408056,
+        15.543284408409763,
+        18.194987066938026,
+        111.20731669908345,
+        17.110449899116716,
+        33.10478414054805
+      ],
+      "native_volume_mm3": 62.5599999999997,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.088811874389648,
+        1.567165493965149,
+        14.909796714782715
+      ],
+      "translation_mm": [
+        -107.16291055356973,
+        -16.32686715376324,
+        -18.194987066938026
+      ],
+      "rotation": null,
+      "facets": 1052,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 62.55999755859375,
+      "sha256": "0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545",
+      "file": "Resin_visible/Nose_Grille_A_R2.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Nose_Grille_B_R2",
+      "source": "Nose_Grille_B_R2",
+      "purpose": "Nose Grille B R2 | PRINT",
+      "native_bounds_xyz_mm": [
+        -111.20731669908345,
+        -17.110449899116702,
+        18.194987066938026,
+        -103.118504408056,
+        -15.543284408409749,
+        33.10478414054805
+      ],
+      "native_volume_mm3": 62.559999999999704,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.088811874389648,
+        1.567165493965149,
+        14.909796714782715
+      ],
+      "translation_mm": [
+        107.16291055356973,
+        16.326867153763224,
+        -18.194987066938026
+      ],
+      "rotation": null,
+      "facets": 1052,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 62.55999755859375,
+      "sha256": "4ff99af5390e8ce4f582f6fb17bdd1e9274b046c3aaa45c52ae26276ef06f721",
+      "file": "Resin_visible/Nose_Grille_B_R2.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Key__1__1",
+      "source": "Key__1__1",
+      "purpose": "Cab Key B L | PRINT",
+      "native_bounds_xyz_mm": [
+        -68.8,
+        -15.5,
+        24.8,
+        -60.8,
+        -13.100000000000001,
+        27.2
+      ],
+      "native_volume_mm3": 23.039999999999996,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        2.4000000953674316,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        64.8,
+        14.3,
+        -24.8
+      ],
+      "rotation": null,
+      "facets": 12,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 23.040002822875977,
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "file": "FDM_structural/Key__1__1.stl",
+      "result": "PASS",
+      "native_brep_sha256": "80ecad488d142072b5970e6f1eab237e8350297f6dee0b9c4ac6583b4cbaf82c",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Key__1_1",
+      "source": "Key__1_1",
+      "purpose": "Cab Key B R | PRINT",
+      "native_bounds_xyz_mm": [
+        -68.8,
+        13.100000000000001,
+        24.8,
+        -60.8,
+        15.5,
+        27.2
+      ],
+      "native_volume_mm3": 23.039999999999996,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        2.4000000953674316,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        64.8,
+        -14.3,
+        -24.8
+      ],
+      "rotation": null,
+      "facets": 12,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 23.040002822875977,
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "file": "FDM_structural/Key__1_1.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d662a226dc31e948330ab6a64673ca17706e0a774a3f745073e2ee77a2ee5062",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Key_1__1",
+      "source": "Key_1__1",
+      "purpose": "Cab Key A L | PRINT",
+      "native_bounds_xyz_mm": [
+        60.8,
+        -15.5,
+        24.8,
+        68.8,
+        -13.100000000000001,
+        27.2
+      ],
+      "native_volume_mm3": 23.039999999999996,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        2.4000000953674316,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        -64.8,
+        14.3,
+        -24.8
+      ],
+      "rotation": null,
+      "facets": 12,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 23.040002822875977,
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "file": "FDM_structural/Key_1__1.stl",
+      "result": "PASS",
+      "native_brep_sha256": "0b261b82bf4090acb8820ce0d7dab7c74b7f1c98a08ff55c611ff7018c226f85",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Key_1_1",
+      "source": "Key_1_1",
+      "purpose": "Cab Key A R | PRINT",
+      "native_bounds_xyz_mm": [
+        60.8,
+        13.100000000000001,
+        24.8,
+        68.8,
+        15.5,
+        27.2
+      ],
+      "native_volume_mm3": 23.039999999999996,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        2.4000000953674316,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        -64.8,
+        -14.3,
+        -24.8
+      ],
+      "rotation": null,
+      "facets": 12,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 23.040002822875977,
+      "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+      "file": "FDM_structural/Key_1_1.stl",
+      "result": "PASS",
+      "native_brep_sha256": "afc73c16a7a6e8c1eb29dc1967029b392e63da48b3a52193cf66e2e73ab23a74",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Chassis_B_Final",
+      "source": "Chassis_B_Final",
+      "purpose": "Chassis B | PRINT",
+      "native_bounds_xyz_mm": [
+        -114.0,
+        -15.5,
+        15.0,
+        4.0,
+        15.5,
+        20.0
+      ],
+      "native_volume_mm3": 3131.5903993544507,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        118.0,
+        31.0,
+        5.0
+      ],
+      "translation_mm": [
+        55.0,
+        -0.0,
+        -15.0
+      ],
+      "rotation": null,
+      "facets": 5740,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 3131.628173828125,
+      "sha256": "ffabf93e0f0193297df29859eb1ae4b070491643d2894c1789cef0073fa5b1cc",
+      "file": "FDM_structural/Chassis_B_Final.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Chassis_A_Final",
+      "source": "Chassis_A_Final",
+      "purpose": "Chassis A | PRINT",
+      "native_bounds_xyz_mm": [
+        0.09999999999999964,
+        -15.5,
+        15.0,
+        114.0,
+        15.5,
+        20.0
+      ],
+      "native_volume_mm3": 3031.190399354665,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        113.9000015258789,
+        31.0,
+        5.0
+      ],
+      "translation_mm": [
+        -57.05,
+        -0.0,
+        -15.0
+      ],
+      "rotation": null,
+      "facets": 5748,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 3031.225830078125,
+      "sha256": "1f42b1d7fce75c50264f6c1e17622bedb1122d92e20968d0b042bbec27940782",
+      "file": "FDM_structural/Chassis_A_Final.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Common_Motor_Tray",
+      "source": "Common_Motor_Tray",
+      "purpose": "Common Motor Tray | PRINT",
+      "native_bounds_xyz_mm": [
+        -24.0,
+        -13.0,
+        13.8,
+        24.0,
+        13.0,
+        22.00000000000001
+      ],
+      "native_volume_mm3": 3646.573810692056,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        48.0,
+        26.0,
+        8.199999809265137
+      ],
+      "translation_mm": [
+        -1.7763568394002505e-15,
+        -0.0,
+        -13.8
+      ],
+      "rotation": null,
+      "facets": 2696,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 3647.467529296875,
+      "sha256": "31b8434dd7cfb6511f540084bfa740f74fdddbf859047eb96ddfec796a51caaf",
+      "file": "FDM_structural/Common_Motor_Tray.stl",
+      "result": "PASS",
+      "native_brep_sha256": "aa191663b35391c4ce7f71216415c2c9b813ef08b3b3dfd8046062007ba860f6",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Sideframe_A_Right",
+      "source": "Sideframe_A_Right",
+      "purpose": "Sideframe B Right | PRINT001",
+      "native_bounds_xyz_mm": [
+        -110.3333333333335,
+        12.599999999999989,
+        3.5,
+        -38.333333333333485,
+        15.690000000000001,
+        12.8
+      ],
+      "native_volume_mm3": 745.3837926195305,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        72.0,
+        3.0899999141693115,
+        9.300000190734863
+      ],
+      "translation_mm": [
+        74.33333333333348,
+        -14.144999999999996,
+        -3.5
+      ],
+      "rotation": null,
+      "facets": 402882,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 745.321044921875,
+      "sha256": "ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c",
+      "file": "Resin_visible/Sideframe_A_Right.stl",
+      "result": "PASS",
+      "native_brep_sha256": "908ab924216a11020fc6b322c45c1fabaefa0524e76d6bb226115119f2447f2c",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Sideframe_A_Left",
+      "source": "Sideframe_A_Left",
+      "purpose": "Sideframe B Left | PRINT001",
+      "native_bounds_xyz_mm": [
+        -110.33333333333351,
+        -15.690000000000005,
+        3.5,
+        -38.3333333333335,
+        -12.599999999999987,
+        12.8
+      ],
+      "native_volume_mm3": 745.38379261953,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        72.0,
+        3.0899999141693115,
+        9.300000190734863
+      ],
+      "translation_mm": [
+        74.33333333333351,
+        14.144999999999996,
+        -3.5
+      ],
+      "rotation": null,
+      "facets": 402882,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 745.3212280273438,
+      "sha256": "59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3",
+      "file": "Resin_visible/Sideframe_A_Left.stl",
+      "result": "PASS",
+      "native_brep_sha256": "2909637efe49f05478ad874b5672abe5a7403a3d61920339a2ecf8114d92fee2",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Sideframe_B_Right",
+      "source": "Sideframe_B_Right",
+      "purpose": "Sideframe A Right | PRINT",
+      "native_bounds_xyz_mm": [
+        38.3333333333335,
+        12.599999999999989,
+        3.5,
+        110.33333333333351,
+        15.690000000000001,
+        12.8
+      ],
+      "native_volume_mm3": 745.38379261953,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        72.0,
+        3.0899999141693115,
+        9.300000190734863
+      ],
+      "translation_mm": [
+        -74.33333333333351,
+        -14.144999999999996,
+        -3.5
+      ],
+      "rotation": null,
+      "facets": 402882,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 745.321044921875,
+      "sha256": "ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c",
+      "file": "Resin_visible/Sideframe_B_Right.stl",
+      "result": "PASS",
+      "native_brep_sha256": "565259581ec1fedfd41e667a127c0e44500a621aee3e9a0edf9ecc3e846a18be",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Sideframe_B_Left",
+      "source": "Sideframe_B_Left",
+      "purpose": "Sideframe A Left | PRINT",
+      "native_bounds_xyz_mm": [
+        38.333333333333485,
+        -15.690000000000005,
+        3.5,
+        110.3333333333335,
+        -12.599999999999987,
+        12.8
+      ],
+      "native_volume_mm3": 745.3837926195305,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        72.0,
+        3.0899999141693115,
+        9.300000190734863
+      ],
+      "translation_mm": [
+        -74.33333333333348,
+        14.144999999999996,
+        -3.5
+      ],
+      "rotation": null,
+      "facets": 402882,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 745.3212280273438,
+      "sha256": "59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3",
+      "file": "Resin_visible/Sideframe_B_Left.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b5fc8740903a268758bce667a2c3439392f7dda3e23f4fa7726996a6877f5686",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "TankModule",
+      "source": "TankModule",
+      "purpose": "TankModule | PRINT",
+      "native_bounds_xyz_mm": [
+        -31.0,
+        -16.1,
+        3.4,
+        31.0,
+        16.1,
+        18.0
+      ],
+      "native_volume_mm3": 5285.306941100404,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        62.0,
+        32.20000076293945,
+        14.600000381469727
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -3.4
+      ],
+      "rotation": null,
+      "facets": 9568,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 5285.330078125,
+      "sha256": "4cbe0c01d8af83ef155002ac09da0e73d45ed4821206a11e422d22bc7853baee",
+      "file": "Resin_visible/TankModule.stl",
+      "result": "PASS",
+      "native_brep_sha256": "703bb5448376dbf549b20f043fc0297e0f997f8007057369af7de91d8d3362b3",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12DonorBonnetBeamA",
+      "source": "R12DonorBonnetBeamA",
+      "purpose": "Buffer beam A | 97302 plate and relieved wings",
+      "native_bounds_xyz_mm": [
+        109.9,
+        -16.25,
+        11.5,
+        117.0,
+        16.25,
+        18.0
+      ],
+      "native_volume_mm3": 284.73213560912325,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.099999904632568,
+        32.5,
+        6.5
+      ],
+      "translation_mm": [
+        -113.45,
+        -0.0,
+        -11.5
+      ],
+      "rotation": null,
+      "facets": 3024,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 284.7401428222656,
+      "sha256": "a88c7fc7618b81b1058dc19760dd07ffb800b0b0028a40861c25c492c3433e98",
+      "file": "Resin_visible/R12DonorBonnetBeamA.stl",
+      "result": "PASS",
+      "native_brep_sha256": "552d0c1cae1d7f3b501881f47813f53dbf4059266e51418270a2eb5b5a3af8ce",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12DonorBonnetBeamB",
+      "source": "R12DonorBonnetBeamB",
+      "purpose": "Buffer beam B | 97302 plate and relieved wings",
+      "native_bounds_xyz_mm": [
+        -117.0,
+        -16.249999999999986,
+        11.5,
+        -109.9,
+        16.250000000000014,
+        18.0
+      ],
+      "native_volume_mm3": 284.7321356091232,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.099999904632568,
+        32.5,
+        6.5
+      ],
+      "translation_mm": [
+        113.45,
+        -1.4210854715202004e-14,
+        -11.5
+      ],
+      "rotation": null,
+      "facets": 3024,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 284.7401428222656,
+      "sha256": "0199236d49b9b24953d1118281ae069a9c25ce62394b05839edefa488a309c0a",
+      "file": "Resin_visible/R12DonorBonnetBeamB.stl",
+      "result": "PASS",
+      "native_brep_sha256": "9abc27d8848fccbb19a63c6c1d671e12977513c18a2bdc29842efbe63f861716",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Buffer_A_Left",
+      "source": "Buffer_A_Left",
+      "purpose": "Buffer A Left | PRINT",
+      "native_bounds_xyz_mm": [
+        114.9,
+        -14.049999999999999,
+        10.65,
+        123.0,
+        -8.35,
+        16.35
+      ],
+      "native_volume_mm3": 52.53644553893713,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.100000381469727,
+        5.699999809265137,
+        5.699999809265137
+      ],
+      "translation_mm": [
+        -118.95,
+        11.2,
+        -10.65
+      ],
+      "rotation": null,
+      "facets": 2876,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 52.519840240478516,
+      "sha256": "249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa",
+      "file": "Resin_visible/Buffer_A_Left.stl",
+      "result": "PASS",
+      "native_brep_sha256": "16a84b9d1e28fb7e1f8c115287c6c4c666282fa54b63f7fb834498d85df11914",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Buffer_A_Right",
+      "source": "Buffer_A_Right",
+      "purpose": "Buffer A Right | PRINT",
+      "native_bounds_xyz_mm": [
+        114.9,
+        8.35,
+        10.65,
+        123.0,
+        14.049999999999999,
+        16.35
+      ],
+      "native_volume_mm3": 52.53644553893714,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.100000381469727,
+        5.699999809265137,
+        5.699999809265137
+      ],
+      "translation_mm": [
+        -118.95,
+        -11.2,
+        -10.65
+      ],
+      "rotation": null,
+      "facets": 2876,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 52.519840240478516,
+      "sha256": "249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa",
+      "file": "Resin_visible/Buffer_A_Right.stl",
+      "result": "PASS",
+      "native_brep_sha256": "85cd89ba168d698d90c803603dc1c97b94aa5bddf0d1bb9dc5a8bbfc404e4920",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Buffer_B_Right",
+      "source": "Buffer_B_Right",
+      "purpose": "Buffer B Right | PRINT",
+      "native_bounds_xyz_mm": [
+        -123.0,
+        8.350000000000014,
+        10.65,
+        -114.9,
+        14.050000000000013,
+        16.35
+      ],
+      "native_volume_mm3": 52.53644553893713,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.100000381469727,
+        5.699999809265137,
+        5.699999809265137
+      ],
+      "translation_mm": [
+        118.95,
+        -11.200000000000014,
+        -10.65
+      ],
+      "rotation": null,
+      "facets": 2876,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 52.519832611083984,
+      "sha256": "342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274",
+      "file": "Resin_visible/Buffer_B_Right.stl",
+      "result": "PASS",
+      "native_brep_sha256": "51e1b3b8e303727d1d3aebbe9141012f45121c0489ad810415993e74d7bd1853",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Buffer_B_Left",
+      "source": "Buffer_B_Left",
+      "purpose": "Buffer B Left | PRINT",
+      "native_bounds_xyz_mm": [
+        -123.0,
+        -14.049999999999985,
+        10.65,
+        -114.9,
+        -8.349999999999985,
+        16.35
+      ],
+      "native_volume_mm3": 52.53644553893713,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.100000381469727,
+        5.699999809265137,
+        5.699999809265137
+      ],
+      "translation_mm": [
+        118.95,
+        11.199999999999985,
+        -10.65
+      ],
+      "rotation": null,
+      "facets": 2876,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 52.519832611083984,
+      "sha256": "342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274",
+      "file": "Resin_visible/Buffer_B_Left.stl",
+      "result": "PASS",
+      "native_brep_sha256": "915f8b9a9541f973083464fa163e0098739127fedd66795dc7832b63e312cadb",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Cab_A_Interior",
+      "source": "Cab_A_Interior",
+      "purpose": "Cab A Interior | PRINT",
+      "native_bounds_xyz_mm": [
+        66.4,
+        -14.1,
+        31.2,
+        89.30000000000001,
+        14.1,
+        38.2
+      ],
+      "native_volume_mm3": 1085.9600000000012,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        22.899999618530273,
+        28.200000762939453,
+        7.0
+      ],
+      "translation_mm": [
+        -77.85000000000001,
+        -0.0,
+        -31.2
+      ],
+      "rotation": null,
+      "facets": 124,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1085.9598388671875,
+      "sha256": "739d9cfeed3bc225f11ef6bd68c172379919c9b0fb214077cd06d2da01a00c8a",
+      "file": "Resin_visible/Cab_A_Interior.stl",
+      "result": "PASS",
+      "native_brep_sha256": "048bfdb79f17983bfda2f82147de31a94de42a3adf46c93ff4bca16f6ab98f46",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "Cab_B_Interior",
+      "source": "Cab_B_Interior",
+      "purpose": "Cab B Interior | PRINT",
+      "native_bounds_xyz_mm": [
+        -89.30000000000001,
+        -14.09999999999999,
+        31.2,
+        -66.4,
+        14.100000000000012,
+        38.2
+      ],
+      "native_volume_mm3": 1085.9600000000012,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        22.899999618530273,
+        28.200000762939453,
+        7.0
+      ],
+      "translation_mm": [
+        77.85000000000001,
+        -1.0658141036401503e-14,
+        -31.2
+      ],
+      "rotation": null,
+      "facets": 124,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1085.9598388671875,
+      "sha256": "c646ee7a317c8facb718878485480f443e6506cf6e163ad0d228e0c704bdad12",
+      "file": "Resin_visible/Cab_B_Interior.stl",
+      "result": "PASS",
+      "native_brep_sha256": "a49df52596f43f3aa9ce3c110a503bc649cb7771525a7d68e426f2e6d33200b3",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R03_LeftNameplateLettered",
+      "source": "R03_LeftNameplateLettered",
+      "purpose": "Nameplate Left | English raised lettering | PRINT",
+      "native_bounds_xyz_mm": [
+        -38.56,
+        -17.460110107395888,
+        35.06,
+        -20.22,
+        -16.923364503769715,
+        40.160000000000004
+      ],
+      "native_volume_mm3": 32.825732240573814,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        18.34000015258789,
+        0.5367454886436462,
+        5.099999904632568
+      ],
+      "translation_mm": [
+        29.39,
+        17.1917372555828,
+        -35.06
+      ],
+      "rotation": null,
+      "facets": 43092,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 32.824954986572266,
+      "sha256": "416f78d2bebb0ed30ab997d404b58e6564aeb2a03611b96a91d6ea2b2333047f",
+      "file": "Resin_visible/R03_LeftNameplateLettered.stl",
+      "result": "PASS",
+      "native_brep_sha256": "0dfe13d22bc3ac3e45344109b13b0cd2a6981d2f183ab5be597b0e0510b0f529",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R03_RightNameplateLettered",
+      "source": "R03_RightNameplateLettered",
+      "purpose": "Nameplate Right | Welsh raised lettering | PRINT",
+      "native_bounds_xyz_mm": [
+        -38.56,
+        16.923364503769722,
+        35.06,
+        -20.22,
+        17.46011010739589,
+        40.160000000000004
+      ],
+      "native_volume_mm3": 32.3217597040733,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        18.34000015258789,
+        0.5367454886436462,
+        5.099999904632568
+      ],
+      "translation_mm": [
+        29.39,
+        -17.191737255582808,
+        -35.06
+      ],
+      "rotation": null,
+      "facets": 29372,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 32.32118225097656,
+      "sha256": "e20a154cf8b7f345782756aca00f2764e7825cf21838a60c4aa5a6f743abf5cc",
+      "file": "Resin_visible/R03_RightNameplateLettered.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d48563f7301e30f59c834c2468089c67f7c118927d0b168ba00d2ed632aedc9c",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R08BeamDetailA",
+      "source": "R08BeamDetailA",
+      "purpose": "Bufferbeam A | separate resin cosmetic carrier",
+      "native_bounds_xyz_mm": [
+        117.05,
+        -8.5,
+        11.5,
+        118.5,
+        8.5,
+        14.7
+      ],
+      "native_volume_mm3": 26.956224218593192,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.4500000476837158,
+        17.0,
+        3.200000047683716
+      ],
+      "translation_mm": [
+        -117.775,
+        -0.0,
+        -11.5
+      ],
+      "rotation": null,
+      "facets": 3484,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 26.95551872253418,
+      "sha256": "d810eac1fd80d6d6378d4f4951b36036f8db43c301cc82ee9b07f1237a3f834c",
+      "file": "Resin_visible/R08BeamDetailA.stl",
+      "result": "PASS",
+      "native_brep_sha256": "4d3349834535842690f0e2b5b2d2a25a34d9960b9d4406788dbb5c670b457e81",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R08BeamDetailB",
+      "source": "R08BeamDetailB",
+      "purpose": "Bufferbeam B | separate resin cosmetic carrier",
+      "native_bounds_xyz_mm": [
+        -118.5,
+        -8.499999999999986,
+        11.5,
+        -117.05,
+        8.500000000000014,
+        14.7
+      ],
+      "native_volume_mm3": 26.956224218593192,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.4500000476837158,
+        17.0,
+        3.200000047683716
+      ],
+      "translation_mm": [
+        117.775,
+        -1.4210854715202004e-14,
+        -11.5
+      ],
+      "rotation": null,
+      "facets": 3484,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 26.95551872253418,
+      "sha256": "b7f58daac949d2a0b04e11b181f0e6dd2d4bb02432a3deca12c271aae481bb30",
+      "file": "Resin_visible/R08BeamDetailB.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b5822225394af247159623bbd59bc067c477626f9fab83107250db028d545049",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R09UnderframePanelARight",
+      "source": "R09UnderframePanelARight",
+      "purpose": "Underframe Panel A Right | PRINT",
+      "native_bounds_xyz_mm": [
+        1.3499999999999996,
+        15.08,
+        3.75,
+        30.400000000000002,
+        16.74,
+        12.85
+      ],
+      "native_volume_mm3": 178.02962198397938,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        29.049999237060547,
+        1.659999966621399,
+        9.100000381469727
+      ],
+      "translation_mm": [
+        -15.875,
+        -15.91,
+        -3.75
+      ],
+      "rotation": null,
+      "facets": 1792,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 178.02919006347656,
+      "sha256": "8e8b655d45e93b64df9804da461f891886bc8f98b8de6f4170a984cf1fb22d1d",
+      "file": "Resin_visible/R09UnderframePanelARight.stl",
+      "result": "PASS",
+      "native_brep_sha256": "f2e5afbb22b51e2cb09d113971eaf42ca7ba97f6debe09038ed59d9d0ba006a8",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R09UnderframePanelALeft",
+      "source": "R09UnderframePanelALeft",
+      "purpose": "Underframe Panel A Left | PRINT",
+      "native_bounds_xyz_mm": [
+        1.3499999999999996,
+        -16.74,
+        3.75,
+        30.400000000000002,
+        -15.08,
+        12.85
+      ],
+      "native_volume_mm3": 178.02962198397938,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        29.049999237060547,
+        1.659999966621399,
+        9.100000381469727
+      ],
+      "translation_mm": [
+        -15.875,
+        15.91,
+        -3.75
+      ],
+      "rotation": null,
+      "facets": 1792,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 178.0291748046875,
+      "sha256": "0a18e1fef844f65714577617daf5afbcc2a6845e4c8fa2ce91484cd0eb8c5f7a",
+      "file": "Resin_visible/R09UnderframePanelALeft.stl",
+      "result": "PASS",
+      "native_brep_sha256": "6aba5dc7c65b53006c239040465006d27f0679c983ec4e1de7afac00f04b155c",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R09UnderframePanelBRight",
+      "source": "R09UnderframePanelBRight",
+      "purpose": "Underframe Panel B Right | PRINT",
+      "native_bounds_xyz_mm": [
+        -30.4,
+        15.08,
+        3.75,
+        -1.3499999999999979,
+        16.74,
+        12.85
+      ],
+      "native_volume_mm3": 207.5099215172925,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        29.049999237060547,
+        1.659999966621399,
+        9.100000381469727
+      ],
+      "translation_mm": [
+        15.874999999999998,
+        -15.91,
+        -3.75
+      ],
+      "rotation": null,
+      "facets": 1180,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 207.50958251953125,
+      "sha256": "cc7944cdc696c8ccf7ac7c625a80151f5adacf26636502c226b56d6f0d8ecf5c",
+      "file": "Resin_visible/R09UnderframePanelBRight.stl",
+      "result": "PASS",
+      "native_brep_sha256": "9433886eb78fee485ef7ff8195fc993961b22826a1f0d1babfb4bb22c9c197ce",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R09UnderframePanelBLeft",
+      "source": "R09UnderframePanelBLeft",
+      "purpose": "Underframe Panel B Left | PRINT",
+      "native_bounds_xyz_mm": [
+        -30.4,
+        -16.74,
+        3.75,
+        -1.3499999999999979,
+        -15.08,
+        12.85
+      ],
+      "native_volume_mm3": 207.5099215172925,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        29.049999237060547,
+        1.659999966621399,
+        9.100000381469727
+      ],
+      "translation_mm": [
+        15.874999999999998,
+        15.91,
+        -3.75
+      ],
+      "rotation": null,
+      "facets": 1180,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 207.5095672607422,
+      "sha256": "1f20f10084684bb5bdda838f9d200fb488f87582a6c6b68644df53ad753976bf",
+      "file": "Resin_visible/R09UnderframePanelBLeft.stl",
+      "result": "PASS",
+      "native_brep_sha256": "c95ff41016428b185d88c6768a06a952697e7a1337022c932059d7d2865d43d3",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Left_Outer",
+      "source": "R10Brake_Cylinder_A_Left_Outer",
+      "purpose": "Brake Cylinder A Left Outer | PRINT",
+      "native_bounds_xyz_mm": [
+        92.8333333333335,
+        -17.200000000000003,
+        9.35,
+        101.8333333333335,
+        -13.300000000000004,
+        12.549999999999999
+      ],
+      "native_volume_mm3": 46.73589246368683,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        -97.3333333333335,
+        15.24997687339783,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.72160720825195,
+      "sha256": "2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66",
+      "file": "Resin_visible/R10Brake_Cylinder_A_Left_Outer.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b529f3bfbd635c14d351ab1b57851c72dfdbe12512a4862f5ca8afadab6aa0de",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Left_Inner",
+      "source": "R10Brake_Cylinder_A_Left_Inner",
+      "purpose": "Brake Cylinder A Left Inner | PRINT",
+      "native_bounds_xyz_mm": [
+        46.83333333333349,
+        -17.199999999999996,
+        9.349999999999989,
+        55.8333333333335,
+        -13.299999999999997,
+        12.549999999999988
+      ],
+      "native_volume_mm3": 46.73589246368682,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        -51.3333333333335,
+        15.249976873397825,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.721588134765625,
+      "sha256": "216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9",
+      "file": "Resin_visible/R10Brake_Cylinder_A_Left_Inner.stl",
+      "result": "PASS",
+      "native_brep_sha256": "e08ea1007d4a057f59a2c46f04eab2f25f119893cb47a563c122ba042a37c9de",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Right_Inner",
+      "source": "R10Brake_Cylinder_A_Right_Inner",
+      "purpose": "Brake Cylinder A Right Inner | PRINT",
+      "native_bounds_xyz_mm": [
+        46.8333333333335,
+        13.3,
+        9.35,
+        55.8333333333335,
+        17.2,
+        12.549999999999999
+      ],
+      "native_volume_mm3": 46.735892463686824,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        -51.3333333333335,
+        -15.249976873397827,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.72159957885742,
+      "sha256": "bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46",
+      "file": "Resin_visible/R10Brake_Cylinder_A_Right_Inner.stl",
+      "result": "PASS",
+      "native_brep_sha256": "bd2733d81cb081a0529cce403bbd64c4f4036e84d502b0e3c1c428bdb57f42dd",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Right_Outer",
+      "source": "R10Brake_Cylinder_A_Right_Outer",
+      "purpose": "Brake Cylinder A Right Outer | PRINT",
+      "native_bounds_xyz_mm": [
+        92.8333333333335,
+        13.3,
+        9.349999999999989,
+        101.83333333333351,
+        17.2,
+        12.549999999999988
+      ],
+      "native_volume_mm3": 46.73589246368683,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        -97.3333333333335,
+        -15.249976873397827,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.72157669067383,
+      "sha256": "90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0",
+      "file": "Resin_visible/R10Brake_Cylinder_A_Right_Outer.stl",
+      "result": "PASS",
+      "native_brep_sha256": "c4290849167b0a3a298015678fa543ec995e38866bb7bf5af14ea6adb0111496",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Left_Inner",
+      "source": "R10Brake_Cylinder_B_Left_Inner",
+      "purpose": "Brake Cylinder B Left Inner | PRINT",
+      "native_bounds_xyz_mm": [
+        -55.833333333333506,
+        -17.200000000000003,
+        9.35,
+        -46.8333333333335,
+        -13.300000000000004,
+        12.549999999999999
+      ],
+      "native_volume_mm3": 46.73589246368684,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        51.3333333333335,
+        15.24997687339783,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.72160720825195,
+      "sha256": "2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66",
+      "file": "Resin_visible/R10Brake_Cylinder_B_Left_Inner.stl",
+      "result": "PASS",
+      "native_brep_sha256": "9982e83db972b4f536047f35e6181324d147edb3cba7164247f2eede81e018e9",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Left_Outer",
+      "source": "R10Brake_Cylinder_B_Left_Outer",
+      "purpose": "Brake Cylinder B Left Outer | PRINT",
+      "native_bounds_xyz_mm": [
+        -101.83333333333351,
+        -17.199999999999996,
+        9.349999999999989,
+        -92.8333333333335,
+        -13.299999999999997,
+        12.549999999999988
+      ],
+      "native_volume_mm3": 46.735892463686774,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        97.3333333333335,
+        15.249976873397825,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.721588134765625,
+      "sha256": "216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9",
+      "file": "Resin_visible/R10Brake_Cylinder_B_Left_Outer.stl",
+      "result": "PASS",
+      "native_brep_sha256": "58e15cc640c74d98a5d07021cf527e3a4d0b19217ce62ed1a2ef72dd2fd0da26",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Right_Outer",
+      "source": "R10Brake_Cylinder_B_Right_Outer",
+      "purpose": "Brake Cylinder B Right Outer | PRINT",
+      "native_bounds_xyz_mm": [
+        -101.83333333333351,
+        13.3,
+        9.35,
+        -92.8333333333335,
+        17.2,
+        12.549999999999999
+      ],
+      "native_volume_mm3": 46.73589246368681,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        97.3333333333335,
+        -15.249976873397827,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.72159957885742,
+      "sha256": "bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46",
+      "file": "Resin_visible/R10Brake_Cylinder_B_Right_Outer.stl",
+      "result": "PASS",
+      "native_brep_sha256": "ff9ed410993e42100ce512e0a767607d27d1a710ff41342da0647f34df3fb7d4",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Right_Inner",
+      "source": "R10Brake_Cylinder_B_Right_Inner",
+      "purpose": "Brake Cylinder B Right Inner | PRINT",
+      "native_bounds_xyz_mm": [
+        -55.833333333333506,
+        13.3,
+        9.349999999999989,
+        -46.8333333333335,
+        17.2,
+        12.549999999999988
+      ],
+      "native_volume_mm3": 46.73589246368684,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        3.899953842163086,
+        3.199815273284912
+      ],
+      "translation_mm": [
+        51.3333333333335,
+        -15.249976873397827,
+        -9.35
+      ],
+      "rotation": null,
+      "facets": 4720,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 46.72157669067383,
+      "sha256": "90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0",
+      "file": "Resin_visible/R10Brake_Cylinder_B_Right_Inner.stl",
+      "result": "PASS",
+      "native_brep_sha256": "f4844ff5aa460790ce68d55938da6b307c5f2c99e990a2bdff9a50ea69a1f3e0",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_A_Carrier",
+      "source": "R11_Bogie_A_Carrier",
+      "purpose": "Bogie A Carrier | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        41.3333333333335,
+        -12.95,
+        7.166666666666649,
+        107.33333333333351,
+        12.95,
+        12.15
+      ],
+      "native_volume_mm3": 2036.2440303319784,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        66.0,
+        25.899999618530273,
+        4.983333110809326
+      ],
+      "translation_mm": [
+        -74.33333333333351,
+        -0.0,
+        -7.16666666666665
+      ],
+      "rotation": null,
+      "facets": 10576,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2036.3372802734375,
+      "sha256": "5d741d5fcb33c6beab94d484ddf5e3813e510c200222c9f083694e4d67dca475",
+      "file": "FDM_structural/R11_Bogie_A_Carrier.stl",
+      "result": "PASS",
+      "native_brep_sha256": "1aa04b0f3a8cc17501091e65d9a04254ead0fedacc20b5b9585db0336849f57e",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_A_Bearing_Keeper",
+      "source": "R11_Bogie_A_Bearing_Keeper",
+      "purpose": "Bogie A Bearing Keeper | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        41.3333333333335,
+        -5.6,
+        3.4999999999999996,
+        107.33333333333351,
+        5.6000000000000005,
+        7.16666666666665
+      ],
+      "native_volume_mm3": 1683.0670828899422,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        66.0,
+        11.199999809265137,
+        3.6666667461395264
+      ],
+      "translation_mm": [
+        -74.33333333333351,
+        -4.440892098500626e-16,
+        -3.4999999999999996
+      ],
+      "rotation": null,
+      "facets": 6624,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1683.1331787109375,
+      "sha256": "c778753964f56c8b5302351604a51d0464d60527d58304bddb538c39e0b05d2f",
+      "file": "FDM_structural/R11_Bogie_A_Bearing_Keeper.stl",
+      "result": "PASS",
+      "native_brep_sha256": "4b08f94a3514bfaa27585244b8298fead5fd99baeba73cbc09592901f37f3af5",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_A_Pivot_Bolster",
+      "source": "R11_Bogie_A_Pivot_Bolster",
+      "purpose": "Bogie A Pivot Bolster | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        64.3333333333335,
+        -5.6,
+        10.9,
+        84.3333333333335,
+        5.6,
+        27.4
+      ],
+      "native_volume_mm3": 964.5862304409319,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        20.0,
+        11.199999809265137,
+        16.5
+      ],
+      "translation_mm": [
+        -74.3333333333335,
+        -0.0,
+        -10.9
+      ],
+      "rotation": null,
+      "facets": 2384,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 964.5277709960938,
+      "sha256": "e973c6c7abb29cb993b5e24beea1cb54634436c7d9ad9df4762365e2af563b42",
+      "file": "FDM_structural/R11_Bogie_A_Pivot_Bolster.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b386e6a103a1ba65e1910e8c3332891c0b612ee5f9f8618190d9f9c84917f0d9",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_A_Coupler_Arm",
+      "source": "R11_Bogie_A_Coupler_Arm",
+      "purpose": "Bogie A Coupler Arm | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        107.33333333333348,
+        -2.775,
+        4.375,
+        123.83333333333351,
+        2.775,
+        10.9
+      ],
+      "native_volume_mm3": 283.7809874312552,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        16.5,
+        5.550000190734863,
+        6.525000095367432
+      ],
+      "translation_mm": [
+        -115.5833333333335,
+        -0.0,
+        -4.375
+      ],
+      "rotation": null,
+      "facets": 628,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 283.7835388183594,
+      "sha256": "df1da1f08f522cee4aee7abd36cb18c327bf42312a19002f973aca20b8359ea3",
+      "file": "FDM_structural/R11_Bogie_A_Coupler_Arm.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b60951f808c051f2007529e33542b71cfd1b92a63cd9be79965b52ed20b70c99",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_B_Carrier",
+      "source": "R11_Bogie_B_Carrier",
+      "purpose": "Bogie B Carrier | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        -107.33333333333351,
+        -12.950000000000001,
+        7.166666666666649,
+        -41.3333333333335,
+        12.950000000000001,
+        12.15
+      ],
+      "native_volume_mm3": 2036.2440303319784,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        66.0,
+        25.899999618530273,
+        4.983333110809326
+      ],
+      "translation_mm": [
+        74.33333333333351,
+        -0.0,
+        -7.16666666666665
+      ],
+      "rotation": null,
+      "facets": 10576,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2036.3372802734375,
+      "sha256": "b5e0fb91745c4cfa55054f4a3a9d717b173afd5c480c7e45bbb70a14729a7c44",
+      "file": "FDM_structural/R11_Bogie_B_Carrier.stl",
+      "result": "PASS",
+      "native_brep_sha256": "7861acd5d89a4a30a234545f52a9daf66e56ec283c9b971e208e347c8074227c",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_B_Bearing_Keeper",
+      "source": "R11_Bogie_B_Bearing_Keeper",
+      "purpose": "Bogie B Bearing Keeper | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        -107.33333333333351,
+        -5.600000000000004,
+        3.4999999999999996,
+        -41.3333333333335,
+        5.600000000000004,
+        7.16666666666665
+      ],
+      "native_volume_mm3": 1683.0670828899415,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        66.0,
+        11.199999809265137,
+        3.6666667461395264
+      ],
+      "translation_mm": [
+        74.33333333333351,
+        -0.0,
+        -3.4999999999999996
+      ],
+      "rotation": null,
+      "facets": 6624,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1683.1329345703125,
+      "sha256": "3b408b27062eddd221e6712dad9d4689a6864b7041652061050c1d5ad8eaf38f",
+      "file": "FDM_structural/R11_Bogie_B_Bearing_Keeper.stl",
+      "result": "PASS",
+      "native_brep_sha256": "fae9df79969f39fa0794b230c8d605de3fe5e14b82d2d1454cc702896aaccaee",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_B_Pivot_Bolster",
+      "source": "R11_Bogie_B_Pivot_Bolster",
+      "purpose": "Bogie B Pivot Bolster | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        -84.3333333333335,
+        -5.6000000000000005,
+        10.9,
+        -64.3333333333335,
+        5.600000000000001,
+        27.4
+      ],
+      "native_volume_mm3": 964.5862304409319,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        20.0,
+        11.199999809265137,
+        16.5
+      ],
+      "translation_mm": [
+        74.3333333333335,
+        -4.440892098500626e-16,
+        -10.9
+      ],
+      "rotation": null,
+      "facets": 2384,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 964.5277709960938,
+      "sha256": "2e6ed6ed8e9cf24e9f4d7d77799bb328d7399622d74703510fa3dbff7ff553f1",
+      "file": "FDM_structural/R11_Bogie_B_Pivot_Bolster.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b1bd257bf3983aeb7d088e4e83b36798435a53049d89ec564088b31672c41b5c",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11_Bogie_B_Coupler_Arm",
+      "source": "R11_Bogie_B_Coupler_Arm",
+      "purpose": "Bogie B Coupler Arm | PRINT prototype",
+      "native_bounds_xyz_mm": [
+        -123.83333333333351,
+        -2.774999999999996,
+        4.375,
+        -107.33333333333348,
+        2.775000000000006,
+        10.9
+      ],
+      "native_volume_mm3": 283.7809874312552,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        16.5,
+        5.550000190734863,
+        6.525000095367432
+      ],
+      "translation_mm": [
+        115.5833333333335,
+        -5.10702591327572e-15,
+        -4.375
+      ],
+      "rotation": null,
+      "facets": 628,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 283.7835388183594,
+      "sha256": "0600b0cf25ac147a0aa906de7e12efc89767badd091e59787eb5b8843a5f7afc",
+      "file": "FDM_structural/R11_Bogie_B_Coupler_Arm.stl",
+      "result": "PASS",
+      "native_brep_sha256": "252110ff5376e93b202607753074a0920ed136ca232b80c36711136b1dcb8ee1",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R11RevisedPivot_Bridge_B",
+      "source": "R11RevisedPivot_Bridge_B",
+      "purpose": "Pivot Bridge B | R11 sleeved pivot",
+      "native_bounds_xyz_mm": [
+        -78.3333333333335,
+        -14.0,
+        20.0,
+        -70.3333333333335,
+        14.0,
+        30.0
+      ],
+      "native_volume_mm3": 904.3163154725173,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        28.0,
+        10.0
+      ],
+      "translation_mm": [
+        74.3333333333335,
+        -0.0,
+        -20.0
+      ],
+      "rotation": null,
+      "facets": 2344,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 904.3676147460938,
+      "sha256": "e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5",
+      "file": "FDM_structural/R11RevisedPivot_Bridge_B.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R11RevisedPivot_Bridge_A",
+      "source": "R11RevisedPivot_Bridge_A",
+      "purpose": "Pivot Bridge A | R11 sleeved pivot",
+      "native_bounds_xyz_mm": [
+        70.3333333333335,
+        -14.0,
+        20.0,
+        78.3333333333335,
+        14.0,
+        30.0
+      ],
+      "native_volume_mm3": 904.3163154725173,
+      "native_valid": true,
+      "folder": "FDM_structural",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        28.0,
+        10.0
+      ],
+      "translation_mm": [
+        -74.3333333333335,
+        -0.0,
+        -20.0
+      ],
+      "rotation": null,
+      "facets": 2344,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 904.3676147460938,
+      "sha256": "e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5",
+      "file": "FDM_structural/R11RevisedPivot_Bridge_A.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R13RetainedCabA",
+      "source": "R13RetainedCabA",
+      "purpose": "Cab A | bonnet receivers",
+      "native_bounds_xyz_mm": [
+        64.89999989999998,
+        -17.9375,
+        7.2,
+        95.45060070598457,
+        17.9375,
+        51.6500001
+      ],
+      "native_volume_mm3": 4299.180926081713,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        30.550000190734863,
+        35.875,
+        44.45000076293945
+      ],
+      "translation_mm": [
+        -80.17499987380536,
+        -0.0,
+        -7.2
+      ],
+      "rotation": null,
+      "facets": 135560,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4299.21240234375,
+      "sha256": "78222a1a46b8e5b80989bdbb4fa9bdd0f392e9fa727b0d7894099f53bf260410",
+      "curve_subdivision_readback": {
+        "method": "Conforming subdivisions on the extant roof traces",
+        "original_vertices_moved": 0,
+        "original_open_edges": 21,
+        "remaining_open_edges": 0,
+        "triangle_count_before": 135543,
+        "triangle_count_after": 135560,
+        "trace_regions": [
+          {
+            "station_abs_x_mm": 74.04999987380536,
+            "boundary_vertices": 6,
+            "extra_subdivisions": 4,
+            "maximum_previous_chord_deviation_mm": 0.007388664984622991
+          },
+          {
+            "station_abs_x_mm": 70.12000052230391,
+            "boundary_vertices": 15,
+            "extra_subdivisions": 13,
+            "maximum_previous_chord_deviation_mm": 0.0026157615383351077
+          }
+        ],
+        "added_triangle_offset": 135526,
+        "number_of_replaced_triangles": 17,
+        "exact_changed_facet_audit": {
+          "compared_pairs": 389,
+          "exact_classification": {
+            "allowed_shared_boundary": 316,
+            "disjoint": 73
+          },
+          "crossings": [],
+          "result": "PASS"
+        }
+      },
+      "file": "Resin_visible/R13RetainedCabA.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R12HornAL",
+      "source": "R12HornAL",
+      "purpose": "Cab A | twin horn L",
+      "native_bounds_xyz_mm": [
+        86.85,
+        -2.12,
+        51.223538618988485,
+        89.65000000000002,
+        -0.72,
+        52.6
+      ],
+      "native_volume_mm3": 1.8689536371879385,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        2.799999952316284,
+        1.399860143661499,
+        1.3763597011566162
+      ],
+      "translation_mm": [
+        -88.25,
+        1.4200434517860412,
+        -51.22353861927986
+      ],
+      "rotation": null,
+      "facets": 3520,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1.8668490648269653,
+      "sha256": "09beafc9b010b9714053118e7e10b9778f557449d9c29e11c38cb1afc953a117",
+      "file": "Resin_visible/R12HornAL.stl",
+      "result": "PASS",
+      "native_brep_sha256": "fa40d657fc26998adf578a88da6ec5c1e61f6f920c41382d0c8ef874a7151bf0",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12HornAR",
+      "source": "R12HornAR",
+      "purpose": "Cab A | twin horn R",
+      "native_bounds_xyz_mm": [
+        86.85,
+        0.72,
+        51.223538618988485,
+        89.65000000000002,
+        2.12,
+        52.6
+      ],
+      "native_volume_mm3": 1.868953630737692,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        2.799999952316284,
+        1.399860143661499,
+        1.3763597011566162
+      ],
+      "translation_mm": [
+        -88.25,
+        -1.4200434517860412,
+        -51.22353861927986
+      ],
+      "rotation": null,
+      "facets": 3518,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1.8668314218521118,
+      "sha256": "3e57cf7830e31acfdf6dae9ba7ce29b9e71f97b8ff93295ad34a0aa1a6d37e7e",
+      "file": "Resin_visible/R12HornAR.stl",
+      "result": "PASS",
+      "native_brep_sha256": "71ccdc7b3461ba999d61ac0a753e57b1560682cb264d76b1f8d12db6d4a92851",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13RetainedCabB",
+      "source": "R13RetainedCabB",
+      "purpose": "Cab B | bonnet receivers",
+      "native_bounds_xyz_mm": [
+        -95.45060070598457,
+        -17.93749999999999,
+        7.2,
+        -64.89999989999998,
+        17.93750000000001,
+        51.6500001
+      ],
+      "native_volume_mm3": 4299.180926081716,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        30.550000190734863,
+        35.875,
+        44.45000076293945
+      ],
+      "translation_mm": [
+        80.17499987380536,
+        -1.0658141036401503e-14,
+        -7.2
+      ],
+      "rotation": null,
+      "facets": 135568,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4299.2158203125,
+      "sha256": "ebd1c9680a9cdd212b0c89f92cdcf74248d2caf0470d0dea4563a821f608d6bd",
+      "curve_subdivision_readback": {
+        "method": "Conforming subdivisions on the extant roof traces",
+        "original_vertices_moved": 0,
+        "original_open_edges": 21,
+        "remaining_open_edges": 0,
+        "triangle_count_before": 135551,
+        "triangle_count_after": 135568,
+        "trace_regions": [
+          {
+            "station_abs_x_mm": 74.04999987380536,
+            "boundary_vertices": 6,
+            "extra_subdivisions": 4,
+            "maximum_previous_chord_deviation_mm": 0.007388664984622991
+          },
+          {
+            "station_abs_x_mm": 70.12000052230391,
+            "boundary_vertices": 15,
+            "extra_subdivisions": 13,
+            "maximum_previous_chord_deviation_mm": 0.0026157615383351077
+          }
+        ],
+        "added_triangle_offset": 135534,
+        "number_of_replaced_triangles": 17,
+        "exact_changed_facet_audit": {
+          "compared_pairs": 389,
+          "exact_classification": {
+            "allowed_shared_boundary": 316,
+            "disjoint": 73
+          },
+          "crossings": [],
+          "result": "PASS"
+        }
+      },
+      "file": "Resin_visible/R13RetainedCabB.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R12HornBL",
+      "source": "R12HornBL",
+      "purpose": "Cab B | twin horn L",
+      "native_bounds_xyz_mm": [
+        -89.65000000000002,
+        0.7200000000000111,
+        51.223538618988485,
+        -86.85,
+        2.1200000000000108,
+        52.6
+      ],
+      "native_volume_mm3": 1.8689536371879387,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        2.799999952316284,
+        1.399860143661499,
+        1.3763597011566162
+      ],
+      "translation_mm": [
+        88.25,
+        -1.4200434517860523,
+        -51.22353861927986
+      ],
+      "rotation": null,
+      "facets": 3520,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1.8668490648269653,
+      "sha256": "42f5adcf96c55c54d360357892761189780d0b1189b3d383ce419a99c1e8c9e6",
+      "file": "Resin_visible/R12HornBL.stl",
+      "result": "PASS",
+      "native_brep_sha256": "b0f1c86270d0a4e2e7f5d5fbc4492da120292e04e2fad58b8d5b2c224c65c33e",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12HornBR",
+      "source": "R12HornBR",
+      "purpose": "Cab B | twin horn R",
+      "native_bounds_xyz_mm": [
+        -89.65000000000002,
+        -2.1199999999999886,
+        51.223538618988485,
+        -86.85,
+        -0.7199999999999889,
+        52.6
+      ],
+      "native_volume_mm3": 1.8689536307376915,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        2.799999952316284,
+        1.399860143661499,
+        1.3763597011566162
+      ],
+      "translation_mm": [
+        88.25,
+        1.42004345178603,
+        -51.22353861927986
+      ],
+      "rotation": null,
+      "facets": 3518,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 1.8668314218521118,
+      "sha256": "1df9f795ce67a5c0f696ac2cd6648269ea2c83651b7b53e08b6906976f84728d",
+      "file": "Resin_visible/R12HornBR.stl",
+      "result": "PASS",
+      "native_brep_sha256": "c0eeed797d9c1eba3debc7f55d31c19e40e7a09f6544f8b9a75f9477fa2ea2e9",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceALowerCover",
+      "source": "R13FaceALowerCover",
+      "purpose": "End A | LowerCover",
+      "native_bounds_xyz_mm": [
+        117.16999989999998,
+        -2.9000463104088485,
+        16.0499999,
+        117.55000000000001,
+        2.9000463112289743,
+        18.4500001
+      ],
+      "native_volume_mm3": 3.074824971799266,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.3800000101327896,
+        5.800045967102051,
+        2.40000057220459
+      ],
+      "translation_mm": [
+        -117.36000000692702,
+        -4.523560637181845e-09,
+        -16.049999857951903
+      ],
+      "rotation": null,
+      "facets": 3050,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 3.085648775100708,
+      "sha256": "2854d9d8ec7358c5020822f694bf16b519f6045ce090614abe3a19a1416cc41e",
+      "file": "Resin_visible/R13FaceALowerCover.stl",
+      "result": "PASS",
+      "native_brep_sha256": "dda9283842ef6524a1c24e650ddfcd51a8de0396013a63d7ba48558b4ec4ca26",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceALeftLampPad",
+      "source": "R13FaceALeftLampPad",
+      "purpose": "End A | LeftLampPad",
+      "native_bounds_xyz_mm": [
+        116.45244061419899,
+        -10.200000100000002,
+        19.99999989999992,
+        116.72000000000001,
+        -9.399999900000001,
+        21.400000100000025
+      ],
+      "native_volume_mm3": 0.1263127140685572,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.267559289932251,
+        0.800000011920929,
+        1.3999996185302734
+      ],
+      "translation_mm": [
+        -116.58622035557916,
+        9.799999997741573,
+        -20.00000042750433
+      ],
+      "rotation": null,
+      "facets": 1762,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 0.12687262892723083,
+      "sha256": "32e6d9ec9342472a642e806209de9190b9cf67a467dffc51c0c103951d456dd4",
+      "file": "Resin_visible/R13FaceALeftLampPad.stl",
+      "result": "PASS",
+      "native_brep_sha256": "9f1a4431486dee258ac239bc0136c0f7502a019e0b99c456f307b69a6fb5f025",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceARightLampPad",
+      "source": "R13FaceARightLampPad",
+      "purpose": "End A | RightLampPad",
+      "native_bounds_xyz_mm": [
+        116.45244060189732,
+        9.3999999,
+        19.99999989999999,
+        116.72000000000001,
+        10.2000001,
+        21.40000010000001
+      ],
+      "native_volume_mm3": 0.1263130220688346,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.267559289932251,
+        0.7999999821186066,
+        1.3999996185302734
+      ],
+      "translation_mm": [
+        -116.58622036376906,
+        -9.800000011273166,
+        -20.00000024663084
+      ],
+      "rotation": null,
+      "facets": 1766,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 0.12687236070632935,
+      "sha256": "814d6f46253e66a6809c46ab5894ca2086f2418de5fd3d2c82586d78b159f7a0",
+      "file": "Resin_visible/R13FaceARightLampPad.stl",
+      "result": "PASS",
+      "native_brep_sha256": "3fed309d172aad9f8b565ad880e82cc611c1f8291b21b2bf392f240583208d71",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceACentrePlate",
+      "source": "R13FaceACentrePlate",
+      "purpose": "End A | CentrePlate",
+      "native_bounds_xyz_mm": [
+        116.41055551279281,
+        -8.5500001,
+        28.0499999,
+        117.61,
+        8.550000100000004,
+        36.340000100000005
+      ],
+      "native_volume_mm3": 74.04842291735554,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.1994309425354004,
+        17.100000381469727,
+        8.290000915527344
+      ],
+      "translation_mm": [
+        -117.01028452622779,
+        -5.010993930909535e-08,
+        -28.049999766657045
+      ],
+      "rotation": null,
+      "facets": 2976,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 74.13504028320312,
+      "sha256": "49a9fddab5ab8cb3faa6dba4926aa2b6d6f6186178baaced977fa8aae5e0351d",
+      "file": "Resin_visible/R13FaceACentrePlate.stl",
+      "result": "PASS",
+      "native_brep_sha256": "df6ec79f37f7fcbdbdc8ce605245e1afbd89c596b61b765186ee29dd8c453031",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceALeftTailLamp",
+      "source": "R13FaceALeftTailLamp",
+      "purpose": "End A | LeftTailLamp",
+      "native_bounds_xyz_mm": [
+        115.809999889615,
+        -13.900000099999998,
+        20.04999989999998,
+        116.66,
+        -11.05085177696782,
+        23.050000100000005
+      ],
+      "native_volume_mm3": 2.7485578022773254,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.8500000238418579,
+        2.8491482734680176,
+        3.0
+      ],
+      "translation_mm": [
+        -116.235000004683,
+        12.475426004124975,
+        -20.04999986128491
+      ],
+      "rotation": null,
+      "facets": 1648,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2.7595396041870117,
+      "sha256": "71028f5ddfb635c50d9fbf8f68b81a89ba5adb1a2048b5606fb868b7a096f7e7",
+      "file": "Resin_visible/R13FaceALeftTailLamp.stl",
+      "result": "PASS",
+      "native_brep_sha256": "7dc4163f194db250a0f61172042d8ad98cfddb7e2c078dd76e0629293b594e92",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceARightTailLamp",
+      "source": "R13FaceARightTailLamp",
+      "purpose": "End A | RightTailLamp",
+      "native_bounds_xyz_mm": [
+        115.81499989569434,
+        11.024917902039997,
+        20.049999899999882,
+        116.66,
+        13.9000001,
+        23.05000010000001
+      ],
+      "native_volume_mm3": 2.7679923149645758,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.8450000286102295,
+        2.875082015991211,
+        3.0
+      ],
+      "translation_mm": [
+        -116.23750000758929,
+        -12.462458966753157,
+        -20.049999775076948
+      ],
+      "rotation": null,
+      "facets": 1670,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2.781104803085327,
+      "sha256": "c2e3e1677dd65eec2e22b7fb425c5c7b4c1499e26ac9ab4aae48235c1c2f8c15",
+      "file": "Resin_visible/R13FaceARightTailLamp.stl",
+      "result": "PASS",
+      "native_brep_sha256": "7e7db4445ac6cbb894e70723c20dd80c72975639e13b295ac4fbbd1206186c5f",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12FaceAHeadlight",
+      "source": "R12FaceAHeadlight",
+      "purpose": "97302 A | Headlight",
+      "native_bounds_xyz_mm": [
+        117.06075523475002,
+        -1.8750001,
+        21.124999899999985,
+        119.0400001,
+        1.8750001000000032,
+        25.075000100000015
+      ],
+      "native_volume_mm3": 26.027690921192242,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.9792444705963135,
+        3.75,
+        3.950000762939453
+      ],
+      "translation_mm": [
+        -118.05037774398721,
+        -4.523560637181845e-09,
+        -21.12499966721704
+      ],
+      "rotation": null,
+      "facets": 1204,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 26.041358947753906,
+      "sha256": "9d8025e1f26f6298dd4cc8cefbf9b3c28507e016a0463d081c25fa67dfe36359",
+      "file": "Resin_visible/R12FaceAHeadlight.stl",
+      "result": "PASS",
+      "native_brep_sha256": "f44c7c8b36930de2c140ce4a050693a1cf52ab8933fac8c8c8168ab125ef57eb",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12FaceAMUSocketLeft",
+      "source": "R12FaceAMUSocketLeft",
+      "purpose": "97302 A | MUSocketLeft",
+      "native_bounds_xyz_mm": [
+        116.2799999,
+        -11.800000100000005,
+        15.0999999,
+        117.5300001,
+        -10.199999900000002,
+        17.4500001
+      ],
+      "native_volume_mm3": 4.293660029678084,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.25,
+        1.600000023841858,
+        2.3499999046325684
+      ],
+      "translation_mm": [
+        -116.905,
+        11.000000000000004,
+        -15.1
+      ],
+      "rotation": null,
+      "facets": 142,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4.29287052154541,
+      "sha256": "a88709096ee739d2b35c9f50b3860d10177935ed7c73cf3292999497d5fde171",
+      "file": "Resin_visible/R12FaceAMUSocketLeft.stl",
+      "result": "PASS",
+      "native_brep_sha256": "4550c6c69866f905a4409cfc78badbc0d7c092eaec21e3263b488c9e494ccf73",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12FaceAMUSocketRight",
+      "source": "R12FaceAMUSocketRight",
+      "purpose": "97302 A | MUSocketRight",
+      "native_bounds_xyz_mm": [
+        116.2799999,
+        10.199999899999995,
+        15.0999999,
+        117.5300001,
+        11.8000001,
+        17.4500001
+      ],
+      "native_volume_mm3": 4.293662973708026,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.25,
+        1.600000023841858,
+        2.3499999046325684
+      ],
+      "translation_mm": [
+        -116.905,
+        -11.0,
+        -15.1
+      ],
+      "rotation": null,
+      "facets": 100,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4.292798042297363,
+      "sha256": "79deb421c2052d2b9ca2c79d5548a3e4b1844f18c790c7101a0be9f3e1ae50d9",
+      "file": "Resin_visible/R12FaceAMUSocketRight.stl",
+      "result": "PASS",
+      "native_brep_sha256": "d42c2448e2105d4856b8ddbba6c39cc1484dcaf1ae6b080ae5a422c56c471dc5",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceBLowerCover",
+      "source": "R13FaceBLowerCover",
+      "purpose": "End B | LowerCover",
+      "native_bounds_xyz_mm": [
+        -117.55000000000001,
+        -2.90004631122896,
+        16.0499999,
+        -117.16999989999998,
+        2.9000463104088627,
+        18.4500001
+      ],
+      "native_volume_mm3": 3.074824971799266,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.3800000101327896,
+        5.800045967102051,
+        2.40000057220459
+      ],
+      "translation_mm": [
+        117.36000000692702,
+        4.52354642632713e-09,
+        -16.049999857951903
+      ],
+      "rotation": null,
+      "facets": 3050,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 3.085643768310547,
+      "sha256": "fa45de25e5338d1f78fe36dfa33f0e6d4baa63bbea6a28b18fc1cb8f982eed18",
+      "file": "Resin_visible/R13FaceBLowerCover.stl",
+      "result": "PASS",
+      "native_brep_sha256": "409eabf163d8b8b7a349ced6c32cf4932ffd708611436a7efb779fc9d8d95080",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceBLeftLampPad",
+      "source": "R13FaceBLeftLampPad",
+      "purpose": "End B | LeftLampPad",
+      "native_bounds_xyz_mm": [
+        -116.72000000000001,
+        9.399999900000015,
+        19.99999989999992,
+        -116.45244061419899,
+        10.200000100000016,
+        21.400000100000025
+      ],
+      "native_volume_mm3": 0.12631271406855718,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.267559289932251,
+        0.800000011920929,
+        1.3999996185302734
+      ],
+      "translation_mm": [
+        116.58622035557916,
+        -9.799999997741587,
+        -20.00000042750433
+      ],
+      "rotation": null,
+      "facets": 1762,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 0.12687262892723083,
+      "sha256": "b87e8138e6b612fb5ed34d76b7ab1d1c987f8b787fa6214614cba4583a042342",
+      "file": "Resin_visible/R13FaceBLeftLampPad.stl",
+      "result": "PASS",
+      "native_brep_sha256": "eb493a1bcaaf48b8b29fb2028454a32e6e3936f3db1058e19dd32153fdb4e3e5",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceBRightLampPad",
+      "source": "R13FaceBRightLampPad",
+      "purpose": "End B | RightLampPad",
+      "native_bounds_xyz_mm": [
+        -116.72000000000001,
+        -10.200000099999986,
+        19.99999989999999,
+        -116.45244060189732,
+        -9.399999899999985,
+        21.40000010000001
+      ],
+      "native_volume_mm3": 0.1263130220688346,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.267559289932251,
+        0.7999999821186066,
+        1.3999996185302734
+      ],
+      "translation_mm": [
+        116.58622036376906,
+        9.800000011273152,
+        -20.00000024663084
+      ],
+      "rotation": null,
+      "facets": 1766,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 0.12687236070632935,
+      "sha256": "67206ece5b7856c606fb212653286c6a0c5cef745b3e12bacf0369b3babf9020",
+      "file": "Resin_visible/R13FaceBRightLampPad.stl",
+      "result": "PASS",
+      "native_brep_sha256": "720829b16b6e20d9d41997d7efebf4d98468ba37dbfc91fb3872292653d2df1d",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceBCentrePlate",
+      "source": "R13FaceBCentrePlate",
+      "purpose": "End B | CentrePlate",
+      "native_bounds_xyz_mm": [
+        -117.61,
+        -8.55000009999999,
+        28.0499999,
+        -116.41055551279281,
+        8.550000100000014,
+        36.340000100000005
+      ],
+      "native_volume_mm3": 74.09008679847817,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.1994309425354004,
+        17.100000381469727,
+        8.290000915527344
+      ],
+      "translation_mm": [
+        117.01028452622779,
+        5.010992509824064e-08,
+        -28.049999766657045
+      ],
+      "rotation": null,
+      "facets": 3016,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 74.1767578125,
+      "sha256": "fe4dec86578dfa5ef59659d5d19d4bb8d138738b40f8485bb0ffc82c22d7def7",
+      "file": "Resin_visible/R13FaceBCentrePlate.stl",
+      "result": "PASS",
+      "native_brep_sha256": "e7f0186d188eaf23d0a00c5b51d351aca349925e6d6a15b3461d8f6dd0810dd4",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceBLeftTailLamp",
+      "source": "R13FaceBLeftTailLamp",
+      "purpose": "End B | LeftTailLamp",
+      "native_bounds_xyz_mm": [
+        -116.66,
+        11.050851776967834,
+        20.04999989999998,
+        -115.809999889615,
+        13.900000100000012,
+        23.050000100000005
+      ],
+      "native_volume_mm3": 2.748557802277326,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.8500000238418579,
+        2.8491482734680176,
+        3.0
+      ],
+      "translation_mm": [
+        116.235000004683,
+        -12.475426004124989,
+        -20.04999986128491
+      ],
+      "rotation": null,
+      "facets": 1648,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2.7595396041870117,
+      "sha256": "6354655a61fe8f62127f794f7875dd718116dccddec442c1d6d6225422908b13",
+      "file": "Resin_visible/R13FaceBLeftTailLamp.stl",
+      "result": "PASS",
+      "native_brep_sha256": "df2cfaae427446781089fdf0d57820e0f48b16635bdd7b555a67afc3b60c8b42",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13FaceBRightTailLamp",
+      "source": "R13FaceBRightTailLamp",
+      "purpose": "End B | RightTailLamp",
+      "native_bounds_xyz_mm": [
+        -116.66,
+        -13.900000099999986,
+        20.049999899999882,
+        -115.81499989569434,
+        -11.024917902039983,
+        23.05000010000001
+      ],
+      "native_volume_mm3": 2.7679923149645753,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        0.8450000286102295,
+        2.875082015991211,
+        3.0
+      ],
+      "translation_mm": [
+        116.23750000758929,
+        12.462458966753143,
+        -20.049999775076948
+      ],
+      "rotation": null,
+      "facets": 1670,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2.781104803085327,
+      "sha256": "4cffe8f4e22fe9d0b1ee0cc3a724c8e2f9dcec7e82bd0d0059e26363f80a400c",
+      "file": "Resin_visible/R13FaceBRightTailLamp.stl",
+      "result": "PASS",
+      "native_brep_sha256": "2431116ebd5dcec71a5123be9da6c53859c8cfce237d470513bf545d45c09a54",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12FaceBHeadlight",
+      "source": "R12FaceBHeadlight",
+      "purpose": "97302 B | Headlight",
+      "native_bounds_xyz_mm": [
+        -119.0400001,
+        -1.8750000999999887,
+        21.124999899999985,
+        -117.06075523475002,
+        1.8750001000000147,
+        25.075000100000015
+      ],
+      "native_volume_mm3": 26.027690921192246,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.9792444705963135,
+        3.75,
+        3.950000762939453
+      ],
+      "translation_mm": [
+        118.05037774398721,
+        4.52354642632713e-09,
+        -21.12499966721704
+      ],
+      "rotation": null,
+      "facets": 1204,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 26.041358947753906,
+      "sha256": "289b87a7c913e75a2bca37895f9fc3580b3b09f198ad1082550436db05cd046f",
+      "file": "Resin_visible/R12FaceBHeadlight.stl",
+      "result": "PASS",
+      "native_brep_sha256": "88a6b85be453c47382396ccb73f125fd7e157c56047dda4ac595c0308b2ba296",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12FaceBMUSocketLeft",
+      "source": "R12FaceBMUSocketLeft",
+      "purpose": "97302 B | MUSocketLeft",
+      "native_bounds_xyz_mm": [
+        -117.5300001,
+        10.199999900000016,
+        15.0999999,
+        -116.2799999,
+        11.80000010000002,
+        17.4500001
+      ],
+      "native_volume_mm3": 4.293660029678084,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.25,
+        1.600000023841858,
+        2.3499999046325684
+      ],
+      "translation_mm": [
+        116.905,
+        -11.000000000000018,
+        -15.1
+      ],
+      "rotation": null,
+      "facets": 142,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4.29287052154541,
+      "sha256": "db629fc6cffcde9120d9b0772eeaf8772b9ae89a2beb9650fc76bbf1e6104e99",
+      "file": "Resin_visible/R12FaceBMUSocketLeft.stl",
+      "result": "PASS",
+      "native_brep_sha256": "5084ff646a3bc024471b7d88e7559bad132355300e03306b015b1a18a3ea802b",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R12FaceBMUSocketRight",
+      "source": "R12FaceBMUSocketRight",
+      "purpose": "97302 B | MUSocketRight",
+      "native_bounds_xyz_mm": [
+        -117.5300001,
+        -11.800000099999986,
+        15.0999999,
+        -116.2799999,
+        -10.19999989999998,
+        17.4500001
+      ],
+      "native_volume_mm3": 4.293662973708026,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        1.25,
+        1.600000023841858,
+        2.3499999046325684
+      ],
+      "translation_mm": [
+        116.905,
+        10.999999999999986,
+        -15.1
+      ],
+      "rotation": null,
+      "facets": 100,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 4.292798042297363,
+      "sha256": "733898ee2f6fc9fd85fc02ed9604c713da8ea0af8379f376765fbfb748bfce24",
+      "file": "Resin_visible/R12FaceBMUSocketRight.stl",
+      "result": "PASS",
+      "native_brep_sha256": "dfd94de1f5306e94ec54268fdda58e439b2e6c3bd12d923fb2afb63c6b0b4478",
+      "direct_native_brep_match_source_master_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad"
+    },
+    {
+      "part": "R13BonnetA",
+      "source": "R13BonnetA",
+      "purpose": "Bonnet A | removable, pinned",
+      "native_bounds_xyz_mm": [
+        93.03999990000001,
+        -16.99000010271308,
+        13.223427136498879,
+        117.2324456166025,
+        16.990000102723375,
+        41.087018737748124
+      ],
+      "native_volume_mm3": 2381.8864340162395,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "shoulder_readback": {
+        "method": "Native donor U-isocurve face partition for tessellation",
+        "native_face_count": 80,
+        "subdivided_face_count": 87,
+        "original_surface_degree_uv": [
+          3,
+          2
+        ],
+        "native_u_stations": [
+          1.49,
+          1.5291666666666668,
+          1.5683333333333334,
+          1.6075,
+          1.6466666666666667,
+          1.6858333333333335,
+          1.725
+        ],
+        "native_v_extent": [
+          0.0,
+          1.0
+        ],
+        "absolute_linear_deflection_mm": 0.009,
+        "angular_deflection_degrees": 5,
+        "closed_native_shell": true,
+        "single_positive_valid_solid": true
+      },
+      "linear_mm": 0.009,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        24.19038200378418,
+        33.980003356933594,
+        27.862714767456055
+      ],
+      "translation_mm": [
+        -105.13519142150899,
+        2.2211987626974405e-07,
+        -13.223478317260733
+      ],
+      "rotation": null,
+      "facets": 171768,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2405.68115234375,
+      "sha256": "15ff157b53d2c6a4555e0a9fc0f6d361c886bfdb26a4da53812e6903211d6136",
+      "file": "Resin_visible/R13BonnetA.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R13BonnetB",
+      "source": "R13BonnetB",
+      "purpose": "Bonnet B | removable, pinned",
+      "native_bounds_xyz_mm": [
+        -117.2324456166025,
+        -16.990000102723364,
+        13.223427136498879,
+        -93.03999990000001,
+        16.99000010271309,
+        41.087018737748124
+      ],
+      "native_volume_mm3": 2381.886434016238,
+      "native_valid": true,
+      "folder": "Resin_visible",
+      "shoulder_readback": {
+        "method": "Native donor U-isocurve face partition for tessellation",
+        "native_face_count": 80,
+        "subdivided_face_count": 87,
+        "original_surface_degree_uv": [
+          3,
+          2
+        ],
+        "native_u_stations": [
+          1.49,
+          1.5291666666666668,
+          1.5683333333333334,
+          1.6075,
+          1.6466666666666667,
+          1.6858333333333335,
+          1.725
+        ],
+        "native_v_extent": [
+          0.0,
+          1.0
+        ],
+        "absolute_linear_deflection_mm": 0.009,
+        "angular_deflection_degrees": 5,
+        "closed_native_shell": true,
+        "single_positive_valid_solid": true
+      },
+      "linear_mm": 0.009,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        24.19038200378418,
+        33.980003356933594,
+        27.862714767456055
+      ],
+      "translation_mm": [
+        105.13519142150899,
+        -2.221198869278851e-07,
+        -13.223478317260733
+      ],
+      "rotation": null,
+      "facets": 171768,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 2405.286865234375,
+      "sha256": "07dc3cd4a0711a051d228640e279e3fbb4096a8b62d6933200c8572d3f9cca36",
+      "file": "Resin_visible/R13BonnetB.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Coupon_Body_Key_Receiver",
+      "source": "Coupon_Body_Key_Receiver",
+      "purpose": "Fit Coupon Body Receiver | FIT SAMPLE",
+      "native_bounds_xyz_mm": [
+        -64.7,
+        -16.900000000000002,
+        23.4,
+        -59.7,
+        -12.400000000000002,
+        28.599999999999998
+      ],
+      "native_volume_mm3": 98.09012641452388,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.0,
+        4.5,
+        5.199999809265137
+      ],
+      "translation_mm": [
+        62.2,
+        14.650000000000002,
+        -23.4
+      ],
+      "rotation": null,
+      "facets": 28,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 98.09009552001953,
+      "sha256": "589149b9b65466183bad54b374eec5d13f730baa9373a2a5c263dff4774a9852",
+      "file": "Fit_mechanism/Coupon_Body_Key_Receiver.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Coupon_Cab_Key_Receiver",
+      "source": "Coupon_Cab_Key_Receiver",
+      "purpose": "Fit Coupon Cab Receiver | FIT SAMPLE",
+      "native_bounds_xyz_mm": [
+        64.89999999999999,
+        12.4,
+        23.4,
+        69.99999999999999,
+        16.9,
+        28.599999999999998
+      ],
+      "native_volume_mm3": 100.43012641452383,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.099999904632568,
+        4.5,
+        5.199999809265137
+      ],
+      "translation_mm": [
+        -67.44999999999999,
+        -14.649999999999999,
+        -23.4
+      ],
+      "rotation": null,
+      "facets": 28,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 100.43011474609375,
+      "sha256": "aac8d841235afab174c5dfeb4025e659a5f7194459c7e4df31b12fad98d7b8f1",
+      "file": "Fit_mechanism/Coupon_Cab_Key_Receiver.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Coupon_Actual_Key",
+      "source": "Coupon_Actual_Key",
+      "purpose": "Fit Coupon Key | FIT SAMPLE",
+      "native_bounds_xyz_mm": [
+        60.8,
+        13.100000000000001,
+        24.8,
+        68.8,
+        15.5,
+        27.2
+      ],
+      "native_volume_mm3": 23.039999999999996,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        2.4000000953674316,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        -64.8,
+        -14.3,
+        -24.8
+      ],
+      "rotation": null,
+      "facets": 12,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 23.040002822875977,
+      "sha256": "4f1068860b1bc03596597b3932ef93ff6bd1e3cf947ca3dfcc643d192a9df888",
+      "file": "Fit_mechanism/Coupon_Actual_Key.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Coupon_M2_Final",
+      "source": "Coupon_M2_Final",
+      "purpose": "Fit Coupon M2 | FIT SAMPLE",
+      "native_bounds_xyz_mm": [
+        0.0,
+        0.0,
+        0.0,
+        9.0,
+        9.0,
+        3.4000000000000004
+      ],
+      "native_volume_mm3": 241.2543513240405,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        9.0,
+        9.0,
+        3.4000000953674316
+      ],
+      "translation_mm": [
+        -4.5,
+        -4.5,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 616,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 241.2570343017578,
+      "sha256": "d771a951bee375261a6ce5d420f1544d5c4e28fd991a3a6b3f0c81612b813549",
+      "file": "Fit_mechanism/Coupon_M2_Final.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R11BearingCouponUpper",
+      "source": "R11BearingCouponUpper",
+      "purpose": "R11BearingCouponUpper",
+      "native_bounds_xyz_mm": [
+        142.0,
+        -3.5000000000000004,
+        7.16666666666665,
+        174.0,
+        3.5,
+        10.9
+      ],
+      "native_volume_mm3": 620.5855972228309,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        32.0,
+        7.0,
+        3.7333333492279053
+      ],
+      "translation_mm": [
+        -158.0,
+        2.220446049250313e-16,
+        -7.166666666666649
+      ],
+      "rotation": null,
+      "facets": 3800,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 620.6443481445312,
+      "sha256": "9bc9ae29c590924abf4fc17d3655144e00f1d09d4acb69c25015bab6f39d1a1c",
+      "file": "Fit_mechanism/R11BearingCouponUpper.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R11BearingCouponLower",
+      "source": "R11BearingCouponLower",
+      "purpose": "R11BearingCouponLower",
+      "native_bounds_xyz_mm": [
+        142.0,
+        -3.5,
+        3.5,
+        174.0,
+        3.5000000000000004,
+        7.066666666666704
+      ],
+      "native_volume_mm3": 594.5522064105247,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        32.0,
+        7.0,
+        3.566666603088379
+      ],
+      "translation_mm": [
+        -158.0,
+        -2.220446049250313e-16,
+        -3.5
+      ],
+      "rotation": null,
+      "facets": 3740,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 594.6205444335938,
+      "sha256": "65c43da3c2e70cdc149178780daaec51b92cde17bf361b95861d11423542db0b",
+      "file": "Fit_mechanism/R11BearingCouponLower.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R11PivotCoupon",
+      "source": "R11PivotCoupon",
+      "purpose": "R11PivotCoupon",
+      "native_bounds_xyz_mm": [
+        145.0,
+        15.0,
+        0.0,
+        170.0,
+        23.0,
+        3.0
+      ],
+      "native_volume_mm3": 475.26306368921735,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        25.0,
+        8.0,
+        3.0
+      ],
+      "translation_mm": [
+        -157.5,
+        -19.0,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 1752,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 475.30322265625,
+      "sha256": "1442811aa94bc669843ac45b97e78c9f17215eb2ff41e6c9ac1762eb30df103b",
+      "file": "Fit_mechanism/R11PivotCoupon.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R11NEMCoupon",
+      "source": "R11NEMCoupon",
+      "purpose": "R11NEMCoupon",
+      "native_bounds_xyz_mm": [
+        150.0,
+        30.0,
+        0.0,
+        157.05,
+        35.55,
+        4.125
+      ],
+      "native_volume_mm3": 123.093,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.050000190734863,
+        5.550000190734863,
+        4.125
+      ],
+      "translation_mm": [
+        -153.525,
+        -32.775,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 32,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 123.0929946899414,
+      "sha256": "22a9e16551541876be869bf57da58f5a171efc0d2da5e076b21587d93ea97b15",
+      "file": "Fit_mechanism/R11NEMCoupon.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Sill_A_Cab",
+      "source": "R13RetainedCabA",
+      "purpose": "Actual lower seam fragment, upper cab / body omitted",
+      "native_bounds_xyz_mm": [
+        89.9999999,
+        13.4999999,
+        13.199999899999998,
+        95.45000066466342,
+        17.680000100000104,
+        22.0000001
+      ],
+      "native_volume_mm3": 62.54349178477346,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.449999809265137,
+        4.180000305175781,
+        8.800000190734863
+      ],
+      "translation_mm": [
+        -92.72499999276044,
+        -15.590000488633573,
+        -13.20000001192093
+      ],
+      "rotation": null,
+      "facets": 1338,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 62.53770065307617,
+      "sha256": "8773291294637884cc252884cacb28d1e52c3c7ddd5645d0eb257ba77a22c69f",
+      "file": "Fit_sill/Sill_A_Cab.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Sill_A_Bonnet",
+      "source": "R13BonnetA",
+      "purpose": "Actual lower seam fragment, upper cab / body omitted",
+      "native_bounds_xyz_mm": [
+        95.56979506117213,
+        15.532780356271983,
+        13.538470256128015,
+        101.00000010000002,
+        16.990000102723375,
+        22.000000100000005
+      ],
+      "native_volume_mm3": 48.40780305565182,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.430000305175781,
+        1.457219123840332,
+        8.461529731750488
+      ],
+      "translation_mm": [
+        -98.28499996185323,
+        -16.261390043231636,
+        -13.53847026824951
+      ],
+      "rotation": null,
+      "facets": 2994,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 48.39906692504883,
+      "sha256": "859f16656fc53750c0dbb301e897f55c9e41cb2be717aa92d3bf354a3c931534",
+      "file": "Fit_sill/Sill_A_Bonnet.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Sill_B_Cab",
+      "source": "R13RetainedCabB",
+      "purpose": "Actual lower seam fragment, upper cab / body omitted",
+      "native_bounds_xyz_mm": [
+        -95.45000066466342,
+        -17.680000100000093,
+        13.1999999,
+        -89.9999999,
+        -13.499999899999999,
+        22.0000001
+      ],
+      "native_volume_mm3": 62.5434903375419,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.449999809265137,
+        4.180000305175781,
+        8.800000190734863
+      ],
+      "translation_mm": [
+        92.72499999276044,
+        15.590000488633562,
+        -13.20000001192093
+      ],
+      "rotation": null,
+      "facets": 1338,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 62.53770446777344,
+      "sha256": "d2ef90b12c6fd21f5847c2b4d32b3de16ce9d2b2b3cb95dde946cec1b35540b9",
+      "file": "Fit_sill/Sill_B_Cab.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Sill_B_Bonnet",
+      "source": "R13BonnetB",
+      "purpose": "Actual lower seam fragment, upper cab / body omitted",
+      "native_bounds_xyz_mm": [
+        -101.00000010000002,
+        -16.990000102723364,
+        13.538470256128015,
+        -95.56979506117213,
+        -15.53278035627197,
+        22.000000100000005
+      ],
+      "native_volume_mm3": 48.40780858463974,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.430000305175781,
+        1.457219123840332,
+        8.461529731750488
+      ],
+      "translation_mm": [
+        98.28499996185323,
+        16.26139004323162,
+        -13.53847026824951
+      ],
+      "rotation": null,
+      "facets": 2994,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 48.39906692504883,
+      "sha256": "84d1985338a3896e5e60d32aa570186e68fa52a24865f9347cc9a94dcc6b2ee3",
+      "file": "Fit_sill/Sill_B_Bonnet.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Registered_sill_A_PlusY",
+      "source": "R13RetainedCabA + R13BonnetA",
+      "purpose": "Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.",
+      "native_bounds_xyz_mm": [
+        89.9999999,
+        12.7499999,
+        13.199999899999998,
+        101.00000010000002,
+        17.680000100000104,
+        22.000000100000005
+      ],
+      "native_volume_mm3": 147.30389795171004,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.0,
+        4.929999351501465,
+        8.800000190734863
+      ],
+      "translation_mm": [
+        -95.4999998664858,
+        -15.21499940136249,
+        -13.199999809265135
+      ],
+      "rotation": null,
+      "facets": 4004,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 147.26856994628906,
+      "sha256": "fe009473c2ae43fa2cc1726627c7810c5caf5ba43176f896dad1e3f572188575",
+      "file": "Fit_sill/Registered_sill_A_PlusY.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Registered_sill_A_MinusY",
+      "source": "R13RetainedCabA + R13BonnetA",
+      "purpose": "Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.",
+      "native_bounds_xyz_mm": [
+        89.99999989999999,
+        -17.680000100000022,
+        13.1999999,
+        101.00000010000002,
+        -12.7499999,
+        22.00000010000002
+      ],
+      "native_volume_mm3": 150.98597374114243,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.0,
+        4.929999351501465,
+        8.800000190734863
+      ],
+      "translation_mm": [
+        -95.49999986648581,
+        15.214999401362494,
+        -13.199999809265128
+      ],
+      "rotation": null,
+      "facets": 3850,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 150.94921875,
+      "sha256": "056770b69b64dc81df91cd61b418e8516e6d7f7bad4926fa718ec0a6762e0f4c",
+      "file": "Fit_sill/Registered_sill_A_MinusY.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Registered_sill_B_PlusY",
+      "source": "R13RetainedCabB + R13BonnetB",
+      "purpose": "Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.",
+      "native_bounds_xyz_mm": [
+        -101.00000010000002,
+        12.7499999,
+        13.1999999,
+        -89.99999989999999,
+        17.680000100000026,
+        22.00000010000002
+      ],
+      "native_volume_mm3": 150.98607836352917,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.0,
+        4.929999351501465,
+        8.800000190734863
+      ],
+      "translation_mm": [
+        95.49999986648581,
+        -15.214999401362505,
+        -13.199999809265128
+      ],
+      "rotation": null,
+      "facets": 3850,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 150.94923400878906,
+      "sha256": "c1a54adad343b32827a4f4359df906246d3738122c627c1d0c15678f57d6cfb7",
+      "file": "Fit_sill/Registered_sill_B_PlusY.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Registered_sill_B_MinusY",
+      "source": "R13RetainedCabB + R13BonnetB",
+      "purpose": "Actual matched fragments held at assembled datums; trial-only inboard strap above Z20.6.",
+      "native_bounds_xyz_mm": [
+        -101.00000010000002,
+        -17.680000100000093,
+        13.1999999,
+        -89.9999999,
+        -12.7499999,
+        22.000000100000005
+      ],
+      "native_volume_mm3": 147.30363490840463,
+      "native_valid": true,
+      "folder": "Fit_sill",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        11.0,
+        4.929999351501465,
+        8.800000190734863
+      ],
+      "translation_mm": [
+        95.4999998664858,
+        15.21499940136248,
+        -13.199999809265135
+      ],
+      "rotation": null,
+      "facets": 4004,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 147.26858520507812,
+      "sha256": "ffd0c91ce96a07030e0d4d74f700f73ef4d050dd0aed15a213d34fac3f2b7a34",
+      "file": "Fit_sill/Registered_sill_B_MinusY.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_A_PlusY_Cab",
+      "source": "R13RetainedCabA",
+      "purpose": "Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.",
+      "native_bounds_xyz_mm": [
+        91.4999999,
+        10.4999999,
+        21.9999999,
+        95.4500001,
+        16.9000001,
+        28.0000001
+      ],
+      "native_volume_mm3": 56.41985815398355,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        3.950000286102295,
+        6.400000095367432,
+        5.999999523162842
+      ],
+      "translation_mm": [
+        -93.47500004768372,
+        -13.7,
+        -22.00000021652222
+      ],
+      "rotation": null,
+      "facets": 56,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 56.41987991333008,
+      "sha256": "cabf73756b636235cadf8a8ab8daf519b0bbc4b5dd77f19a19cd0d083167ca60",
+      "file": "Fit_bonnet/Lock_A_PlusY_Cab.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_A_PlusY_Bonnet",
+      "source": "R13BonnetA",
+      "purpose": "Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.",
+      "native_bounds_xyz_mm": [
+        93.03999990000001,
+        12.6999999,
+        21.9999999,
+        98.10000009999999,
+        16.894312597314837,
+        28.0000001
+      ],
+      "native_volume_mm3": 29.483953319344437,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.059999465942383,
+        4.194312572479248,
+        6.0
+      ],
+      "translation_mm": [
+        -95.57000015258808,
+        -14.797156248657418,
+        -22.0
+      ],
+      "rotation": null,
+      "facets": 620,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 29.488853454589844,
+      "sha256": "eefbf401e23af35c8a629c751d474d08ce944aea569b76175a39546bc26c8fb2",
+      "file": "Fit_bonnet/Lock_A_PlusY_Bonnet.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_A_MinusY_Cab",
+      "source": "R13RetainedCabA",
+      "purpose": "Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.",
+      "native_bounds_xyz_mm": [
+        91.4999999,
+        -16.9000001,
+        21.9999999,
+        95.4500001,
+        -10.4999999,
+        28.0000001
+      ],
+      "native_volume_mm3": 56.43035680215163,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        3.950000286102295,
+        6.400000095367432,
+        5.999999523162842
+      ],
+      "translation_mm": [
+        -93.47500004768374,
+        13.7,
+        -22.000000216522203
+      ],
+      "rotation": null,
+      "facets": 60,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 56.43038558959961,
+      "sha256": "966e819495c02f135a3ed3b0ea3f2da1b7f7ea131567a4daf1489d0ebb9e960e",
+      "file": "Fit_bonnet/Lock_A_MinusY_Cab.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_A_MinusY_Bonnet",
+      "source": "R13BonnetA",
+      "purpose": "Actual fitted tongue / pocket and 0.70 mm vertical pin path. Use 0.60 mm brass wire.",
+      "native_bounds_xyz_mm": [
+        93.03999990000001,
+        -16.9000001,
+        21.99999989999999,
+        98.10000009999999,
+        -12.6999999,
+        28.0000001
+      ],
+      "native_volume_mm3": 30.31525751892558,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        5.059999465942383,
+        4.199999809265137,
+        6.0
+      ],
+      "translation_mm": [
+        -95.5700001525881,
+        14.7999999937928,
+        -21.999999999999993
+      ],
+      "rotation": null,
+      "facets": 634,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 30.319669723510742,
+      "sha256": "cfb4dab202b7ec05384427646ae0e9edfbe73c02693a1a5b78cf116a0afc83b0",
+      "file": "Fit_bonnet/Lock_A_MinusY_Bonnet.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_tongue_2000x1400um",
+      "source": "R13 locator section",
+      "purpose": "2.00 x 1.40 mm working tongue used with each of the three gauges",
+      "native_bounds_xyz_mm": [
+        -3.5,
+        -2.5,
+        0.0,
+        3.5,
+        2.5,
+        4.13
+      ],
+      "native_volume_mm3": 63.08400000000001,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.0,
+        5.0,
+        4.130000114440918
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 28,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 63.083988189697266,
+      "sha256": "f97c58a31dad6d0fa913ccfa602dbb6c7e7f4c7cda816ab75961a6a1073cd1da",
+      "file": "Fit_bonnet/Lock_tongue_2000x1400um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_gauge_total_100um",
+      "source": "R13 locator section",
+      "purpose": "Bench comparison of total width and height clearance. Open pocket uppermost.",
+      "native_bounds_xyz_mm": [
+        -3.5,
+        -2.5,
+        0.0,
+        3.5,
+        2.5,
+        3.5
+      ],
+      "native_volume_mm3": 113.68,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.0,
+        5.0,
+        3.5
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 28,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 113.6800308227539,
+      "sha256": "d81557479175f238f313ac7e8d0da678236df8c7129eaec3fb37838acc939999",
+      "file": "Fit_bonnet/Lock_gauge_total_100um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_gauge_total_200um",
+      "source": "R13 locator section",
+      "purpose": "Bench comparison of total width and height clearance. Open pocket uppermost.",
+      "native_bounds_xyz_mm": [
+        -3.5,
+        -2.5,
+        0.0,
+        3.5,
+        2.5,
+        3.5
+      ],
+      "native_volume_mm3": 112.64399999999998,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.0,
+        5.0,
+        3.5
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 28,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 112.6440200805664,
+      "sha256": "f5992047a5b53941bb90972b1773b9642e9080f4593d2be90b0501baaddd53dc",
+      "file": "Fit_bonnet/Lock_gauge_total_200um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Lock_gauge_total_300um",
+      "source": "R13 locator section",
+      "purpose": "Bench comparison of total width and height clearance. Open pocket uppermost.",
+      "native_bounds_xyz_mm": [
+        -3.5,
+        -2.5,
+        0.0,
+        3.5,
+        2.5,
+        3.5
+      ],
+      "native_volume_mm3": 111.55199999999998,
+      "native_valid": true,
+      "folder": "Fit_bonnet",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.0,
+        5.0,
+        3.5
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "rotation": null,
+      "facets": 28,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 111.552001953125,
+      "sha256": "152ccc7453249df32b14ae8f800ceacff75e182578d68a755fff62e26dea5613",
+      "file": "Fit_bonnet/Lock_gauge_total_300um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Glazing_Seat_A_Front_Centre",
+      "source": "R13RetainedCabA",
+      "purpose": "Actual cab cut-out including a complete glazing aperture",
+      "native_bounds_xyz_mm": [
+        88.0999999,
+        -5.900000100000119,
+        39.799999899999996,
+        95.45000070005878,
+        5.90000010000019,
+        50.00000010000002
+      ],
+      "native_volume_mm3": 77.77318937251441,
+      "native_valid": true,
+      "folder": "Fit_glazing",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        7.3500001430511475,
+        11.800000190734863,
+        10.199999809265137
+      ],
+      "translation_mm": [
+        -91.7750001192093,
+        -1.1121214171794236e-07,
+        -39.80000000001384
+      ],
+      "rotation": null,
+      "facets": 9884,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 79.22870635986328,
+      "sha256": "5cb35566c251537371e0f058027eff57db88f9ad30f5afb1c3d93934db8f1def",
+      "file": "Fit_glazing/Glazing_Seat_A_Front_Centre.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Glazing_Seat_A_Driver_MinusY",
+      "source": "R13RetainedCabA",
+      "purpose": "Actual cab cut-out including a complete glazing aperture",
+      "native_bounds_xyz_mm": [
+        77.99999989999996,
+        -17.550218188316425,
+        32.9999999,
+        90.00000010000001,
+        -11.9999999,
+        47.2676359469417
+      ],
+      "native_volume_mm3": 140.79181122738186,
+      "native_valid": true,
+      "folder": "Fit_glazing",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        12.001224040985107,
+        5.550217866897583,
+        14.267635345458984
+      ],
+      "translation_mm": [
+        -84.00061228275301,
+        14.775108944549928,
+        -33.00000069335936
+      ],
+      "rotation": null,
+      "facets": 18734,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 142.4276580810547,
+      "sha256": "03efe64fb76284c2e5d0f970282490467c42d19a8850a4ed416b9b19b8ecbc65",
+      "file": "Fit_glazing/Glazing_Seat_A_Driver_MinusY.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Film_A_MinusY_Driver",
+      "source": "R12_Finish_Glazing_A_MinusY_Driver",
+      "purpose": "PET outline geometry reference. Cut 0.25 mm clear sheet.",
+      "native_bounds_xyz_mm": [
+        82.79601938609542,
+        -15.357482645930448,
+        33.68390787162845,
+        89.77448492726275,
+        -14.671292562350475,
+        42.003685422226305
+      ],
+      "native_volume_mm3": 14.36462384649175,
+      "native_valid": true,
+      "folder": "PET_templates",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        6.9784088134765625,
+        0.6861892938613892,
+        8.31974983215332
+      ],
+      "translation_mm": [
+        -86.28525462052367,
+        15.01438770557291,
+        -33.68391837517472
+      ],
+      "rotation": null,
+      "facets": 3966,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 14.376052856445312,
+      "sha256": "fc90b94ce7ad6e749821100ccab2831184fc8c82bd50fd40c5e17b17314d9822",
+      "file": "PET_templates/Film_A_MinusY_Driver.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "Film_A_Front_Centre",
+      "source": "R12_Finish_Glazing_A_Front_Centre",
+      "purpose": "PET outline geometry reference. Cut 0.25 mm clear sheet.",
+      "native_bounds_xyz_mm": [
+        89.88979159756941,
+        -4.80222999987579,
+        40.76466298798481,
+        93.40908505501933,
+        4.802229994393657,
+        48.95212962150436
+      ],
+      "native_volume_mm3": 20.285231582387294,
+      "native_valid": true,
+      "folder": "PET_templates",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        3.5192909240722656,
+        9.604333877563477,
+        8.187459945678711
+      ],
+      "translation_mm": [
+        -91.64943713774906,
+        6.270754470127926e-05,
+        -40.76466893340185
+      ],
+      "rotation": null,
+      "facets": 2642,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 19.71227264404297,
+      "sha256": "8d0cfc4339537f336b2622b176c705718e1737cd9c99160f12cb81a407936f90",
+      "file": "PET_templates/Film_A_Front_Centre.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "PET_flat_gauge_100um",
+      "source": "Candidate flat calibration dimensions",
+      "purpose": "9 x 5 x 0.25 mm PET, total planar clearance 0.1 mm. Rear rebate 0.35 mm.",
+      "native_bounds_xyz_mm": [
+        -7.0,
+        -5.0,
+        0.0,
+        7.0,
+        5.0,
+        2.4
+      ],
+      "native_volume_mm3": 254.15650000000005,
+      "native_valid": true,
+      "folder": "Fit_glazing",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        14.0,
+        10.0,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        2.4000000000000004
+      ],
+      "rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ],
+      "facets": 48,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 254.15650939941406,
+      "sha256": "d5b16c63aa57a264cc0241fb279106c73e6db04678d07726e3e86150e8db59b9",
+      "file": "Fit_glazing/PET_flat_gauge_100um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "PET_flat_gauge_200um",
+      "source": "Candidate flat calibration dimensions",
+      "purpose": "9 x 5 x 0.25 mm PET, total planar clearance 0.2 mm. Rear rebate 0.35 mm.",
+      "native_bounds_xyz_mm": [
+        -7.0,
+        -5.0,
+        0.0,
+        7.0,
+        5.0,
+        2.4
+      ],
+      "native_volume_mm3": 253.65600000000003,
+      "native_valid": true,
+      "folder": "Fit_glazing",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        14.0,
+        10.0,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        2.4000000000000004
+      ],
+      "rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ],
+      "facets": 48,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 253.6560516357422,
+      "sha256": "79fafe4d5d1967dabea711d7ff8391b35e714a1f2900093c49a73a719685e8b6",
+      "file": "Fit_glazing/PET_flat_gauge_200um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "PET_flat_gauge_300um",
+      "source": "Candidate flat calibration dimensions",
+      "purpose": "9 x 5 x 0.25 mm PET, total planar clearance 0.3 mm. Rear rebate 0.35 mm.",
+      "native_bounds_xyz_mm": [
+        -7.0,
+        -5.0,
+        0.0,
+        7.0,
+        5.0,
+        2.4
+      ],
+      "native_volume_mm3": 253.14850000000004,
+      "native_valid": true,
+      "folder": "Fit_glazing",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        14.0,
+        10.0,
+        2.4000000953674316
+      ],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        2.4000000000000004
+      ],
+      "rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ],
+      "facets": 48,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 253.1484375,
+      "sha256": "c240b5aad83bfa2398eab8ea50047662ed1ed53e11b9fd86cbc2409d0c98fbef",
+      "file": "Fit_glazing/PET_flat_gauge_300um.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R13_Mount_A_Right_Chassis",
+      "source": "Chassis_A_Final",
+      "purpose": "R13 matched 11.75 mm-centre bridge/chassis fixing, A end, +Y leg and nut trap",
+      "native_bounds_xyz_mm": [
+        69.0,
+        9.15,
+        15.4,
+        79.6,
+        15.5,
+        20.0
+      ],
+      "native_volume_mm3": 127.8072311130603,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        10.600000381469727,
+        6.349999904632568,
+        4.599999904632568
+      ],
+      "translation_mm": [
+        -74.3,
+        -12.325,
+        -15.4
+      ],
+      "rotation": null,
+      "facets": 650,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 127.80950927734375,
+      "sha256": "e27aa5c1c89d26131f03c5da26d27f75b63a0e573c1f6b64ccc5f1477f0fc28c",
+      "file": "Fit_mechanism/R13_Mount_A_Right_Chassis.stl",
+      "result": "PASS"
+    },
+    {
+      "part": "R13_Mount_A_Right_Bridge",
+      "source": "R11RevisedPivot_Bridge_A",
+      "purpose": "R13 matched 11.75 mm-centre bridge/chassis fixing, A end, +Y leg and nut trap",
+      "native_bounds_xyz_mm": [
+        70.33333333333348,
+        8.399999999999999,
+        20.0,
+        78.3333333333335,
+        14.0,
+        30.0
+      ],
+      "native_volume_mm3": 336.0524371562753,
+      "native_valid": true,
+      "folder": "Fit_mechanism",
+      "linear_mm": 0.01,
+      "angular_deg": 5,
+      "relative": false,
+      "mesh_size_mm": [
+        8.0,
+        5.599999904632568,
+        10.0
+      ],
+      "translation_mm": [
+        -74.33333333333348,
+        -11.2,
+        -20.0
+      ],
+      "rotation": null,
+      "facets": 600,
+      "components": 1,
+      "closed": true,
+      "nonmanifold": false,
+      "inconsistent_winding": false,
+      "volume_mm3": 336.065673828125,
+      "sha256": "357aecdd5a35273ebabc4b3a345d9ed77e58e5439a351f0aa05cc1dbdfdf426b",
+      "file": "Fit_mechanism/R13_Mount_A_Right_Bridge.stl",
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

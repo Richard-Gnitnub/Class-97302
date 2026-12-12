@@ -1,0 +1,110 @@
+{
+  "pass": true,
+  "method": "Rebuilt independently from the frozen R12 with the supplied repair macro and native R13 construction scripts. Reopened both full assemblies and compared the fitted object identities, matching exploded links, native error states, both-end sill, bridge/chassis interfaces and external extents.",
+  "release": {
+    "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+    "object_count": 4362,
+    "exploded_link_count": 220,
+    "native_errors": [],
+    "ends": {
+      "A": {
+        "solid_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "Z16_lower_step_mm": [
+          0.001186274880645044,
+          -0.0011865959395152004
+        ],
+        "bridge_to_cab_mm": 0.1999999999999993,
+        "bonnet_to_chassis_mm": 0.2792144078174307,
+        "cab_maxY_mm": 18.65,
+        "bonnet_maxY_mm": 17.17404616105762
+      },
+      "B": {
+        "solid_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "Z16_lower_step_mm": [
+          0.001186595939518753,
+          -0.0011862748806379386
+        ],
+        "bridge_to_cab_mm": 0.1999999999999993,
+        "bonnet_to_chassis_mm": 0.2792144078174343,
+        "cab_maxY_mm": 18.65000000000001,
+        "bonnet_maxY_mm": 17.17405614204055
+      }
+    },
+    "visible_part_count": 220
+  },
+  "independent_rebuild": {
+    "sha256": "e266e82f9506b113006cb2cd4c776ac19c0361b63f092c9ddeb477ba83b8892a",
+    "object_count": 4362,
+    "exploded_link_count": 220,
+    "native_errors": [],
+    "ends": {
+      "A": {
+        "solid_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "Z16_lower_step_mm": [
+          0.001186274880645044,
+          -0.0011865959395152004
+        ],
+        "bridge_to_cab_mm": 0.1999999999999993,
+        "bonnet_to_chassis_mm": 0.2792144078174307,
+        "cab_maxY_mm": 18.65,
+        "bonnet_maxY_mm": 17.17404616105762
+      },
+      "B": {
+        "solid_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "Z16_lower_step_mm": [
+          0.001186595939518753,
+          -0.0011862748806379386
+        ],
+        "bridge_to_cab_mm": 0.1999999999999993,
+        "bonnet_to_chassis_mm": 0.2792144078174343,
+        "cab_maxY_mm": 18.65000000000001,
+        "bonnet_maxY_mm": 17.17405614204055
+      }
+    },
+    "visible_part_count": 220
+  }
+}

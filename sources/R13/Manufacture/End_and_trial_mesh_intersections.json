@@ -1,0 +1,1301 @@
+[
+  {
+    "stl": "BodyFinishedNativeDetails.stl",
+    "sha256": "8a6cc1614a31d5dc57f2d129eed876fdb3baaad8ba032ddade6aad9af0e40b71",
+    "facets": 73228,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Buffer_A_Left.stl",
+    "sha256": "249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa",
+    "facets": 2876,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Buffer_A_Right.stl",
+    "sha256": "249d2940a49937096f80e05d38d81d2ffbc7b70795d4da3b08acdd509c887efa",
+    "facets": 2876,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Buffer_B_Left.stl",
+    "sha256": "342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274",
+    "facets": 2876,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Buffer_B_Right.stl",
+    "sha256": "342ba5dd7f1be68fa84451261bc541bac785c1b1c15b51edb7c5e76e539b3274",
+    "facets": 2876,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Cab_A_Interior.stl",
+    "sha256": "739d9cfeed3bc225f11ef6bd68c172379919c9b0fb214077cd06d2da01a00c8a",
+    "facets": 124,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Cab_B_Interior.stl",
+    "sha256": "c646ee7a317c8facb718878485480f443e6506cf6e163ad0d228e0c704bdad12",
+    "facets": 124,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftEave01Insert.stl",
+    "sha256": "05bc1b0a6583ce41cdf9dec760dfacef8afe8f3dd2a9bab39605ced343b165e8",
+    "facets": 340,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftEave02Insert.stl",
+    "sha256": "8ba8b64f3a56b52ebd423a1e8d7c06472b546de54dd02e401332566fb1cd310e",
+    "facets": 340,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftEave03Insert.stl",
+    "sha256": "9c3206ae16881ca772458cefb9e08556823adf9cca82dedde0e995a951f32123",
+    "facets": 340,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftEave04Insert.stl",
+    "sha256": "97b92ced69b18175028b1e48cc89eecb7e215a70e80d299b205565a04fb6b311",
+    "facets": 340,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftEave05Insert.stl",
+    "sha256": "a462afe8391dddbc235a61af262df4992df86972634288a4667ad62bec756319",
+    "facets": 340,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftEave06Insert.stl",
+    "sha256": "c17c0f8453ebc1a08d26f294daa5609492953f78b93e4bc8972cf66911448b85",
+    "facets": 340,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftMidLowerInsert.stl",
+    "sha256": "1651f1f826a995fb443333c8413ed70b0554efbf8e1f8b77b8c97b884d9023d0",
+    "facets": 284,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftMidUpperAInsert.stl",
+    "sha256": "6d9d1718c9a0770ec62905b25beea88b8cdaef839a64c68c0666b815f969b8b5",
+    "facets": 284,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftMidUpperBInsert.stl",
+    "sha256": "e221ad39e9ebfd691a9dde655ad311283c6b32f4907c536ca9067d2f3adf657b",
+    "facets": 284,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftRadiatorInsert.stl",
+    "sha256": "272acfb79ec7d7a669cfde4909712548e5004fab30b3fcebbf3ea00d0f172da7",
+    "facets": 608,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "LeftTallVentInsert.stl",
+    "sha256": "4f6b6e5aa6c87625a09542a20011100eff8444e8fef717b3e7eb77b878fd2948",
+    "facets": 428,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_A_L1.stl",
+    "sha256": "640e30c7c2fb035ba3f59ca9f1632593f2ce1f7518ab23f628cc206bbd846e39",
+    "facets": 532,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_A_L2.stl",
+    "sha256": "71af0fb87eca69efe57bec3a64eb8c4c41c8ecb6a03dd4125d53cebd9e1ca4a4",
+    "facets": 532,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_A_R1.stl",
+    "sha256": "0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545",
+    "facets": 1052,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_A_R2.stl",
+    "sha256": "0179991d656e27a0b80fcd6ce48b4e04d751d874efc4fa674835e6208e76e545",
+    "facets": 1052,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_B_L1.stl",
+    "sha256": "79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6",
+    "facets": 532,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_B_L2.stl",
+    "sha256": "79bd8f8d095b58615bb821602302bcdd17f1896988e8d6384f564394397884a6",
+    "facets": 532,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_B_R1.stl",
+    "sha256": "e4989681e81c97aae0872571a8f8171c9c8fac7da8f32d84240f54bdde144158",
+    "facets": 1052,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Nose_Grille_B_R2.stl",
+    "sha256": "4ff99af5390e8ce4f582f6fb17bdd1e9274b046c3aaa45c52ae26276ef06f721",
+    "facets": 1052,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R03_LeftNameplateLettered.stl",
+    "sha256": "416f78d2bebb0ed30ab997d404b58e6564aeb2a03611b96a91d6ea2b2333047f",
+    "facets": 43092,
+    "kernel_pairs": 858,
+    "exact_classification": {
+      "disjoint": 858
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R03_RightNameplateLettered.stl",
+    "sha256": "e20a154cf8b7f345782756aca00f2764e7825cf21838a60c4aa5a6f743abf5cc",
+    "facets": 29372,
+    "kernel_pairs": 562,
+    "exact_classification": {
+      "disjoint": 562
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R08BeamDetailA.stl",
+    "sha256": "d810eac1fd80d6d6378d4f4951b36036f8db43c301cc82ee9b07f1237a3f834c",
+    "facets": 3484,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R08BeamDetailB.stl",
+    "sha256": "b7f58daac949d2a0b04e11b181f0e6dd2d4bb02432a3deca12c271aae481bb30",
+    "facets": 3484,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R09UnderframePanelALeft.stl",
+    "sha256": "0a18e1fef844f65714577617daf5afbcc2a6845e4c8fa2ce91484cd0eb8c5f7a",
+    "facets": 1792,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R09UnderframePanelARight.stl",
+    "sha256": "8e8b655d45e93b64df9804da461f891886bc8f98b8de6f4170a984cf1fb22d1d",
+    "facets": 1792,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R09UnderframePanelBLeft.stl",
+    "sha256": "1f20f10084684bb5bdda838f9d200fb488f87582a6c6b68644df53ad753976bf",
+    "facets": 1180,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R09UnderframePanelBRight.stl",
+    "sha256": "cc7944cdc696c8ccf7ac7c625a80151f5adacf26636502c226b56d6f0d8ecf5c",
+    "facets": 1180,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_A_Left_Inner.stl",
+    "sha256": "216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_A_Left_Outer.stl",
+    "sha256": "2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_A_Right_Inner.stl",
+    "sha256": "bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_A_Right_Outer.stl",
+    "sha256": "90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_B_Left_Inner.stl",
+    "sha256": "2e8903539cda5c415ee399134f044154392fcc9b7e74f7ddac694221eb63ed66",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_B_Left_Outer.stl",
+    "sha256": "216d5550d0a162b9810ee718f49a120fe5755096ea4cb0a385b9c040c84f6da9",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_B_Right_Inner.stl",
+    "sha256": "90c3f6ae41dadd76678b92c1b387ae0a2865ad9d9d615795cd1172d59dfbe5c0",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R10Brake_Cylinder_B_Right_Outer.stl",
+    "sha256": "bfd21845b9a873946a62711c1eebdc440b35794c53f6314d2196f67b231cfa46",
+    "facets": 4720,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12DonorBonnetBeamA.stl",
+    "sha256": "a88c7fc7618b81b1058dc19760dd07ffb800b0b0028a40861c25c492c3433e98",
+    "facets": 3024,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12DonorBonnetBeamB.stl",
+    "sha256": "0199236d49b9b24953d1118281ae069a9c25ce62394b05839edefa488a309c0a",
+    "facets": 3024,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12FaceAHeadlight.stl",
+    "sha256": "9d8025e1f26f6298dd4cc8cefbf9b3c28507e016a0463d081c25fa67dfe36359",
+    "facets": 1204,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12FaceAMUSocketLeft.stl",
+    "sha256": "a88709096ee739d2b35c9f50b3860d10177935ed7c73cf3292999497d5fde171",
+    "facets": 142,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12FaceAMUSocketRight.stl",
+    "sha256": "79deb421c2052d2b9ca2c79d5548a3e4b1844f18c790c7101a0be9f3e1ae50d9",
+    "facets": 100,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12FaceBHeadlight.stl",
+    "sha256": "289b87a7c913e75a2bca37895f9fc3580b3b09f198ad1082550436db05cd046f",
+    "facets": 1204,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12FaceBMUSocketLeft.stl",
+    "sha256": "db629fc6cffcde9120d9b0772eeaf8772b9ae89a2beb9650fc76bbf1e6104e99",
+    "facets": 142,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12FaceBMUSocketRight.stl",
+    "sha256": "733898ee2f6fc9fd85fc02ed9604c713da8ea0af8379f376765fbfb748bfce24",
+    "facets": 100,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12HornAL.stl",
+    "sha256": "09beafc9b010b9714053118e7e10b9778f557449d9c29e11c38cb1afc953a117",
+    "facets": 3520,
+    "kernel_pairs": 12,
+    "exact_classification": {
+      "disjoint": 12
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12HornAR.stl",
+    "sha256": "3e57cf7830e31acfdf6dae9ba7ce29b9e71f97b8ff93295ad34a0aa1a6d37e7e",
+    "facets": 3518,
+    "kernel_pairs": 12,
+    "exact_classification": {
+      "disjoint": 12
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12HornBL.stl",
+    "sha256": "42f5adcf96c55c54d360357892761189780d0b1189b3d383ce419a99c1e8c9e6",
+    "facets": 3520,
+    "kernel_pairs": 12,
+    "exact_classification": {
+      "disjoint": 12
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R12HornBR.stl",
+    "sha256": "1df9f795ce67a5c0f696ac2cd6648269ea2c83651b7b53e08b6906976f84728d",
+    "facets": 3518,
+    "kernel_pairs": 12,
+    "exact_classification": {
+      "disjoint": 12
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13BonnetA.stl",
+    "sha256": "15ff157b53d2c6a4555e0a9fc0f6d361c886bfdb26a4da53812e6903211d6136",
+    "facets": 171768,
+    "kernel_pairs": 979,
+    "exact_classification": {
+      "disjoint": 979
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13BonnetB.stl",
+    "sha256": "07dc3cd4a0711a051d228640e279e3fbb4096a8b62d6933200c8572d3f9cca36",
+    "facets": 171768,
+    "kernel_pairs": 980,
+    "exact_classification": {
+      "disjoint": 980
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceACentrePlate.stl",
+    "sha256": "49a9fddab5ab8cb3faa6dba4926aa2b6d6f6186178baaced977fa8aae5e0351d",
+    "facets": 2976,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceALeftLampPad.stl",
+    "sha256": "32e6d9ec9342472a642e806209de9190b9cf67a467dffc51c0c103951d456dd4",
+    "facets": 1762,
+    "kernel_pairs": 88,
+    "exact_classification": {
+      "disjoint": 88
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceALeftTailLamp.stl",
+    "sha256": "71028f5ddfb635c50d9fbf8f68b81a89ba5adb1a2048b5606fb868b7a096f7e7",
+    "facets": 1648,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceALowerCover.stl",
+    "sha256": "2854d9d8ec7358c5020822f694bf16b519f6045ce090614abe3a19a1416cc41e",
+    "facets": 3050,
+    "kernel_pairs": 46,
+    "exact_classification": {
+      "disjoint": 46
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceARightLampPad.stl",
+    "sha256": "814d6f46253e66a6809c46ab5894ca2086f2418de5fd3d2c82586d78b159f7a0",
+    "facets": 1766,
+    "kernel_pairs": 91,
+    "exact_classification": {
+      "disjoint": 91
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceARightTailLamp.stl",
+    "sha256": "c2e3e1677dd65eec2e22b7fb425c5c7b4c1499e26ac9ab4aae48235c1c2f8c15",
+    "facets": 1670,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceBCentrePlate.stl",
+    "sha256": "fe4dec86578dfa5ef59659d5d19d4bb8d138738b40f8485bb0ffc82c22d7def7",
+    "facets": 3016,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceBLeftLampPad.stl",
+    "sha256": "b87e8138e6b612fb5ed34d76b7ab1d1c987f8b787fa6214614cba4583a042342",
+    "facets": 1762,
+    "kernel_pairs": 88,
+    "exact_classification": {
+      "disjoint": 88
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceBLeftTailLamp.stl",
+    "sha256": "6354655a61fe8f62127f794f7875dd718116dccddec442c1d6d6225422908b13",
+    "facets": 1648,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceBLowerCover.stl",
+    "sha256": "fa45de25e5338d1f78fe36dfa33f0e6d4baa63bbea6a28b18fc1cb8f982eed18",
+    "facets": 3050,
+    "kernel_pairs": 46,
+    "exact_classification": {
+      "disjoint": 46
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceBRightLampPad.stl",
+    "sha256": "67206ece5b7856c606fb212653286c6a0c5cef745b3e12bacf0369b3babf9020",
+    "facets": 1766,
+    "kernel_pairs": 91,
+    "exact_classification": {
+      "disjoint": 91
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13FaceBRightTailLamp.stl",
+    "sha256": "4cffe8f4e22fe9d0b1ee0cc3a724c8e2f9dcec7e82bd0d0059e26363f80a400c",
+    "facets": 1670,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13RetainedCabA.stl",
+    "sha256": "78222a1a46b8e5b80989bdbb4fa9bdd0f392e9fa727b0d7894099f53bf260410",
+    "facets": 135560,
+    "kernel_pairs": 814,
+    "exact_classification": {
+      "disjoint": 814
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13RetainedCabB.stl",
+    "sha256": "ebd1c9680a9cdd212b0c89f92cdcf74248d2caf0470d0dea4563a821f608d6bd",
+    "facets": 135568,
+    "kernel_pairs": 814,
+    "exact_classification": {
+      "disjoint": 814
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightEave01Insert.stl",
+    "sha256": "eb099352c03ebbcdf991b6e115643859f871c02d3df542803bc5ef4e9eb72674",
+    "facets": 308,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightEave02Insert.stl",
+    "sha256": "b14be941e8ff2d3f884139812ecdc07324194533f0fecb403531a6db6559228c",
+    "facets": 308,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightEave03Insert.stl",
+    "sha256": "1b4aaf321672e3757246fd51fa02d88636df8d4a78e33e31d40a939c693d4c9a",
+    "facets": 308,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightEave04Insert.stl",
+    "sha256": "02a6d4cf4328cda1f7a9654f4895b9cd20a3fd6839728e501f3f63b4caba9360",
+    "facets": 308,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightEave05Insert.stl",
+    "sha256": "4a3375a0ea2610189a8888d6cf22b1f9fda05321ab55a5d948bbc50704a5b57c",
+    "facets": 308,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightMidLowerInsert.stl",
+    "sha256": "0f5c47977b351b78e889f80e3371d7154504115a7585a1a850f2ea05c36bbf48",
+    "facets": 284,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightMidUpperAInsert.stl",
+    "sha256": "25446812b3ddce42bfbef5ae40d14c41089c795fdeab2f2405f153f05be92c7a",
+    "facets": 284,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightMidUpperBInsert.stl",
+    "sha256": "35ab295df241323fa4a79dc6cf918e718b0191695aa3568e648a101bc216cae8",
+    "facets": 284,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightRadiatorInsert.stl",
+    "sha256": "5c54159c60ca6d438865e8f244302319f3fda82799dedcc2df04d53ca9478195",
+    "facets": 608,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RightTallVentInsert.stl",
+    "sha256": "2685b84c67dc3982cdd8b84ea7b11a945e6680dd0350c0921514d276a3968e03",
+    "facets": 428,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RoofFanGrilleNative.stl",
+    "sha256": "27371f0a107675154eb6689afb2cc407e5293e0af9a4250fee77c0578143aed0",
+    "facets": 9968,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "RoofFinishedNativeDetails.stl",
+    "sha256": "1baf08a59a9e649ca544fd9a0d2d479cb40716c7f58fa2d028af356529a08e9e",
+    "facets": 71956,
+    "kernel_pairs": 741,
+    "exact_classification": {
+      "disjoint": 741
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sideframe_A_Left.stl",
+    "sha256": "59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3",
+    "facets": 402882,
+    "kernel_pairs": 111,
+    "exact_classification": {
+      "disjoint": 111
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sideframe_A_Right.stl",
+    "sha256": "ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c",
+    "facets": 402882,
+    "kernel_pairs": 111,
+    "exact_classification": {
+      "disjoint": 111
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sideframe_B_Left.stl",
+    "sha256": "59f499519a9cb9067bcf0049e627edd8204f8f795b0a8264be2cad195c3644e3",
+    "facets": 402882,
+    "kernel_pairs": 111,
+    "exact_classification": {
+      "disjoint": 111
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sideframe_B_Right.stl",
+    "sha256": "ff9523369b34971677295c336d66e7331a7f6abd47ad12bae0a1fc910ca2ea4c",
+    "facets": 402882,
+    "kernel_pairs": 111,
+    "exact_classification": {
+      "disjoint": 111
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "TankModule.stl",
+    "sha256": "4cbe0c01d8af83ef155002ac09da0e73d45ed4821206a11e422d22bc7853baee",
+    "facets": 9568,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Chassis_A_Final.stl",
+    "sha256": "1f42b1d7fce75c50264f6c1e17622bedb1122d92e20968d0b042bbec27940782",
+    "facets": 5748,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Chassis_B_Final.stl",
+    "sha256": "ffabf93e0f0193297df29859eb1ae4b070491643d2894c1789cef0073fa5b1cc",
+    "facets": 5740,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Common_Motor_Tray.stl",
+    "sha256": "31b8434dd7cfb6511f540084bfa740f74fdddbf859047eb96ddfec796a51caaf",
+    "facets": 2696,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Key_1_1.stl",
+    "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+    "facets": 12,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Key_1__1.stl",
+    "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+    "facets": 12,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Key__1_1.stl",
+    "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+    "facets": 12,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Key__1__1.stl",
+    "sha256": "1bb0933099b97bcf2a48b208881aabac114bcbe71bcc3df891b7e8298c7d9db7",
+    "facets": 12,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11RevisedPivot_Bridge_A.stl",
+    "sha256": "e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5",
+    "facets": 2344,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11RevisedPivot_Bridge_B.stl",
+    "sha256": "e262f7c5d560b500d55f547bd9e0dd4416526b4a49e533a041235a7ccb1ce6f5",
+    "facets": 2344,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_A_Bearing_Keeper.stl",
+    "sha256": "c778753964f56c8b5302351604a51d0464d60527d58304bddb538c39e0b05d2f",
+    "facets": 6624,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_A_Carrier.stl",
+    "sha256": "5d741d5fcb33c6beab94d484ddf5e3813e510c200222c9f083694e4d67dca475",
+    "facets": 10576,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_A_Coupler_Arm.stl",
+    "sha256": "df1da1f08f522cee4aee7abd36cb18c327bf42312a19002f973aca20b8359ea3",
+    "facets": 628,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_A_Pivot_Bolster.stl",
+    "sha256": "e973c6c7abb29cb993b5e24beea1cb54634436c7d9ad9df4762365e2af563b42",
+    "facets": 2384,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_B_Bearing_Keeper.stl",
+    "sha256": "3b408b27062eddd221e6712dad9d4689a6864b7041652061050c1d5ad8eaf38f",
+    "facets": 6624,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_B_Carrier.stl",
+    "sha256": "b5e0fb91745c4cfa55054f4a3a9d717b173afd5c480c7e45bbb70a14729a7c44",
+    "facets": 10576,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_B_Coupler_Arm.stl",
+    "sha256": "0600b0cf25ac147a0aa906de7e12efc89767badd091e59787eb5b8843a5f7afc",
+    "facets": 628,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11_Bogie_B_Pivot_Bolster.stl",
+    "sha256": "2e6ed6ed8e9cf24e9f4d7d77799bb328d7399622d74703510fa3dbff7ff553f1",
+    "facets": 2384,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_A_MinusY_Bonnet.stl",
+    "sha256": "cfb4dab202b7ec05384427646ae0e9edfbe73c02693a1a5b78cf116a0afc83b0",
+    "facets": 634,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_A_MinusY_Cab.stl",
+    "sha256": "966e819495c02f135a3ed3b0ea3f2da1b7f7ea131567a4daf1489d0ebb9e960e",
+    "facets": 60,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_A_PlusY_Bonnet.stl",
+    "sha256": "eefbf401e23af35c8a629c751d474d08ce944aea569b76175a39546bc26c8fb2",
+    "facets": 620,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_A_PlusY_Cab.stl",
+    "sha256": "cabf73756b636235cadf8a8ab8daf519b0bbc4b5dd77f19a19cd0d083167ca60",
+    "facets": 56,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_gauge_total_100um.stl",
+    "sha256": "d81557479175f238f313ac7e8d0da678236df8c7129eaec3fb37838acc939999",
+    "facets": 28,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_gauge_total_200um.stl",
+    "sha256": "f5992047a5b53941bb90972b1773b9642e9080f4593d2be90b0501baaddd53dc",
+    "facets": 28,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_gauge_total_300um.stl",
+    "sha256": "152ccc7453249df32b14ae8f800ceacff75e182578d68a755fff62e26dea5613",
+    "facets": 28,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Lock_tongue_2000x1400um.stl",
+    "sha256": "f97c58a31dad6d0fa913ccfa602dbb6c7e7f4c7cda816ab75961a6a1073cd1da",
+    "facets": 28,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Glazing_Seat_A_Driver_MinusY.stl",
+    "sha256": "03efe64fb76284c2e5d0f970282490467c42d19a8850a4ed416b9b19b8ecbc65",
+    "facets": 18734,
+    "kernel_pairs": 183,
+    "exact_classification": {
+      "disjoint": 183
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Glazing_Seat_A_Front_Centre.stl",
+    "sha256": "5cb35566c251537371e0f058027eff57db88f9ad30f5afb1c3d93934db8f1def",
+    "facets": 9884,
+    "kernel_pairs": 48,
+    "exact_classification": {
+      "disjoint": 48
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "PET_flat_gauge_100um.stl",
+    "sha256": "d5b16c63aa57a264cc0241fb279106c73e6db04678d07726e3e86150e8db59b9",
+    "facets": 48,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "PET_flat_gauge_200um.stl",
+    "sha256": "79fafe4d5d1967dabea711d7ff8391b35e714a1f2900093c49a73a719685e8b6",
+    "facets": 48,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "PET_flat_gauge_300um.stl",
+    "sha256": "c240b5aad83bfa2398eab8ea50047662ed1ed53e11b9fd86cbc2409d0c98fbef",
+    "facets": 48,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Coupon_Actual_Key.stl",
+    "sha256": "4f1068860b1bc03596597b3932ef93ff6bd1e3cf947ca3dfcc643d192a9df888",
+    "facets": 12,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Coupon_Body_Key_Receiver.stl",
+    "sha256": "589149b9b65466183bad54b374eec5d13f730baa9373a2a5c263dff4774a9852",
+    "facets": 28,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Coupon_Cab_Key_Receiver.stl",
+    "sha256": "aac8d841235afab174c5dfeb4025e659a5f7194459c7e4df31b12fad98d7b8f1",
+    "facets": 28,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Coupon_M2_Final.stl",
+    "sha256": "d771a951bee375261a6ce5d420f1544d5c4e28fd991a3a6b3f0c81612b813549",
+    "facets": 616,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11BearingCouponLower.stl",
+    "sha256": "65c43da3c2e70cdc149178780daaec51b92cde17bf361b95861d11423542db0b",
+    "facets": 3740,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11BearingCouponUpper.stl",
+    "sha256": "9bc9ae29c590924abf4fc17d3655144e00f1d09d4acb69c25015bab6f39d1a1c",
+    "facets": 3800,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11NEMCoupon.stl",
+    "sha256": "22a9e16551541876be869bf57da58f5a171efc0d2da5e076b21587d93ea97b15",
+    "facets": 32,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R11PivotCoupon.stl",
+    "sha256": "1442811aa94bc669843ac45b97e78c9f17215eb2ff41e6c9ac1762eb30df103b",
+    "facets": 1752,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13_Mount_A_Right_Bridge.stl",
+    "sha256": "357aecdd5a35273ebabc4b3a345d9ed77e58e5439a351f0aa05cc1dbdfdf426b",
+    "facets": 600,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "R13_Mount_A_Right_Chassis.stl",
+    "sha256": "e27aa5c1c89d26131f03c5da26d27f75b63a0e573c1f6b64ccc5f1477f0fc28c",
+    "facets": 650,
+    "kernel_pairs": 0,
+    "exact_classification": {},
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Registered_sill_A_MinusY.stl",
+    "sha256": "056770b69b64dc81df91cd61b418e8516e6d7f7bad4926fa718ec0a6762e0f4c",
+    "facets": 3850,
+    "kernel_pairs": 37,
+    "exact_classification": {
+      "disjoint": 37
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Registered_sill_A_PlusY.stl",
+    "sha256": "fe009473c2ae43fa2cc1726627c7810c5caf5ba43176f896dad1e3f572188575",
+    "facets": 4004,
+    "kernel_pairs": 28,
+    "exact_classification": {
+      "disjoint": 28
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Registered_sill_B_MinusY.stl",
+    "sha256": "ffd0c91ce96a07030e0d4d74f700f73ef4d050dd0aed15a213d34fac3f2b7a34",
+    "facets": 4004,
+    "kernel_pairs": 28,
+    "exact_classification": {
+      "disjoint": 28
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Registered_sill_B_PlusY.stl",
+    "sha256": "c1a54adad343b32827a4f4359df906246d3738122c627c1d0c15678f57d6cfb7",
+    "facets": 3850,
+    "kernel_pairs": 37,
+    "exact_classification": {
+      "disjoint": 37
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sill_A_Bonnet.stl",
+    "sha256": "859f16656fc53750c0dbb301e897f55c9e41cb2be717aa92d3bf354a3c931534",
+    "facets": 2994,
+    "kernel_pairs": 39,
+    "exact_classification": {
+      "disjoint": 39
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sill_A_Cab.stl",
+    "sha256": "8773291294637884cc252884cacb28d1e52c3c7ddd5645d0eb257ba77a22c69f",
+    "facets": 1338,
+    "kernel_pairs": 3,
+    "exact_classification": {
+      "disjoint": 3
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sill_B_Bonnet.stl",
+    "sha256": "84d1985338a3896e5e60d32aa570186e68fa52a24865f9347cc9a94dcc6b2ee3",
+    "facets": 2994,
+    "kernel_pairs": 39,
+    "exact_classification": {
+      "disjoint": 39
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Sill_B_Cab.stl",
+    "sha256": "d2ef90b12c6fd21f5847c2b4d32b3de16ce9d2b2b3cb95dde946cec1b35540b9",
+    "facets": 1338,
+    "kernel_pairs": 3,
+    "exact_classification": {
+      "disjoint": 3
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Film_A_Front_Centre.stl",
+    "sha256": "8d0cfc4339537f336b2622b176c705718e1737cd9c99160f12cb81a407936f90",
+    "facets": 2642,
+    "kernel_pairs": 6,
+    "exact_classification": {
+      "disjoint": 6
+    },
+    "confirmed": [],
+    "result": "PASS"
+  },
+  {
+    "stl": "Film_A_MinusY_Driver.stl",
+    "sha256": "fc90b94ce7ad6e749821100ccab2831184fc8c82bd50fd40c5e17b17314d9822",
+    "facets": 3966,
+    "kernel_pairs": 195,
+    "exact_classification": {
+      "disjoint": 195
+    },
+    "confirmed": [],
+    "result": "PASS"
+  }
+]
