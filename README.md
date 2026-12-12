@@ -4,7 +4,7 @@
 
 Network Rail 97302 on the Cambrian Coast, 22 August 2020. Photo by Probinaries, resized by Wikimedia Commons. [Source](https://commons.wikimedia.org/wiki/File:Class_37_97302.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-R13 is the candidate baseline for review. The delivered verification decision clears the native model and manufacturing files for physical fit trials. Owner baseline approval and physical results are pending. The workflow checks the delivery without changing its geometry or tolerances.
+R13 is the candidate baseline for review. The delivered verification decision clears the native model and manufacturing files for physical fit trials. Owner baseline approval and physical results are pending. The regression checks the preserved delivery.
 
 | Review item | File |
 | --- | --- |
@@ -34,6 +34,12 @@ The physical trials below are **NOT RUN**. Powered drivetrain fit is **BLOCKED**
 | Motor tray and drivetrain | Common tray and drive datums are delivered. Powered drivetrain fit is **BLOCKED**. | Select a matched gear set and working coupling. Check articulation, plunge, engagement and packaging in the native model before powered tests. |
 
 Start with the first-fit specimens and print plates. After bench fit, test the assembled locomotive in both directions on the actual 505 mm route and transitions. Record results against the tested revision and hardware. [First-fit guide](sources/R13/Manufacture/Print_and_fit_trials.md#smallest-first-session) · [Physical evidence register](requirements/requirements.json#L843)
+
+## Next modelling iteration
+
+Start from a copy of the R13 native master for the next editable revision. Use the [project profile](.agents/skills/PROJECT_PROFILE.md) to select the construction route and checks. Record the current revision, changed files, checks, outstanding issues and next action here.
+
+For powered development, select one matched gearbox and Cardan arrangement and bind its hardware to both R13 bogie, chassis and motor datums. Compare the separate R05 drive study if it is the intended donor. Check shaft angle, plunge, engagement and removal space through the intended motion before changing the tray or chassis. Power fit remains **BLOCKED**. The R13 first-fit specimens and Plates 01–03 remain ready for separate bench work.
 
 ## Run the regression
 
