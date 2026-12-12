@@ -1,7 +1,11 @@
-# Class 97302 engineering repository
+# Working on Class 97302
 
-Keep this repository private. Submit changes to `main` through a feature branch and pull request for the owner to review.
+Use the [project profile](.agents/skills/PROJECT_PROFILE.md) for the current model, editable construction, interface checks and handoff location.
 
-Read the R13 manifest and requirements before changing geometry, tolerances or manufacturing operations. Preserve imported source bytes. Record each deliberate change with a new revision and link its design requirement, native model, manufacturing output and verification evidence. Use reproducible negative tests for failures that a normal check could miss.
+- Use [br-model-workflow](.agents/skills/br-model-workflow/SKILL.md) to start, resume or hand over a modelling task.
+- Use [br-freecad-modelling](.agents/skills/br-freecad-modelling/SKILL.md) when changing geometry.
+- Use [br-model-check-and-deliver](.agents/skills/br-model-check-and-deliver/SKILL.md) to inspect a change or prepare manufacturing files.
 
-Run `locomotive-regression` on the exact checkout. Keep the separate CAD, manufacturing and physical evidence. Record missing physical evidence as `BLOCKED` or `NOT RUN`. A successful digital job permits review of the evidence and does not approve a print, fit or running trial.
+Keep the delivered R13 files under `sources/` intact. Use a feature branch from current `main` and open a pull request. Merge after `locomotive-regression` passes on a branch up to date with `main` and review conversations are resolved. The owner can review and merge their own pull requests.
+
+Read the R13 manifest and the relevant requirements before changing geometry, tolerances or manufacturing operations. Record a deliberate design change as a new revision with its requirement, native model, affected manufacturing output and verification evidence. Use a focused negative test for failures a normal check could miss. Keep CAD, manufacturing and physical records distinct, with missing physical evidence marked `BLOCKED` or `NOT RUN`.
