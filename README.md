@@ -1,5 +1,9 @@
 # Class 97302 engineering regression
 
+![Network Rail locomotive 97302 piloting a stone blower on the Cambrian Coast](docs/images/97302-cambrian-coast.jpg)
+
+Network Rail 97302 on the Cambrian Coast, 22 August 2020. Photo by Probinaries, resized by Wikimedia Commons. [Source](https://commons.wikimedia.org/wiki/File:Class_37_97302.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
 R13 is the candidate baseline for review. The delivered verification decision clears the native model and manufacturing files for physical fit trials. Owner baseline approval and physical results are pending. The workflow checks the delivery without changing its geometry or tolerances.
 
 | Review item | File |
