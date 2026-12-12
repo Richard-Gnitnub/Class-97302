@@ -1,0 +1,1905 @@
+{
+  "source_sha256": "9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b",
+  "tested": 212,
+  "excluded": [
+    "R12 cab A/B",
+    "R12 bonnet A/B: diagnosed in supplied R13 candidate"
+  ],
+  "pass_count": 210,
+  "fitted_components": [
+    {
+      "name": "LeftEave01Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftEave03Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftEave05Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftMidUpperAInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftMidLowerInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftRadiatorInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightEave02Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightEave04Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightMidUpperAInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightMidLowerInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightRadiatorInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RoofFanGrilleNative",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_A_L1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_A_L2",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_A_R1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_A_R2",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Key__1__1",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Key_1__1",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Chassis_B_Final",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Common_Motor_Tray",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Sideframe_A_Left",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Sideframe_B_Left",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12DonorBonnetBeamA",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Buffer_A_Left",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Buffer_B_Right",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Cab_A_Interior",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R03_LeftNameplateLettered",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R08BeamDetailA",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R09UnderframePanelARight",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R09UnderframePanelBRight",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_A_Left_Outer",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_A_Right_Inner",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_B_Left_Inner",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_B_Right_Outer",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_A_Carrier",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_A_Pivot_Bolster",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_B_Carrier",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_B_Pivot_Bolster",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11RevisedPivot_Bridge_B",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12HornAR",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12HornBL",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FaceEquipmentA",
+      "shape_kind": "Compound",
+      "solids": 24,
+      "valid": true,
+      "extended_pass": false,
+      "details": "BOP check found the following errors:\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\n"
+    },
+    {
+      "name": "R11_A_Axle_0",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Bearing_0__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Wheel_0_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_ThrustSpacer_0_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Wheel_1__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_ThrustSpacer_1__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Bearing_1_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Axle_2",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Bearing_2__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Wheel_2_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_ThrustSpacer_2_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2KeeperNut__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2BolsterNut__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2KeeperNut_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2BolsterNut_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2CouplerNut",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_SteelWasher",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M3Nut",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Axle_0",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Bearing_0__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Wheel_0_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_ThrustSpacer_0_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Wheel_1__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_ThrustSpacer_1__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Bearing_1_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Axle_2",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Bearing_2__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Wheel_2_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_ThrustSpacer_2_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2KeeperNut__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2BolsterNut__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2KeeperNut_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2BolsterNut_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2CouplerNut",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_SteelWasher",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M3Nut",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_A_MinusY_Front",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_A_PlusY_Front",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_B_PlusY_Front",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_B_MinusY_Front",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_Glazing_Body_Left1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_Glazing_Body_Right1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_MinusY_ForwardQuarter",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_MinusY_Driver",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_PlusY_ForwardQuarter",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_PlusY_Driver",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_Front_Centre",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_Front_Left",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_Front_Right",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_MinusY_Door",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_A_PlusY_Door",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2595",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2594",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2593",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2592",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2590",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12WiperAMinusY",
+      "shape_kind": "Compound",
+      "solids": 2,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12WiperBMinusY",
+      "shape_kind": "Compound",
+      "solids": 2,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2596",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealA2597",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishNoseRailAMinusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishLampIronAMinusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishNoseRailAPlusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishLampIronAPlusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftEave02Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftEave04Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftEave06Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftMidUpperBInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "LeftTallVentInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightEave01Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightEave03Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightEave05Insert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightMidUpperBInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RightTallVentInsert",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "BodyFinishedNativeDetails",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "RoofFinishedNativeDetails",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_B_L1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_B_L2",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_B_R1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Nose_Grille_B_R2",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Key__1_1",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Key_1_1",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Chassis_A_Final",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Sideframe_A_Right",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Sideframe_B_Right",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "TankModule",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12DonorBonnetBeamB",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Buffer_A_Right",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Buffer_B_Left",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Cab_B_Interior",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R03_RightNameplateLettered",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R08BeamDetailB",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R09UnderframePanelALeft",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R09UnderframePanelBLeft",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_A_Left_Inner",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_A_Right_Outer",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_B_Left_Outer",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R10Brake_Cylinder_B_Right_Inner",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_A_Bearing_Keeper",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_A_Coupler_Arm",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_B_Bearing_Keeper",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_Bogie_B_Coupler_Arm",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11RevisedPivot_Bridge_A",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12HornAL",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12HornBR",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FaceEquipmentB",
+      "shape_kind": "Compound",
+      "solids": 26,
+      "valid": true,
+      "extended_pass": false,
+      "details": "BOP check found the following errors:\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Vertex: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Solid: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\n"
+    },
+    {
+      "name": "R11_A_Wheel_0__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_ThrustSpacer_0__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Bearing_0_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Axle_1",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Bearing_1__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Wheel_1_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_ThrustSpacer_1_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Wheel_2__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_ThrustSpacer_2__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Bearing_2_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2KeeperScrew__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2BolsterScrew__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2KeeperScrew_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2BolsterScrew_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M2CouplerScrew",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_Sleeve",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_PTFEWasherModified",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_A_M3ButtonScrewEnvelope",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Wheel_0__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_ThrustSpacer_0__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Bearing_0_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Axle_1",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Bearing_1__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Wheel_1_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_ThrustSpacer_1_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Wheel_2__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_ThrustSpacer_2__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Bearing_2_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2KeeperScrew__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2BolsterScrew__1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2KeeperScrew_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2BolsterScrew_1",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M2CouplerScrew",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_Sleeve",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_PTFEWasherModified",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R11_B_M3ButtonScrewEnvelope",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_A_MinusY_Rear",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_A_PlusY_Rear",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_B_PlusY_Rear",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_DoorRail_B_MinusY_Rear",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_Glazing_Body_Left2",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "Finish_Glazing_Body_Right2",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_PlusY_ForwardQuarter",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_PlusY_Driver",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_MinusY_ForwardQuarter",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_MinusY_Driver",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_Front_Centre",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_Front_Left",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_Front_Right",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_PlusY_Door",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12_Finish_Glazing_B_MinusY_Door",
+      "shape_kind": "Solid",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2595",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2594",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2593",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2592",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2590",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12WiperAPlusY",
+      "shape_kind": "Compound",
+      "solids": 2,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12WiperBPlusY",
+      "shape_kind": "Compound",
+      "solids": 2,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2596",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishCabSealB2597",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishNoseRailBPlusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishLampIronBPlusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishNoseRailBMinusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    },
+    {
+      "name": "R12FinishLampIronBMinusY",
+      "shape_kind": "Compound",
+      "solids": 1,
+      "valid": true,
+      "extended_pass": true,
+      "details": ""
+    }
+  ],
+  "face_fitting_contact_census": {
+    "A": [
+      [
+        "R12FaceACentrePlate",
+        "R12FaceAHeadcodeLip",
+        4.111196688526718,
+        0.0
+      ],
+      [
+        "R12FaceACentrePlate",
+        "R12FaceAMarkerLeft",
+        0.12464268853106167,
+        0.0
+      ],
+      [
+        "R12FaceACentrePlate",
+        "R12FaceAMarkerRight",
+        0.12464268853106167,
+        0.0
+      ],
+      [
+        "R12FaceAMarkerLeft",
+        "R12FaceAUpperMarkerTabLeft",
+        0.005008293060193652,
+        0.0
+      ],
+      [
+        "R12FaceAMarkerRight",
+        "R12FaceAUpperMarkerTabRight",
+        0.005008293060193661,
+        0.0
+      ],
+      [
+        "R12FaceATailLeft",
+        "R12FaceATailSurroundLeft",
+        0.6964671184321624,
+        0.0
+      ],
+      [
+        "R12FaceATailRight",
+        "R12FaceATailSurroundRight",
+        0.6964667133734759,
+        0.0
+      ],
+      [
+        "R12FaceALowerAccessCover",
+        "R12FaceACoverFastener1",
+        0.0070685834705786375,
+        0.0
+      ],
+      [
+        "R12FaceALowerAccessCover",
+        "R12FaceACoverFastener2",
+        0.0070685834705786375,
+        0.0
+      ],
+      [
+        "R12FaceALowerAccessCover",
+        "R12FaceACoverFastener3",
+        0.0070685834705786375,
+        0.0
+      ],
+      [
+        "R12FaceALowerAccessCover",
+        "R12FaceACoverFastener4",
+        0.0070685834705786375,
+        0.0
+      ],
+      [
+        "R12FaceALeftLampIronPad",
+        "R12FaceALeftIronPadBolt1",
+        0.005066407475025648,
+        0.0
+      ],
+      [
+        "R12FaceALeftLampIronPad",
+        "R12FaceALeftIronPadBolt2",
+        0.005284532533423538,
+        0.0
+      ],
+      [
+        "R12FaceARightLampIronPad",
+        "R12FaceARightIronPadBolt1",
+        0.005066407252071552,
+        0.0
+      ],
+      [
+        "R12FaceARightLampIronPad",
+        "R12FaceARightIronPadBolt2",
+        0.005284532473711626,
+        0.0
+      ]
+    ],
+    "B": [
+      [
+        "R12FaceBCentrePlate",
+        "R12FaceBHeadcodeLip",
+        4.11119668852673,
+        0.0
+      ],
+      [
+        "R12FaceBCentrePlate",
+        "R12FaceBMarkerLeft",
+        0.12464268853106167,
+        0.0
+      ],
+      [
+        "R12FaceBCentrePlate",
+        "R12FaceBMarkerRight",
+        0.12464268853106167,
+        0.0
+      ],
+      [
+        "R12FaceBMarkerLeft",
+        "R12FaceBUpperMarkerTabLeft",
+        0.005008293060193528,
+        0.0
+      ],
+      [
+        "R12FaceBMarkerLeft",
+        "R12FaceBLowerMarkerTabLeft",
+        0.005008293060193645,
+        0.0
+      ],
+      [
+        "R12FaceBMarkerRight",
+        "R12FaceBUpperMarkerTabRight",
+        0.005008293060193595,
+        0.0
+      ],
+      [
+        "R12FaceBMarkerRight",
+        "R12FaceBLowerMarkerTabRight",
+        0.005008293060193636,
+        0.0
+      ],
+      [
+        "R12FaceBTailLeft",
+        "R12FaceBTailSurroundLeft",
+        0.6964671184321625,
+        0.0
+      ],
+      [
+        "R12FaceBTailRight",
+        "R12FaceBTailSurroundRight",
+        0.6964667133734759,
+        0.0
+      ],
+      [
+        "R12FaceBLowerAccessCover",
+        "R12FaceBCoverFastener1",
+        0.007068583470578638,
+        0.0
+      ],
+      [
+        "R12FaceBLowerAccessCover",
+        "R12FaceBCoverFastener2",
+        0.007068583470578638,
+        0.0
+      ],
+      [
+        "R12FaceBLowerAccessCover",
+        "R12FaceBCoverFastener3",
+        0.007068583470578638,
+        0.0
+      ],
+      [
+        "R12FaceBLowerAccessCover",
+        "R12FaceBCoverFastener4",
+        0.007068583470578638,
+        0.0
+      ],
+      [
+        "R12FaceBLeftLampIronPad",
+        "R12FaceBLeftIronPadBolt1",
+        0.00506640747502563,
+        0.0
+      ],
+      [
+        "R12FaceBLeftLampIronPad",
+        "R12FaceBLeftIronPadBolt2",
+        0.005284532533423539,
+        0.0
+      ],
+      [
+        "R12FaceBRightLampIronPad",
+        "R12FaceBRightIronPadBolt1",
+        0.005066407252071551,
+        0.0
+      ],
+      [
+        "R12FaceBRightLampIronPad",
+        "R12FaceBRightIronPadBolt2",
+        0.005284532473711626,
+        0.0
+      ]
+    ]
+  }
+}

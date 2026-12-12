@@ -1,0 +1,645 @@
+{
+  "master_name": "Class97302_Native_Modular_R13.FCStd",
+  "master_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "FreeCAD": [
+    "1",
+    "1",
+    "4"
+  ],
+  "OCCT": "7.8.1",
+  "parameter": "R13BridgeMountSettings.FixingHalfCentres",
+  "measurement": "Cylinder axes read from cylindrical bore faces in both finished bridge and chassis solids. Screw cutter, hexagonal nut trap cutter and matching nut boss stock independently measured at their solid centroids. XY dimensions in millimetres.",
+  "baseline_recompute": 0,
+  "baseline": {
+    "parameter_mm": 11.75,
+    "fixings": {
+      "AL": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            74.3333333333335,
+            -11.75
+          ],
+          "finished_chassis_bore": [
+            74.3333333333335,
+            -11.75
+          ],
+          "screw_tool": [
+            74.3333333333335,
+            -11.75
+          ],
+          "nut_trap_tool": [
+            74.3333333333335,
+            -11.75
+          ],
+          "nut_boss_stock": [
+            74.3333333333335,
+            -11.75
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "AR": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            74.3333333333335,
+            11.75
+          ],
+          "finished_chassis_bore": [
+            74.3333333333335,
+            11.75
+          ],
+          "screw_tool": [
+            74.3333333333335,
+            11.75
+          ],
+          "nut_trap_tool": [
+            74.3333333333335,
+            11.75
+          ],
+          "nut_boss_stock": [
+            74.3333333333335,
+            11.750000000000002
+          ]
+        },
+        "maximum_misalignment_mm": 1.7763568394002505e-15
+      },
+      "BL": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "finished_chassis_bore": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "screw_tool": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "nut_trap_tool": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "nut_boss_stock": [
+            -74.3333333333335,
+            -11.75
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "BR": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            -74.3333333333335,
+            11.75
+          ],
+          "finished_chassis_bore": [
+            -74.3333333333335,
+            11.75
+          ],
+          "screw_tool": [
+            -74.3333333333335,
+            11.75
+          ],
+          "nut_trap_tool": [
+            -74.3333333333335,
+            11.75
+          ],
+          "nut_boss_stock": [
+            -74.3333333333335,
+            11.750000000000002
+          ]
+        },
+        "maximum_misalignment_mm": 1.7763568394002505e-15
+      }
+    },
+    "ordinary": {
+      "R11RevisedPivot_Bridge_A": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 904.3163154725173
+      },
+      "Chassis_A_Final": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 3031.190399354665
+      },
+      "BridgeFixHoleBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.02570743323924
+      },
+      "BridgeNutBossBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      },
+      "BridgeFixHoleBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239244
+      },
+      "BridgeNutBossBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      },
+      "R11RevisedPivot_Bridge_B": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 904.3163154725173
+      },
+      "Chassis_B_Final": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 3131.5903993544507
+      },
+      "BridgeFixHoleAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.02570743323924
+      },
+      "BridgeNutBossAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      },
+      "BridgeFixHoleAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239244
+      },
+      "BridgeNutBossAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      }
+    },
+    "native_errors": []
+  },
+  "trial_recompute": 52,
+  "trial": {
+    "parameter_mm": 11.85,
+    "fixings": {
+      "AL": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            74.3333333333335,
+            -11.85
+          ],
+          "finished_chassis_bore": [
+            74.3333333333335,
+            -11.85
+          ],
+          "screw_tool": [
+            74.3333333333335,
+            -11.85
+          ],
+          "nut_trap_tool": [
+            74.3333333333335,
+            -11.85
+          ],
+          "nut_boss_stock": [
+            74.3333333333335,
+            -11.85
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "AR": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            74.3333333333335,
+            11.85
+          ],
+          "finished_chassis_bore": [
+            74.3333333333335,
+            11.85
+          ],
+          "screw_tool": [
+            74.3333333333335,
+            11.85
+          ],
+          "nut_trap_tool": [
+            74.3333333333335,
+            11.85
+          ],
+          "nut_boss_stock": [
+            74.3333333333335,
+            11.85
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "BL": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            -74.3333333333335,
+            -11.85
+          ],
+          "finished_chassis_bore": [
+            -74.3333333333335,
+            -11.85
+          ],
+          "screw_tool": [
+            -74.3333333333335,
+            -11.85
+          ],
+          "nut_trap_tool": [
+            -74.3333333333335,
+            -11.85
+          ],
+          "nut_boss_stock": [
+            -74.3333333333335,
+            -11.85
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "BR": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            -74.3333333333335,
+            11.85
+          ],
+          "finished_chassis_bore": [
+            -74.3333333333335,
+            11.85
+          ],
+          "screw_tool": [
+            -74.3333333333335,
+            11.85
+          ],
+          "nut_trap_tool": [
+            -74.3333333333335,
+            11.85
+          ],
+          "nut_boss_stock": [
+            -74.3333333333335,
+            11.85
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      }
+    },
+    "ordinary": {
+      "R11RevisedPivot_Bridge_A": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 904.3163154725173
+      },
+      "Chassis_A_Final": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 3030.1999885706
+      },
+      "BridgeFixHoleBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239244
+      },
+      "BridgeNutBossBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000002
+      },
+      "BridgeFixHoleBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239248
+      },
+      "BridgeNutBossBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000002
+      },
+      "R11RevisedPivot_Bridge_B": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 904.3163154725173
+      },
+      "Chassis_B_Final": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 3130.599988570374
+      },
+      "BridgeFixHoleAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.02570743323924
+      },
+      "BridgeNutBossAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000002
+      },
+      "BridgeFixHoleAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239244
+      },
+      "BridgeNutBossAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000002
+      }
+    },
+    "native_errors": []
+  },
+  "restore_recompute": 52,
+  "restored": {
+    "parameter_mm": 11.75,
+    "fixings": {
+      "AL": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            74.3333333333335,
+            -11.75
+          ],
+          "finished_chassis_bore": [
+            74.3333333333335,
+            -11.75
+          ],
+          "screw_tool": [
+            74.3333333333335,
+            -11.75
+          ],
+          "nut_trap_tool": [
+            74.3333333333335,
+            -11.75
+          ],
+          "nut_boss_stock": [
+            74.3333333333335,
+            -11.75
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "AR": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            74.3333333333335,
+            11.75
+          ],
+          "finished_chassis_bore": [
+            74.3333333333335,
+            11.75
+          ],
+          "screw_tool": [
+            74.3333333333335,
+            11.75
+          ],
+          "nut_trap_tool": [
+            74.3333333333335,
+            11.75
+          ],
+          "nut_boss_stock": [
+            74.3333333333335,
+            11.750000000000002
+          ]
+        },
+        "maximum_misalignment_mm": 1.7763568394002505e-15
+      },
+      "BL": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "finished_chassis_bore": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "screw_tool": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "nut_trap_tool": [
+            -74.3333333333335,
+            -11.75
+          ],
+          "nut_boss_stock": [
+            -74.3333333333335,
+            -11.75
+          ]
+        },
+        "maximum_misalignment_mm": 0.0
+      },
+      "BR": {
+        "axes_x_y_mm": {
+          "finished_bridge_bore": [
+            -74.3333333333335,
+            11.75
+          ],
+          "finished_chassis_bore": [
+            -74.3333333333335,
+            11.75
+          ],
+          "screw_tool": [
+            -74.3333333333335,
+            11.75
+          ],
+          "nut_trap_tool": [
+            -74.3333333333335,
+            11.75
+          ],
+          "nut_boss_stock": [
+            -74.3333333333335,
+            11.750000000000002
+          ]
+        },
+        "maximum_misalignment_mm": 1.7763568394002505e-15
+      }
+    },
+    "ordinary": {
+      "R11RevisedPivot_Bridge_A": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 904.3163154725173
+      },
+      "Chassis_A_Final": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 3031.1903993546653
+      },
+      "BridgeFixHoleBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.02570743323924
+      },
+      "BridgeNutBossBL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      },
+      "BridgeFixHoleBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239244
+      },
+      "BridgeNutBossBR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      },
+      "R11RevisedPivot_Bridge_B": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 904.3163154725173
+      },
+      "Chassis_B_Final": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 3131.5903993544507
+      },
+      "BridgeFixHoleAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.02570743323924
+      },
+      "BridgeNutBossAL": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      },
+      "BridgeFixHoleAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 70.63085683433249
+      },
+      "BridgeNutPocketAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 29.025707433239244
+      },
+      "BridgeNutBossAR": {
+        "single_positive_valid_solid": true,
+        "volume_mm3": 84.24000000000004
+      }
+    },
+    "native_errors": []
+  },
+  "movements": {
+    "AL": {
+      "expected_dy_mm": -0.1,
+      "actual_dx_dy_mm": {
+        "finished_bridge_bore": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "finished_chassis_bore": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "screw_tool": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "nut_trap_tool": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "nut_boss_stock": [
+          0.0,
+          -0.09999999999999964
+        ]
+      },
+      "maximum_restoration_error_mm": 0.0,
+      "pass": true
+    },
+    "AR": {
+      "expected_dy_mm": 0.1,
+      "actual_dx_dy_mm": {
+        "finished_bridge_bore": [
+          0.0,
+          0.09999999999999964
+        ],
+        "finished_chassis_bore": [
+          0.0,
+          0.09999999999999964
+        ],
+        "screw_tool": [
+          0.0,
+          0.09999999999999964
+        ],
+        "nut_trap_tool": [
+          0.0,
+          0.09999999999999964
+        ],
+        "nut_boss_stock": [
+          0.0,
+          0.09999999999999787
+        ]
+      },
+      "maximum_restoration_error_mm": 0.0,
+      "pass": true
+    },
+    "BL": {
+      "expected_dy_mm": -0.1,
+      "actual_dx_dy_mm": {
+        "finished_bridge_bore": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "finished_chassis_bore": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "screw_tool": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "nut_trap_tool": [
+          0.0,
+          -0.09999999999999964
+        ],
+        "nut_boss_stock": [
+          0.0,
+          -0.09999999999999964
+        ]
+      },
+      "maximum_restoration_error_mm": 0.0,
+      "pass": true
+    },
+    "BR": {
+      "expected_dy_mm": 0.1,
+      "actual_dx_dy_mm": {
+        "finished_bridge_bore": [
+          0.0,
+          0.09999999999999964
+        ],
+        "finished_chassis_bore": [
+          0.0,
+          0.09999999999999964
+        ],
+        "screw_tool": [
+          0.0,
+          0.09999999999999964
+        ],
+        "nut_trap_tool": [
+          0.0,
+          0.09999999999999964
+        ],
+        "nut_boss_stock": [
+          0.0,
+          0.09999999999999787
+        ]
+      },
+      "maximum_restoration_error_mm": 0.0,
+      "pass": true
+    }
+  },
+  "maximum_restored_volume_delta_mm3": 4.547473508864641e-13,
+  "saved_file_sha256_after": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "master_bytes_unchanged": true,
+  "pass": true
+}

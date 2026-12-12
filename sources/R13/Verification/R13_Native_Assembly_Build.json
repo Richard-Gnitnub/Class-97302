@@ -1,0 +1,14 @@
+{
+  "ordinary_recompute": 0,
+  "native_errors": [],
+  "source": "Class97302_Native_Modular_R13.FCStd",
+  "providers": 4362,
+  "appearance_resources": 9178,
+  "fitted_new": [],
+  "retired": [],
+  "native_bytes_preserved": true,
+  "release_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "preceding_assembly_sha256": "6bad42ea3d7cf4bc3f3b550fb0456e1228f695cee0b6031f81b3804f845148ad",
+  "change": "Adjusted the two native pivot bridges and both chassis fixing centres. The same 220 native parts drive the assembled and exploded views. All mesh files, service checks and views in the release refer to the revised assembly.",
+  "origin": "The first R13 trim comes from the supplied candidate macro, with the native group transfer corrected before saving. The R13 reconstruction scripts then modify donor parent features and add serviceable hardware and geometry."
+}

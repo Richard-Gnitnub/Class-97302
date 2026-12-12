@@ -1,0 +1,1510 @@
+{
+  "release_file": "Class97302_Native_Modular_R13.FCStd",
+  "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "FreeCAD": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "OpenCASCADE": "7.8.1",
+  "units": "millimetres",
+  "physical_trials": "Outstanding",
+  "full_document_recompute_count": 0,
+  "forced_tip_recompute_count": 0,
+  "native_errors": [],
+  "fitted_shapes": [
+    {
+      "part": "LeftEave01Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 24.53892631026757
+    },
+    {
+      "part": "LeftEave02Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 44.37884071136901
+    },
+    {
+      "part": "LeftEave03Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 40.56347255731096
+    },
+    {
+      "part": "LeftEave04Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 42.08961981893413
+    },
+    {
+      "part": "LeftEave05Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 22.2497054178328
+    },
+    {
+      "part": "LeftEave06Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 38.846556887984796
+    },
+    {
+      "part": "LeftMidUpperAInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 79.34950499999995
+    },
+    {
+      "part": "LeftMidUpperBInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 76.05026550000005
+    },
+    {
+      "part": "LeftMidLowerInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 76.13406524999994
+    },
+    {
+      "part": "LeftTallVentInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 72.21394649999986
+    },
+    {
+      "part": "LeftRadiatorInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 328.8534854067777
+    },
+    {
+      "part": "RightEave01Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 21.48658652773342
+    },
+    {
+      "part": "RightEave02Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 42.08953091676169
+    },
+    {
+      "part": "RightEave03Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 40.94492289514899
+    },
+    {
+      "part": "RightEave04Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.70799490955749
+    },
+    {
+      "part": "RightEave05Insert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 42.47106692396598
+    },
+    {
+      "part": "RightMidUpperAInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 79.34950499999985
+    },
+    {
+      "part": "RightMidUpperBInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 76.0502655
+    },
+    {
+      "part": "RightMidLowerInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 76.13406525000005
+    },
+    {
+      "part": "RightTallVentInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 72.21394649999976
+    },
+    {
+      "part": "RightRadiatorInsert",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 328.85348540677677
+    },
+    {
+      "part": "BodyFinishedNativeDetails",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 9853.581744823303
+    },
+    {
+      "part": "RoofFanGrilleNative",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 235.9306320925666
+    },
+    {
+      "part": "RoofFinishedNativeDetails",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4578.002467996362
+    },
+    {
+      "part": "Nose_Grille_A_L1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34.94192000000004
+    },
+    {
+      "part": "Nose_Grille_B_L1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34.94192
+    },
+    {
+      "part": "Nose_Grille_A_L2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34.94192000000001
+    },
+    {
+      "part": "Nose_Grille_B_L2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34.94192000000017
+    },
+    {
+      "part": "Nose_Grille_A_R1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 62.559999999999626
+    },
+    {
+      "part": "Nose_Grille_B_R1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 62.55999999999969
+    },
+    {
+      "part": "Nose_Grille_A_R2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 62.5599999999997
+    },
+    {
+      "part": "Nose_Grille_B_R2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 62.559999999999704
+    },
+    {
+      "part": "Key__1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 23.039999999999996
+    },
+    {
+      "part": "Key__1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 23.039999999999996
+    },
+    {
+      "part": "Key_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 23.039999999999996
+    },
+    {
+      "part": "Key_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 23.039999999999996
+    },
+    {
+      "part": "Chassis_B_Final",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 3131.5903993544507
+    },
+    {
+      "part": "Chassis_A_Final",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 3031.190399354665
+    },
+    {
+      "part": "Common_Motor_Tray",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 3646.573810692056
+    },
+    {
+      "part": "Sideframe_A_Right",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 745.3837926195305
+    },
+    {
+      "part": "Sideframe_A_Left",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 745.38379261953
+    },
+    {
+      "part": "Sideframe_B_Right",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 745.38379261953
+    },
+    {
+      "part": "Sideframe_B_Left",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 745.3837926195305
+    },
+    {
+      "part": "TankModule",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 5285.306941100404
+    },
+    {
+      "part": "R12DonorBonnetBeamA",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 284.73213560912325,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12DonorBonnetBeamB",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 284.7321356091232,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "Buffer_A_Left",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 52.53644553893713
+    },
+    {
+      "part": "Buffer_A_Right",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 52.53644553893714
+    },
+    {
+      "part": "Buffer_B_Right",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 52.53644553893713
+    },
+    {
+      "part": "Buffer_B_Left",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 52.53644553893713
+    },
+    {
+      "part": "Cab_A_Interior",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1085.9600000000012
+    },
+    {
+      "part": "Cab_B_Interior",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1085.9600000000012
+    },
+    {
+      "part": "R03_LeftNameplateLettered",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 32.825732240573814
+    },
+    {
+      "part": "R03_RightNameplateLettered",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 32.3217597040733
+    },
+    {
+      "part": "R08BeamDetailA",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 26.956224218593192
+    },
+    {
+      "part": "R08BeamDetailB",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 26.956224218593192
+    },
+    {
+      "part": "R09UnderframePanelARight",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 178.02962198397938
+    },
+    {
+      "part": "R09UnderframePanelALeft",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 178.02962198397938
+    },
+    {
+      "part": "R09UnderframePanelBRight",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 207.5099215172925
+    },
+    {
+      "part": "R09UnderframePanelBLeft",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 207.5099215172925
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Left_Outer",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.73589246368683
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Left_Inner",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.73589246368682
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Right_Inner",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.735892463686824
+    },
+    {
+      "part": "R10Brake_Cylinder_A_Right_Outer",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.73589246368683
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Left_Inner",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.73589246368684
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Left_Outer",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.735892463686774
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Right_Outer",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.73589246368681
+    },
+    {
+      "part": "R10Brake_Cylinder_B_Right_Inner",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46.73589246368684
+    },
+    {
+      "part": "R11_Bogie_A_Carrier",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2036.2440303319784
+    },
+    {
+      "part": "R11_Bogie_A_Bearing_Keeper",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1683.0670828899422
+    },
+    {
+      "part": "R11_Bogie_A_Pivot_Bolster",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 964.5862304409319
+    },
+    {
+      "part": "R11_Bogie_A_Coupler_Arm",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 283.7809874312552
+    },
+    {
+      "part": "R11_Bogie_B_Carrier",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2036.2440303319784
+    },
+    {
+      "part": "R11_Bogie_B_Bearing_Keeper",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1683.0670828899415
+    },
+    {
+      "part": "R11_Bogie_B_Pivot_Bolster",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 964.5862304409319
+    },
+    {
+      "part": "R11_Bogie_B_Coupler_Arm",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 283.7809874312552
+    },
+    {
+      "part": "R11RevisedPivot_Bridge_B",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 904.3163154725173
+    },
+    {
+      "part": "R11RevisedPivot_Bridge_A",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 904.3163154725173
+    },
+    {
+      "part": "R13RetainedCabA",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4299.180926081713,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12HornAL",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.8689536371879385
+    },
+    {
+      "part": "R12HornAR",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.868953630737692
+    },
+    {
+      "part": "R13RetainedCabB",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4299.180926081716,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12HornBL",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.8689536371879387
+    },
+    {
+      "part": "R12HornBR",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.8689536307376915
+    },
+    {
+      "part": "R12FaceEquipmentA",
+      "valid": true,
+      "solid_count": 9,
+      "volume_mm3": 117.61121904740031
+    },
+    {
+      "part": "R12FaceEquipmentB",
+      "valid": true,
+      "solid_count": 9,
+      "volume_mm3": 117.6528833559249
+    },
+    {
+      "part": "R13BonnetA",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2381.8864340162395,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R13BonnetB",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2381.886434016238,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R13BonnetPinAPlusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.0744246875277073,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R13BonnetPinAMinusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.0744246875277073,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R13BonnetPinBPlusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.0744246875277073,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R13BonnetPinBMinusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.0744246875277073,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R11_A_Axle_0",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 70.37167544041137
+    },
+    {
+      "part": "R11_A_Wheel_0__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.49401348063947
+    },
+    {
+      "part": "R11_A_Bearing_0__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836604
+    },
+    {
+      "part": "R11_A_ThrustSpacer_0__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.676244241776806
+    },
+    {
+      "part": "R11_A_Wheel_0_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.49401348063947
+    },
+    {
+      "part": "R11_A_Bearing_0_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836604
+    },
+    {
+      "part": "R11_A_ThrustSpacer_0_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768066
+    },
+    {
+      "part": "R11_A_Axle_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 70.37167544041144
+    },
+    {
+      "part": "R11_A_Wheel_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806394
+    },
+    {
+      "part": "R11_A_Bearing_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.233403578366
+    },
+    {
+      "part": "R11_A_ThrustSpacer_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.5688328313864064
+    },
+    {
+      "part": "R11_A_Wheel_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806393
+    },
+    {
+      "part": "R11_A_Bearing_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.233403578366
+    },
+    {
+      "part": "R11_A_ThrustSpacer_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.5688328313864064
+    },
+    {
+      "part": "R11_A_Axle_2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 70.37167544041144
+    },
+    {
+      "part": "R11_A_Wheel_2__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806393
+    },
+    {
+      "part": "R11_A_Bearing_2__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.233403578366
+    },
+    {
+      "part": "R11_A_ThrustSpacer_2__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768133
+    },
+    {
+      "part": "R11_A_Wheel_2_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806393
+    },
+    {
+      "part": "R11_A_Bearing_2_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.233403578366
+    },
+    {
+      "part": "R11_A_ThrustSpacer_2_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768133
+    },
+    {
+      "part": "R11_A_M2KeeperScrew__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 47.81504018763665
+    },
+    {
+      "part": "R11_A_M2KeeperNut__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_A_M2BolsterScrew__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.531854880457075
+    },
+    {
+      "part": "R11_A_M2BolsterNut__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_A_M2KeeperScrew_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 47.815040187636676
+    },
+    {
+      "part": "R11_A_M2KeeperNut_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_A_M2BolsterScrew_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.531854880457075
+    },
+    {
+      "part": "R11_A_M2BolsterNut_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_A_M2CouplerScrew",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 31.357021673643114
+    },
+    {
+      "part": "R11_A_M2CouplerNut",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.143702091137946
+    },
+    {
+      "part": "R11_A_Sleeve",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 24.655219145372673
+    },
+    {
+      "part": "R11_A_SteelWasher",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 15.221016406642553
+    },
+    {
+      "part": "R11_A_PTFEWasherModified",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 12.31504320207199
+    },
+    {
+      "part": "R11_A_M3Nut",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 45.908843985365394
+    },
+    {
+      "part": "R11_A_M3ButtonScrewEnvelope",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 112.78985214826244
+    },
+    {
+      "part": "R11_B_Axle_0",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 70.37167544041132
+    },
+    {
+      "part": "R11_B_Wheel_0__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.49401348063947
+    },
+    {
+      "part": "R11_B_Bearing_0__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836604
+    },
+    {
+      "part": "R11_B_ThrustSpacer_0__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768066
+    },
+    {
+      "part": "R11_B_Wheel_0_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806394
+    },
+    {
+      "part": "R11_B_Bearing_0_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836605
+    },
+    {
+      "part": "R11_B_ThrustSpacer_0_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768058
+    },
+    {
+      "part": "R11_B_Axle_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 70.37167544041144
+    },
+    {
+      "part": "R11_B_Wheel_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.49401348063935
+    },
+    {
+      "part": "R11_B_Bearing_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836601
+    },
+    {
+      "part": "R11_B_ThrustSpacer_1__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.5688328313864068
+    },
+    {
+      "part": "R11_B_Wheel_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806394
+    },
+    {
+      "part": "R11_B_Bearing_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.233403578366
+    },
+    {
+      "part": "R11_B_ThrustSpacer_1_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.5688328313864068
+    },
+    {
+      "part": "R11_B_Axle_2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 70.37167544041144
+    },
+    {
+      "part": "R11_B_Wheel_2__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.49401348063935
+    },
+    {
+      "part": "R11_B_Bearing_2__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836601
+    },
+    {
+      "part": "R11_B_ThrustSpacer_2__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768133
+    },
+    {
+      "part": "R11_B_Wheel_2_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 385.4940134806394
+    },
+    {
+      "part": "R11_B_Bearing_2_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.23340357836601
+    },
+    {
+      "part": "R11_B_ThrustSpacer_2_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.6762442417768133
+    },
+    {
+      "part": "R11_B_M2KeeperScrew__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 47.81504018763665
+    },
+    {
+      "part": "R11_B_M2KeeperNut__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_B_M2BolsterScrew__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.531854880457075
+    },
+    {
+      "part": "R11_B_M2BolsterNut__1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_B_M2KeeperScrew_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 47.815040187636676
+    },
+    {
+      "part": "R11_B_M2KeeperNut_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_B_M2BolsterScrew_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 41.531854880457075
+    },
+    {
+      "part": "R11_B_M2BolsterNut_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.14370209113796
+    },
+    {
+      "part": "R11_B_M2CouplerScrew",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 31.35702167364311
+    },
+    {
+      "part": "R11_B_M2CouplerNut",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 17.143702091137946
+    },
+    {
+      "part": "R11_B_Sleeve",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 24.655219145372673
+    },
+    {
+      "part": "R11_B_SteelWasher",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 15.221016406642553
+    },
+    {
+      "part": "R11_B_PTFEWasherModified",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 12.31504320207199
+    },
+    {
+      "part": "R11_B_M3Nut",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 45.908843985365394
+    },
+    {
+      "part": "R11_B_M3ButtonScrewEnvelope",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 112.78985214826247
+    },
+    {
+      "part": "Finish_DoorRail_A_MinusY_Front",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.7547137386569571
+    },
+    {
+      "part": "Finish_DoorRail_A_MinusY_Rear",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.7547137396877353
+    },
+    {
+      "part": "Finish_DoorRail_A_PlusY_Front",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.7547137214511497
+    },
+    {
+      "part": "Finish_DoorRail_A_PlusY_Rear",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.75471372145115
+    },
+    {
+      "part": "Finish_DoorRail_B_PlusY_Front",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.754713738656958
+    },
+    {
+      "part": "Finish_DoorRail_B_PlusY_Rear",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.754713739687736
+    },
+    {
+      "part": "Finish_DoorRail_B_MinusY_Front",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.7547137214511503
+    },
+    {
+      "part": "Finish_DoorRail_B_MinusY_Rear",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1.7547137214511501
+    },
+    {
+      "part": "Finish_Glazing_Body_Left1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.8031897666565904
+    },
+    {
+      "part": "Finish_Glazing_Body_Left2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.803189766656569
+    },
+    {
+      "part": "Finish_Glazing_Body_Right1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.8031897666565784
+    },
+    {
+      "part": "Finish_Glazing_Body_Right2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.8031897666566645
+    },
+    {
+      "part": "R12_Finish_Glazing_A_MinusY_ForwardQuarter",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.914359190356019,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_PlusY_ForwardQuarter",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.914359190356019,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_MinusY_Driver",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 14.36462384649175,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_PlusY_Driver",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 14.364623846491748,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_PlusY_ForwardQuarter",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.914359190356004,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_MinusY_ForwardQuarter",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.914359190356004,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_PlusY_Driver",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 14.364623846491694,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_MinusY_Driver",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 14.364623846491693,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_Front_Centre",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 20.285231582387294,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_Front_Centre",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 20.285231582387297,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_Front_Left",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 15.55169488467123,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_Front_Left",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 15.551694884671232,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_Front_Right",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 15.551694884671255,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_Front_Right",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 15.551694884671257,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_MinusY_Door",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 6.538873192786047,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_PlusY_Door",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 6.538873192786046,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_A_PlusY_Door",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 6.5388731927860455,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12_Finish_Glazing_B_MinusY_Door",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 6.5388731927860455,
+      "extended_bop": "PASS"
+    },
+    {
+      "part": "R12FinishCabSealA2595",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.5610228619670039
+    },
+    {
+      "part": "R12FinishCabSealB2595",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.5610228619670057
+    },
+    {
+      "part": "R12FinishCabSealA2594",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.5629019999411904
+    },
+    {
+      "part": "R12FinishCabSealB2594",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.5629019999411922
+    },
+    {
+      "part": "R12FinishCabSealA2593",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.7515698773932273
+    },
+    {
+      "part": "R12FinishCabSealB2593",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.7515698773932282
+    },
+    {
+      "part": "R12FinishCabSealA2592",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.41591371887313544
+    },
+    {
+      "part": "R12FinishCabSealB2592",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.41591371887314876
+    },
+    {
+      "part": "R12FinishCabSealA2590",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.4159137551681824
+    },
+    {
+      "part": "R12FinishCabSealB2590",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.41591375516818774
+    },
+    {
+      "part": "R12WiperAMinusY",
+      "valid": true,
+      "solid_count": 2,
+      "volume_mm3": 0.35592022427251924
+    },
+    {
+      "part": "R12WiperAPlusY",
+      "valid": true,
+      "solid_count": 2,
+      "volume_mm3": 0.3559202242725191
+    },
+    {
+      "part": "R12WiperBMinusY",
+      "valid": true,
+      "solid_count": 2,
+      "volume_mm3": 0.35592022427251924
+    },
+    {
+      "part": "R12WiperBPlusY",
+      "valid": true,
+      "solid_count": 2,
+      "volume_mm3": 0.35592022427251935
+    },
+    {
+      "part": "R12FinishCabSealA2596",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.32998594062746056
+    },
+    {
+      "part": "R12FinishCabSealB2596",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.32998594062746145
+    },
+    {
+      "part": "R12FinishCabSealA2597",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.3244877334711511
+    },
+    {
+      "part": "R12FinishCabSealB2597",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.3244877334711551
+    },
+    {
+      "part": "R12FinishNoseRailAMinusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.2876285647819072
+    },
+    {
+      "part": "R12FinishNoseRailBPlusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.2876285647819077
+    },
+    {
+      "part": "R12FinishLampIronAMinusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.439284959209476
+    },
+    {
+      "part": "R12FinishLampIronBPlusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.439284959209476
+    },
+    {
+      "part": "R12FinishNoseRailAPlusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.2876285408052235
+    },
+    {
+      "part": "R12FinishNoseRailBMinusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.287628540805223
+    },
+    {
+      "part": "R12FinishLampIronAPlusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.4392849592094746
+    },
+    {
+      "part": "R12FinishLampIronBMinusY",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.4392849592094746
+    }
+  ],
+  "ordinary_failures": [],
+  "extended_failures": [],
+  "extended_count": 28,
+  "presentation": {
+    "fitted_shapes": 220,
+    "exploded_instances": 220,
+    "panes": 18
+  },
+  "engineering_trials": [
+    {
+      "property": "R13SillSettings.LateralAllowance",
+      "original_mm": 0.0,
+      "trial_mm": 0.05,
+      "initial_volumes": {
+        "R13RetainedCabA": 4299.180926081713,
+        "R13RetainedCabB": 4299.180926081716
+      },
+      "trial_volumes": {
+        "R13RetainedCabA": 4300.879356595661,
+        "R13RetainedCabB": 4300.8793565956585
+      },
+      "restored_volumes": {
+        "R13RetainedCabA": 4299.175788309199,
+        "R13RetainedCabB": 4299.1757883092005
+      },
+      "recomputed_count": [
+        30,
+        30
+      ],
+      "errors": [],
+      "passed": true,
+      "two_way_material_comparisons": {
+        "R13RetainedCabA": {
+          "end": "A",
+          "all_vertices_have_unique_partner": true,
+          "max_vertex_distance_mm": 2.2792811097851657e-13,
+          "ordinary": [
+            true,
+            true
+          ],
+          "restored_extended": "PASS",
+          "saved_minus_restored": {
+            "null": false,
+            "solid_count": 0,
+            "face_count": 0,
+            "volume_mm3": 0.0,
+            "positive_solid_volumes_mm3": []
+          },
+          "restored_minus_saved": {
+            "null": false,
+            "solid_count": 0,
+            "face_count": 0,
+            "volume_mm3": 0.0,
+            "positive_solid_volumes_mm3": []
+          }
+        },
+        "R13RetainedCabB": {
+          "end": "B",
+          "all_vertices_have_unique_partner": true,
+          "max_vertex_distance_mm": 2.2792811097851657e-13,
+          "ordinary": [
+            true,
+            true
+          ],
+          "restored_extended": "PASS",
+          "saved_minus_restored": {
+            "null": false,
+            "solid_count": 0,
+            "face_count": 0,
+            "volume_mm3": 0.0,
+            "positive_solid_volumes_mm3": []
+          },
+          "restored_minus_saved": {
+            "null": false,
+            "solid_count": 0,
+            "face_count": 0,
+            "volume_mm3": 0.0,
+            "positive_solid_volumes_mm3": []
+          }
+        }
+      },
+      "default_volume_comparison_restored": false,
+      "nominal_geometry_restored": true,
+      "evidence_record": "R13_Sill_Edit_Regeneration.json",
+      "pass_basis": "Initial and restored fitted solids have zero residual material both ways. The topology and 812 vertex positions correspond at both ends, and the restored solids pass extended checks. A repeat trial reproduces the same positive edit and restore. The initial and restored default volume readouts are retained above."
+    },
+    {
+      "property": "R13BonnetSettings.SocketAllowance",
+      "original_mm": 0.2,
+      "trial_mm": 0.3,
+      "initial_volumes": {
+        "R13RetainedCabA": 4299.175788309199,
+        "R13RetainedCabB": 4299.1757883092005
+      },
+      "trial_volumes": {
+        "R13RetainedCabA": 4298.278788309196,
+        "R13RetainedCabB": 4298.2787883092005
+      },
+      "restored_volumes": {
+        "R13RetainedCabA": 4299.175788309199,
+        "R13RetainedCabB": 4299.1757883092005
+      },
+      "recomputed_count": [
+        137,
+        137
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "property": "R13BonnetSettings.PinStock",
+      "original_mm": 0.6,
+      "trial_mm": 0.55,
+      "initial_volumes": {
+        "R13BonnetPinAPlusY": 1.0744246875277073,
+        "R13BonnetPinAMinusY": 1.0744246875277073,
+        "R13BonnetPinBPlusY": 1.0744246875277073,
+        "R13BonnetPinBMinusY": 1.0744246875277073
+      },
+      "trial_volumes": {
+        "R13BonnetPinAPlusY": 0.9028151888253704,
+        "R13BonnetPinAMinusY": 0.9028151888253704,
+        "R13BonnetPinBPlusY": 0.9028151888253704,
+        "R13BonnetPinBMinusY": 0.9028151888253704
+      },
+      "restored_volumes": {
+        "R13BonnetPinAPlusY": 1.0744246875277073,
+        "R13BonnetPinAMinusY": 1.0744246875277073,
+        "R13BonnetPinBPlusY": 1.0744246875277073,
+        "R13BonnetPinBMinusY": 1.0744246875277073
+      },
+      "recomputed_count": [
+        137,
+        137
+      ],
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "source_unchanged_after_trials": true
+}

@@ -1,0 +1,19 @@
+"""Show all 97302 R13 exploded links, or restore its fitted presentation."""
+import FreeCAD as App
+doc=App.ActiveDocument
+if doc is None or doc.getObject('R13ExplodedAssembly') is None:
+    raise RuntimeError('Open the 97302 R13 master first.')
+group=doc.R13ExplodedAssembly
+show_exploded=not group.ViewObject.Visibility
+if show_exploded:
+    for link in group.Group:
+        link.LinkedObject.ViewObject.Visibility=False
+    group.ViewObject.Visibility=True
+    for link in group.Group:
+        link.ViewObject.Visibility=True
+else:
+    group.ViewObject.Visibility=False
+    for link in group.Group:
+        link.ViewObject.Visibility=False
+        link.LinkedObject.ViewObject.Visibility=True
+Gui.activeDocument().activeView().fitAll()

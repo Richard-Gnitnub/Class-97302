@@ -1,0 +1,267 @@
+{
+  "master_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "kernel": "7.8.1",
+  "freecad": [
+    "1",
+    "1",
+    "4"
+  ],
+  "service_sequence": "Remove chassis and both buffer-beam modules. Release the removable adhesive dot from each brass pin, withdraw the pins from below and slide the bonnet outwards by 3 mm or more. Grilles, handrails and face fittings attached to the bonnet move with it.",
+  "distance_note": "Pin insertion uses the complete cylindrical swept volume. The bonnet axial extraction samples nine translation distances and checks the complete shell at each.",
+  "ends": {
+    "A": {
+      "pins": {
+        "PlusY": {
+          "centre_mm": [
+            93.88,
+            13.7,
+            25.0
+          ],
+          "position_error_mm": 0.0,
+          "pin_bore_radial_gap_mm": 0.049999999999989955,
+          "pin_to_cab_bulkhead_mm": 0.12000000000001876,
+          "positive_capture_overlap_after_0.38mm_pull_mm3": 0.2583745370071428,
+          "continuous_underside_pin_insertion_sweep_overlaps_mm3": {
+            "cab": 0.0,
+            "bonnet": 0.0,
+            "interior": 0.0,
+            "beam": 0.0,
+            "beam_detail": 0.0
+          },
+          "fitted_assembly_overlap_mm3": {
+            "R13RetainedCabA": 0.0,
+            "R13BonnetA": 0.0
+          },
+          "pass": true
+        },
+        "MinusY": {
+          "centre_mm": [
+            93.88,
+            -13.7,
+            25.0
+          ],
+          "position_error_mm": 0.0,
+          "pin_bore_radial_gap_mm": 0.0499999999999867,
+          "pin_to_cab_bulkhead_mm": 0.12000000000001876,
+          "positive_capture_overlap_after_0.38mm_pull_mm3": 0.25837453700711205,
+          "continuous_underside_pin_insertion_sweep_overlaps_mm3": {
+            "cab": 0.0,
+            "bonnet": 0.0,
+            "interior": 0.0,
+            "beam": 0.0,
+            "beam_detail": 0.0
+          },
+          "fitted_assembly_overlap_mm3": {
+            "R13RetainedCabA": 0.0,
+            "R13BonnetA": 0.0
+          },
+          "pass": true
+        }
+      },
+      "withdrawal_checks": [
+        {
+          "outward_mm": 0.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.0,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 0.1,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.0,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 0.25,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.0,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 0.5,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.004460233370726426,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 1.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.19830447887939173,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 1.5,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.7770653606226868,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 2.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 1.6523853205175802,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 2.5,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 1.2964606190833234,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 3.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 3.2818873330764244,
+          "pass_after_beam_removal": true
+        }
+      ],
+      "sockets_mm": 0.2
+    },
+    "B": {
+      "pins": {
+        "PlusY": {
+          "centre_mm": [
+            -93.88,
+            -13.699999999999989,
+            25.0
+          ],
+          "position_error_mm": 1.0658141036401503e-14,
+          "pin_bore_radial_gap_mm": 0.04999999999999104,
+          "pin_to_cab_bulkhead_mm": 0.12000000000001876,
+          "positive_capture_overlap_after_0.38mm_pull_mm3": 0.2583745370071398,
+          "continuous_underside_pin_insertion_sweep_overlaps_mm3": {
+            "cab": 0.0,
+            "bonnet": 0.0,
+            "interior": 0.0,
+            "beam": 0.0,
+            "beam_detail": 0.0
+          },
+          "fitted_assembly_overlap_mm3": {
+            "R13RetainedCabB": 0.0,
+            "R13BonnetB": 0.0
+          },
+          "pass": true
+        },
+        "MinusY": {
+          "centre_mm": [
+            -93.88,
+            13.70000000000001,
+            25.0
+          ],
+          "position_error_mm": 1.0658141036401503e-14,
+          "pin_bore_radial_gap_mm": 0.0499999999999867,
+          "pin_to_cab_bulkhead_mm": 0.12000000000001876,
+          "positive_capture_overlap_after_0.38mm_pull_mm3": 0.25837453700712315,
+          "continuous_underside_pin_insertion_sweep_overlaps_mm3": {
+            "cab": 0.0,
+            "bonnet": 0.0,
+            "interior": 0.0,
+            "beam": 0.0,
+            "beam_detail": 0.0
+          },
+          "fitted_assembly_overlap_mm3": {
+            "R13RetainedCabB": 0.0,
+            "R13BonnetB": 0.0
+          },
+          "pass": true
+        }
+      },
+      "withdrawal_checks": [
+        {
+          "outward_mm": 0.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.0,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 0.1,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.0,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 0.25,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.0,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 0.5,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.004460233370728624,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 1.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.19830447887940067,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 1.5,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 0.7770653606228244,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 2.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 1.6523853205175754,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 2.5,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 1.296460619083324,
+          "pass_after_beam_removal": true
+        },
+        {
+          "outward_mm": 3.0,
+          "cab_overlap_mm3": 0.0,
+          "interior_overlap_mm3": 0.0,
+          "beam_if_left_fitted_overlap_mm3": 3.2818873330763783,
+          "pass_after_beam_removal": true
+        }
+      ],
+      "sockets_mm": 0.2
+    }
+  },
+  "parameter_tests": {
+    "baseline": {
+      "slot_width_mm": 2.2,
+      "slot_height_mm": 1.5999999999999999,
+      "wire_bore_gap_mm": 0.049999999999989955,
+      "cab_volume_mm3": 4299.180926081713
+    },
+    "edited": {
+      "slot_width_mm": 2.3,
+      "slot_height_mm": 1.7,
+      "wire_bore_gap_mm": 0.09999999999998833,
+      "cab_volume_mm3": 4298.283926081712
+    },
+    "restored": {
+      "slot_width_mm": 2.2,
+      "slot_height_mm": 1.5999999999999999,
+      "wire_bore_gap_mm": 0.049999999999989955,
+      "cab_volume_mm3": 4299.180926081713
+    },
+    "pass": true
+  },
+  "pass": true
+}

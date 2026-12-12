@@ -1,0 +1,283 @@
+{
+  "status": "NOT DELIVERED: build/check failed; R12 retained",
+  "source_R12": "PROJECT/r13-inputs/Class97302_Native_Modular_R12.FCStd",
+  "source_sha256": "9e730f5fa13ba30e3efdd5d38340b2a4497f732876756b9f52eee6a9d3d3d99b",
+  "donor_37025_sha256_recorded_in_R12": "eb858be79157f673fa086471600d92e9029b5e53f3d2a26417aa2ca0e0ca0c4e",
+  "native_recompute": "RUN; returned feature count 986",
+  "extended_solids": "NOT RUN",
+  "original_and_donor_preservation": "source opened read/write as separate output, original never saved",
+  "ordinary_solids": {
+    "R12CabA": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4312.560558166954,
+      "shape_null": false
+    },
+    "R12CabB": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4312.560558166956,
+      "shape_null": false
+    },
+    "R13SillReliefLoftPlusY": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 114.76822499999989,
+      "shape_null": false
+    },
+    "R13SillReliefLoftMinusY": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 114.76822499999986,
+      "shape_null": false
+    },
+    "R13CabA_PlusYCut": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4310.669598717938,
+      "shape_null": false
+    },
+    "R13CabA": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4308.214127736678,
+      "shape_null": false
+    },
+    "R13CabB": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4308.214127736678,
+      "shape_null": false
+    },
+    "R12DonorNoseAShell": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 2441.64011462122,
+      "shape_null": false
+    },
+    "R12DonorNoseBShell": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 2441.6401146212206,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_MinusY_ForwardQuarter": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4.914359190356019,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_MinusY_Driver": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 14.36462384649175,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_PlusY_ForwardQuarter": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4.914359190356004,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_PlusY_Driver": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 14.364623846491694,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_Front_Centre": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 20.285231582387294,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_Front_Left": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 15.55169488467123,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_Front_Right": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 15.551694884671255,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_MinusY_Door": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 6.538873192786047,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_A_PlusY_Door": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 6.5388731927860455,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_PlusY_ForwardQuarter": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4.914359190356019,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_PlusY_Driver": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 14.364623846491748,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_MinusY_ForwardQuarter": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 4.914359190356004,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_MinusY_Driver": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 14.364623846491693,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_Front_Centre": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 20.285231582387297,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_Front_Left": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 15.551694884671232,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_Front_Right": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 15.551694884671257,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_PlusY_Door": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 6.538873192786046,
+      "shape_null": false
+    },
+    "R12_Finish_Glazing_B_MinusY_Door": {
+      "status": "PASS",
+      "is_valid": true,
+      "solids": 1,
+      "volume_mm3": 6.5388731927860455,
+      "shape_null": false
+    }
+  },
+  "18_window_note": "18 retained R12 panes expected, nine per end",
+  "sill_profile_z_front_abs_y_mm": [
+    [
+      13.8,
+      18.5
+    ],
+    [
+      14.6,
+      17.7
+    ],
+    [
+      15.3,
+      17.15
+    ],
+    [
+      16.0,
+      16.97
+    ],
+    [
+      17.0,
+      16.95
+    ],
+    [
+      18.3,
+      16.96
+    ],
+    [
+      19.25,
+      17.45
+    ],
+    [
+      20.0,
+      18.5
+    ]
+  ],
+  "run_context": "FreeCAD application macro: see execution_environment",
+  "wheel_checks": "NOT RUN",
+  "physical_fit": "NOT RUN",
+  "notes": [
+    "Lower cab only; native donor bonnet stays untouched",
+    "Experimental adjustment to align lower return. Prototype contour needs review.",
+    "Self-intersection, short cab edges and bonnet C0 diagnostics are not fixed by this trim."
+  ],
+  "execution_environment": {
+    "FreeCAD_version": [
+      "1",
+      "1",
+      "4",
+      "45039 (Git)",
+      "https://github.com/FreeCAD/FreeCAD.git",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 1.1.4)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "application": "FreeCAD"
+  },
+  "glazing_count": {
+    "A": 9,
+    "B": 9,
+    "expected_per_end": 9
+  },
+  "glazing_overlaps_mm3": {
+    "R12_Finish_Glazing_A_MinusY_ForwardQuarter": 0.0,
+    "R12_Finish_Glazing_A_MinusY_Driver": 0.0,
+    "R12_Finish_Glazing_A_PlusY_ForwardQuarter": 0.0,
+    "R12_Finish_Glazing_A_PlusY_Driver": 0.0,
+    "R12_Finish_Glazing_A_Front_Centre": 0.0,
+    "R12_Finish_Glazing_A_Front_Left": 0.0,
+    "R12_Finish_Glazing_A_Front_Right": 0.0,
+    "R12_Finish_Glazing_A_MinusY_Door": 0.0,
+    "R12_Finish_Glazing_A_PlusY_Door": 0.0,
+    "R12_Finish_Glazing_B_PlusY_ForwardQuarter": 0.0,
+    "R12_Finish_Glazing_B_PlusY_Driver": 0.0,
+    "R12_Finish_Glazing_B_MinusY_ForwardQuarter": 0.0,
+    "R12_Finish_Glazing_B_MinusY_Driver": 0.0,
+    "R12_Finish_Glazing_B_Front_Centre": 0.0,
+    "R12_Finish_Glazing_B_Front_Left": 0.0,
+    "R12_Finish_Glazing_B_Front_Right": 0.0,
+    "R12_Finish_Glazing_B_PlusY_Door": 0.0,
+    "R12_Finish_Glazing_B_MinusY_Door": 0.0
+  },
+  "candidate_passes_ordinary_solid_and_glass_checks": true,
+  "build_error": "RuntimeError('Object can only be in a single Group')"
+}

@@ -1,12 +1,12 @@
-"""Run independent R13 checks and retain results for the exact checkout."""
+"""Run the independent R13 checks and retain results for the checked-out commit."""
 
 import argparse
-from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
 import subprocess
 import sys
+from datetime import datetime, timezone
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,14 +52,18 @@ def main():
     commit = git("rev-parse", "HEAD")
     commit_matches = os.environ.get("GITHUB_SHA", commit) == commit
     clean_tree = not git("status", "--porcelain", "--untracked-files=all")
-    checkout = {"commit": commit, "tree": git("rev-parse", "HEAD^{tree}"),
-                "clean_worktree": clean_tree, "github_commit_matches": commit_matches}
+    revision = {
+        "commit": commit,
+        "tree": git("rev-parse", "HEAD^{tree}"),
+        "clean_worktree": clean_tree,
+        "github_commit_matches": commit_matches,
+    }
     if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
-        checkout["pull_request_head_commit"] = git("rev-parse", "HEAD^2")
+        revision["pull_request_head_commit"] = git("rev-parse", "HEAD^2")
     summary = {
         "revision": "R13",
         "baseline_status": "CANDIDATE",
-        "checkout": checkout,
+        "checkout": revision,
         "utc_started": datetime.now(timezone.utc).isoformat(),
         "github_run_id": os.environ.get("GITHUB_RUN_ID"),
         "github_run_attempt": os.environ.get("GITHUB_RUN_ATTEMPT"),

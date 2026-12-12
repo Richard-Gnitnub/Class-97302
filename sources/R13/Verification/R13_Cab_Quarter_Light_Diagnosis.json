@@ -1,0 +1,160 @@
+{
+  "baseline": "Class97302_Native_Modular_R12.FCStd",
+  "release": "Class97302_Native_Modular_R13.FCStd",
+  "cad_kernel": "7.8.1",
+  "freecad": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "method": "Threshold comparison uses each vertex's stored OCCT tolerance. Extended argument checking is recorded separately.",
+  "R12_branch_before_aperture_cuts": {
+    "CabASideRecesses": {},
+    "CabAPaintedMount0": {},
+    "CabAPaintedMount1": {
+      "Error in Vertex: BOPAlgo SelfIntersect": 6,
+      "Error in Edge: BOPAlgo TooSmallEdge": 2
+    },
+    "CabAPaintedMount2": {
+      "Error in Vertex: BOPAlgo SelfIntersect": 6,
+      "Error in Edge: BOPAlgo TooSmallEdge": 2
+    },
+    "CabAPaintedMount3": {
+      "Error in Vertex: BOPAlgo SelfIntersect": 12,
+      "Error in Edge: BOPAlgo TooSmallEdge": 4
+    }
+  },
+  "R12_cab": {
+    "global_vertex_count": 749,
+    "local_vertex_count": 40,
+    "maximum_local_vertex_tolerance_mm": 0.186742377512183,
+    "overlapping_distinct_vertex_envelopes": [
+      {
+        "vertices": [
+          724,
+          499
+        ],
+        "xyz_mm": [
+          [
+            90.07816649411953,
+            -16.2813128506141,
+            42.14159336242191
+          ],
+          [
+            90.05743887070142,
+            -16.22180062406475,
+            42.24993178391218
+          ]
+        ],
+        "tolerance_mm": [
+          0.186742377512183,
+          5.008841238e-06
+        ],
+        "separation_mm": 0.12533376660911671
+      },
+      {
+        "vertices": [
+          724,
+          700
+        ],
+        "xyz_mm": [
+          [
+            90.07816649411953,
+            -16.2813128506141,
+            42.14159336242191
+          ],
+          [
+            90.05982074202919,
+            -16.280025749262933,
+            42.25101268482814
+          ]
+        ],
+        "tolerance_mm": [
+          0.186742377512183,
+          2.9352247388e-05
+        ],
+        "separation_mm": 0.11095409575805398
+      },
+      {
+        "vertices": [
+          729,
+          514
+        ],
+        "xyz_mm": [
+          [
+            90.07816649347028,
+            16.281312850788602,
+            42.141593354452475
+          ],
+          [
+            90.05743887304897,
+            16.221800622266215,
+            42.24993178098008
+          ]
+        ],
+        "tolerance_mm": [
+          0.186742369128958,
+          2.0764351042e-05
+        ],
+        "separation_mm": 0.12533377140462756
+      },
+      {
+        "vertices": [
+          729,
+          711
+        ],
+        "xyz_mm": [
+          [
+            90.07816649347028,
+            16.281312850788602,
+            42.141593354452475
+          ],
+          [
+            90.05982074200428,
+            16.280025749263483,
+            42.25101268483861
+          ]
+        ],
+        "tolerance_mm": [
+          0.186742369128958,
+          2.9352419926e-05
+        ],
+        "separation_mm": 0.11095410352635757
+      }
+    ]
+  },
+  "R13_CabAPaintedMount3": {
+    "strict_error_counts": {},
+    "global_vertex_count": 256,
+    "local_vertex_count": 28,
+    "maximum_local_vertex_tolerance_mm": 0.000282229067709,
+    "overlapping_distinct_vertex_envelopes": []
+  },
+  "R13_CabAClearApertures": {
+    "strict_error_counts": {},
+    "global_vertex_count": 286,
+    "local_vertex_count": 32,
+    "maximum_local_vertex_tolerance_mm": 0.000282229067709,
+    "overlapping_distinct_vertex_envelopes": []
+  },
+  "R13_R13CabA": {
+    "strict_error_counts": {},
+    "global_vertex_count": 780,
+    "local_vertex_count": 32,
+    "maximum_local_vertex_tolerance_mm": 0.000282229067709,
+    "overlapping_distinct_vertex_envelopes": []
+  },
+  "R13_R13CabWithReceiverSlots": {
+    "strict_error_counts": {},
+    "global_vertex_count": 812,
+    "local_vertex_count": 32,
+    "maximum_local_vertex_tolerance_mm": 0.000282229067709,
+    "overlapping_distinct_vertex_envelopes": []
+  },
+  "r13_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944"
+}

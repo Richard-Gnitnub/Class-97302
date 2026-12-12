@@ -1,0 +1,40 @@
+{
+  "source_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "purpose": "Recheck two anomalous edge extrema seen during the independent bonnet BREP round-trip tessellation. Coordinates identify those earlier measured facet centroids in the same native frame.",
+  "measurements": [
+    {
+      "part": "R13BonnetA",
+      "world_probe_xyz_mm": [
+        112.74711511611959,
+        -16.063620471550216,
+        16.596899986267083
+      ],
+      "native_Y_axis_intersection_xyz_mm": [
+        112.74711511611959,
+        -16.068419372626412,
+        16.596899986267083
+      ],
+      "native_extrema_result_mm": 0.2618921785012383,
+      "distance_upper_bound_mm": 0.0047989010761959605,
+      "criterion_mm": 0.035,
+      "result": "PASS"
+    },
+    {
+      "part": "R13BonnetB",
+      "world_probe_xyz_mm": [
+        -112.71806937535624,
+        -16.065972423957586,
+        16.7572587331136
+      ],
+      "native_Y_axis_intersection_xyz_mm": [
+        -112.71806937535624,
+        -16.070910986520197,
+        16.7572587331136
+      ],
+      "native_extrema_result_mm": 0.28083811631469097,
+      "distance_upper_bound_mm": 0.0049385625626108265,
+      "criterion_mm": 0.035,
+      "result": "PASS"
+    }
+  ]
+}

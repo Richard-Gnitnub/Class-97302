@@ -1,0 +1,164 @@
+[
+  {
+    "part": "R12_Finish_Glazing_A_Front_Left",
+    "plane_width_mm": 8.984489,
+    "plane_height_mm": 10.48538,
+    "native_trim_reference_area_mm2": 61.699333438683986,
+    "template_area_mm2": 61.691655455409666,
+    "thickness_mm": 0.25000000000000555,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_Front_Centre",
+    "plane_width_mm": 9.604323,
+    "plane_height_mm": 8.735516,
+    "native_trim_reference_area_mm2": 78.85273545858557,
+    "template_area_mm2": 78.84879784832236,
+    "thickness_mm": 0.24999999999999623,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_Front_Right",
+    "plane_width_mm": 8.984093,
+    "plane_height_mm": 10.48513,
+    "native_trim_reference_area_mm2": 61.69933343871919,
+    "template_area_mm2": 61.69210373044009,
+    "thickness_mm": 0.2500000000000052,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_MinusY_ForwardQuarter",
+    "plane_width_mm": 3.53435,
+    "plane_height_mm": 8.311211,
+    "native_trim_reference_area_mm2": 18.890849278958513,
+    "template_area_mm2": 18.887257229366014,
+    "thickness_mm": 0.24999999999999992,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_MinusY_Driver",
+    "plane_width_mm": 6.979655,
+    "plane_height_mm": 8.315888,
+    "native_trim_reference_area_mm2": 57.5004252023391,
+    "template_area_mm2": 57.50081698863869,
+    "thickness_mm": 0.24999999999999975,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_MinusY_Door",
+    "plane_width_mm": 3.046543,
+    "plane_height_mm": 8.207898,
+    "native_trim_reference_area_mm2": 24.645381315123814,
+    "template_area_mm2": 24.644352448612608,
+    "thickness_mm": 0.24999999999999967,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_PlusY_ForwardQuarter",
+    "plane_width_mm": 3.534519,
+    "plane_height_mm": 8.311022,
+    "native_trim_reference_area_mm2": 18.890850829183364,
+    "template_area_mm2": 18.889827762170626,
+    "thickness_mm": 0.2499999999999999,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_PlusY_Driver",
+    "plane_width_mm": 6.97971,
+    "plane_height_mm": 8.316284,
+    "native_trim_reference_area_mm2": 57.500423655378654,
+    "template_area_mm2": 57.49900740916473,
+    "thickness_mm": 0.24999999999999978,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_A_PlusY_Door",
+    "plane_width_mm": 3.046512,
+    "plane_height_mm": 8.207726,
+    "native_trim_reference_area_mm2": 24.645381146846603,
+    "template_area_mm2": 24.64315221807601,
+    "thickness_mm": 0.24999999999999964,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_Front_Left",
+    "plane_width_mm": 8.984489,
+    "plane_height_mm": 10.48538,
+    "native_trim_reference_area_mm2": 61.699333438684064,
+    "template_area_mm2": 61.691655455409666,
+    "thickness_mm": 0.2500000000000052,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_Front_Centre",
+    "plane_width_mm": 9.604323,
+    "plane_height_mm": 8.735516,
+    "native_trim_reference_area_mm2": 78.85273545858557,
+    "template_area_mm2": 78.84879784832228,
+    "thickness_mm": 0.24999999999999623,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_Front_Right",
+    "plane_width_mm": 8.984093,
+    "plane_height_mm": 10.48513,
+    "native_trim_reference_area_mm2": 61.699333438718746,
+    "template_area_mm2": 61.69210373044011,
+    "thickness_mm": 0.25000000000000555,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_MinusY_ForwardQuarter",
+    "plane_width_mm": 3.534519,
+    "plane_height_mm": 8.311022,
+    "native_trim_reference_area_mm2": 18.890850829183364,
+    "template_area_mm2": 18.889827762170626,
+    "thickness_mm": 0.2499999999999999,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_MinusY_Driver",
+    "plane_width_mm": 6.97971,
+    "plane_height_mm": 8.316284,
+    "native_trim_reference_area_mm2": 57.500423655376835,
+    "template_area_mm2": 57.49900740916496,
+    "thickness_mm": 0.24999999999999978,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_MinusY_Door",
+    "plane_width_mm": 3.046512,
+    "plane_height_mm": 8.207726,
+    "native_trim_reference_area_mm2": 24.645381146846603,
+    "template_area_mm2": 24.643152218075784,
+    "thickness_mm": 0.24999999999999964,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_PlusY_ForwardQuarter",
+    "plane_width_mm": 3.53435,
+    "plane_height_mm": 8.311211,
+    "native_trim_reference_area_mm2": 18.890849278960104,
+    "template_area_mm2": 18.887257229365105,
+    "thickness_mm": 0.24999999999999992,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_PlusY_Driver",
+    "plane_width_mm": 6.979655,
+    "plane_height_mm": 8.315888,
+    "native_trim_reference_area_mm2": 57.50042520233842,
+    "template_area_mm2": 57.50081698863778,
+    "thickness_mm": 0.24999999999999975,
+    "boundary_deflection_mm": 0.001
+  },
+  {
+    "part": "R12_Finish_Glazing_B_PlusY_Door",
+    "plane_width_mm": 3.046543,
+    "plane_height_mm": 8.207898,
+    "native_trim_reference_area_mm2": 24.645381315123586,
+    "template_area_mm2": 24.644352448613517,
+    "thickness_mm": 0.24999999999999967,
+    "boundary_deflection_mm": 0.001
+  }
+]

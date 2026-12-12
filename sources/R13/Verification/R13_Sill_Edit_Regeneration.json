@@ -1,0 +1,1626 @@
+{
+  "master_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "FreeCAD": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "OpenCASCADE": "7.8.1",
+  "decision": "The 0.05 mm sill edit regenerates the nominal cab geometry in both ordered cycles within native tolerances.",
+  "finding": "The two sill lofts and the cab trimmed on both sides return to their saved default volumes. Downstream intersected window-region trim curves regenerate with slightly different parameter values. The default volume integral amplifies this difference. Gauss\u2013Kronrod integration leaves a small residual. The original and restored solids have equal topology counts and empty native Boolean differences in both directions.",
+  "scope": "Both restored ends passed ordinary and extended checks. Detailed support surface, edge, glazing, transverse sill and axial measurements use End A. End B is its rigid 180-degree link. Point sampling is finite. The Boolean comparison uses native OCCT tolerances. Physical trials remain outstanding.",
+  "procedures": {
+    "capture": "Open saved master read-only in practice, recompute document and force fitted tips. Change the sill parameter from 0 to 0.05 to 0 mm twice. Close without saving and recompute the saved file hash.",
+    "boolean": "Cut the two end solids in both directions, each against its own counterpart after the first round trip. Record face and solid counts in each result.",
+    "surface": "Match the analytical face and edge types on one-to-one bounding boxes. Sample a 7 by 7 grid within each trimmed face domain. Very thin faces missed by this interior grid remain covered by bounds, edges, vertices and Boolean checks.",
+    "edge": "Sample 11 normalised curve parameters per paired edge. Use an additional 13-point bidirectional geometric check on curves showing a parameter-space discrepancy greater than 1e-9 mm.",
+    "interfaces": "Intersect native solids at eight heights along transverse rays at X=95.44 and 95.58 mm. Measure the physical 0.12 mm seam separately using eight axial lines. Check true minimum distance to four representative panes.",
+    "volume": "The installed OCCT DRAW command vpropsgk measures closed shape mass using adaptive Gauss\u2013Kronrod integration over B-spline knot spans. Four requested precisions are recorded with the error estimates returned by the kernel."
+  },
+  "summary": {
+    "first_default_native_restore_minus_saved_mm3": -0.005137772513990058,
+    "tight_adaptive_integral_restore_minus_saved_mm3": 5.769969902758021e-06,
+    "maximum_paired_vertex_displacement_mm": 2.2792811097851657e-13,
+    "maximum_trim_sample_to_opposite_edge_distance_mm": 4.235820027272181e-08,
+    "maximum_trim_sample_fraction_of_stored_tolerance": 0.008471428597520854,
+    "largest_restored_sill_section_change_mm": 3.552713678800501e-15,
+    "largest_restored_axial_gap_change_mm": 0.0,
+    "largest_restored_representative_pane_clearance_change_mm": 0.0,
+    "geometric_regeneration": "PASS",
+    "original_default_volume_fingerprint": "First return discrepancy retained in original verification record."
+  },
+  "native_edit_records": {
+    "sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+    "FreeCAD": [
+      "1",
+      "1",
+      "4",
+      "45039 (Git)",
+      "https://github.com/FreeCAD/FreeCAD.git",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 1.1.4)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "OCCT": "7.8.1",
+    "sequence": [
+      {
+        "condition": "saved",
+        "allowance_mm": 0.0,
+        "state_errors": [],
+        "R13RetainedCabA": {
+          "volume": 4299.180926081713,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13RetainedCabB": {
+          "volume": 4299.180926081716,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA_PlusYCut": {
+          "volume": 4314.451785767827,
+          "topology": [
+            1,
+            1,
+            409,
+            1165,
+            759
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA": {
+          "volume": 4307.9688258873,
+          "topology": [
+            1,
+            1,
+            419,
+            1196,
+            780
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabWithReceiverSlots": {
+          "volume": 4299.180926081713,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftPlusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftMinusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        }
+      },
+      {
+        "condition": "forced_tip_recompute",
+        "allowance_mm": 0.0,
+        "state_errors": [],
+        "R13RetainedCabA": {
+          "volume": 4299.180926081713,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13RetainedCabB": {
+          "volume": 4299.180926081716,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA_PlusYCut": {
+          "volume": 4314.451785767827,
+          "topology": [
+            1,
+            1,
+            409,
+            1165,
+            759
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA": {
+          "volume": 4307.9688258873,
+          "topology": [
+            1,
+            1,
+            419,
+            1196,
+            780
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabWithReceiverSlots": {
+          "volume": 4299.180926081713,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftPlusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftMinusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        }
+      },
+      {
+        "condition": "trial1",
+        "allowance_mm": 0.05,
+        "state_errors": [],
+        "R13RetainedCabA": {
+          "volume": 4300.879356595661,
+          "topology": [
+            1,
+            1,
+            432,
+            1240,
+            809
+          ],
+          "ordinary_valid": true
+        },
+        "R13RetainedCabB": {
+          "volume": 4300.8793565956585,
+          "topology": [
+            1,
+            1,
+            432,
+            1240,
+            809
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA_PlusYCut": {
+          "volume": 4315.1996033269315,
+          "topology": [
+            1,
+            1,
+            409,
+            1165,
+            759
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA": {
+          "volume": 4309.675230074513,
+          "topology": [
+            1,
+            1,
+            418,
+            1192,
+            777
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabWithReceiverSlots": {
+          "volume": 4300.879356595661,
+          "topology": [
+            1,
+            1,
+            432,
+            1240,
+            809
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftPlusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftMinusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "recomputed_feature_count": 30
+      },
+      {
+        "condition": "restore1",
+        "allowance_mm": 0.0,
+        "state_errors": [],
+        "R13RetainedCabA": {
+          "volume": 4299.175788309199,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13RetainedCabB": {
+          "volume": 4299.1757883092005,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA_PlusYCut": {
+          "volume": 4314.451785767827,
+          "topology": [
+            1,
+            1,
+            409,
+            1165,
+            759
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA": {
+          "volume": 4307.9688258873,
+          "topology": [
+            1,
+            1,
+            419,
+            1196,
+            780
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabWithReceiverSlots": {
+          "volume": 4299.175788309199,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftPlusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftMinusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "recomputed_feature_count": 30
+      },
+      {
+        "condition": "trial2",
+        "allowance_mm": 0.05,
+        "state_errors": [],
+        "R13RetainedCabA": {
+          "volume": 4300.879356595661,
+          "topology": [
+            1,
+            1,
+            432,
+            1240,
+            809
+          ],
+          "ordinary_valid": true
+        },
+        "R13RetainedCabB": {
+          "volume": 4300.8793565956585,
+          "topology": [
+            1,
+            1,
+            432,
+            1240,
+            809
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA_PlusYCut": {
+          "volume": 4315.1996033269315,
+          "topology": [
+            1,
+            1,
+            409,
+            1165,
+            759
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA": {
+          "volume": 4309.675230074513,
+          "topology": [
+            1,
+            1,
+            418,
+            1192,
+            777
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabWithReceiverSlots": {
+          "volume": 4300.879356595661,
+          "topology": [
+            1,
+            1,
+            432,
+            1240,
+            809
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftPlusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftMinusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "recomputed_feature_count": 30
+      },
+      {
+        "condition": "restore2",
+        "allowance_mm": 0.0,
+        "state_errors": [],
+        "R13RetainedCabA": {
+          "volume": 4299.175788309199,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13RetainedCabB": {
+          "volume": 4299.1757883092005,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA_PlusYCut": {
+          "volume": 4314.451785767827,
+          "topology": [
+            1,
+            1,
+            409,
+            1165,
+            759
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabA": {
+          "volume": 4307.9688258873,
+          "topology": [
+            1,
+            1,
+            419,
+            1196,
+            780
+          ],
+          "ordinary_valid": true
+        },
+        "R13CabWithReceiverSlots": {
+          "volume": 4299.175788309199,
+          "topology": [
+            1,
+            1,
+            433,
+            1244,
+            812
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftPlusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "R13SillReliefLoftMinusY": {
+          "volume": 257.76295023178784,
+          "topology": [
+            1,
+            1,
+            46,
+            92,
+            48
+          ],
+          "ordinary_valid": true
+        },
+        "recomputed_feature_count": 30
+      }
+    ],
+    "source_unchanged": true
+  },
+  "downstream_feature_trace": {
+    "parent_path": [
+      "R13SillReliefLoftPlusY",
+      "R13SillReliefLoftMinusY",
+      "R13CabA_PlusYCut",
+      "R13CabA",
+      "R13CabWithWiperSeats",
+      "R13CabWithReceiverSlots"
+    ],
+    "R13WiperDrills_bounds_xyz_mm": [
+      [
+        93.09133139640213,
+        95.20740942875386,
+        -10.153037070079007,
+        -8.261536440242335,
+        38.31052228912209,
+        42.596398055424416
+      ],
+      [
+        93.09133139640214,
+        95.20740942875386,
+        8.261536440242333,
+        10.153037070079009,
+        38.31052228912208,
+        42.596398055424416
+      ]
+    ],
+    "native_default_volumes_mm3": {
+      "saved": {
+        "R13SillReliefLoftPlusY": 257.76295023178784,
+        "R13SillReliefLoftMinusY": 257.76295023178784,
+        "R13CabA_PlusYCut": 4314.451785767827,
+        "R13CabA": 4307.9688258873,
+        "R13CabWithWiperSeats": 4307.309387084193,
+        "R13CabWithReceiverSlots": 4299.180926081713
+      },
+      "trial": {
+        "R13SillReliefLoftPlusY": 257.76295023178784,
+        "R13SillReliefLoftMinusY": 257.76295023178784,
+        "R13CabA_PlusYCut": 4315.1996033269315,
+        "R13CabA": 4309.675230074513,
+        "R13CabWithWiperSeats": 4309.008599097265,
+        "R13CabWithReceiverSlots": 4300.879356595661
+      },
+      "restore": {
+        "R13SillReliefLoftPlusY": 257.76295023178784,
+        "R13SillReliefLoftMinusY": 257.76295023178784,
+        "R13CabA_PlusYCut": 4314.451785767827,
+        "R13CabA": 4307.9688258873,
+        "R13CabWithWiperSeats": 4307.304249473181,
+        "R13CabWithReceiverSlots": 4299.175788309199
+      }
+    }
+  },
+  "both_end_boolean_and_kernel_checks": [
+    {
+      "end": "A",
+      "all_vertices_have_unique_partner": true,
+      "max_vertex_distance_mm": 2.2792811097851657e-13,
+      "ordinary": [
+        true,
+        true
+      ],
+      "restored_extended": "PASS",
+      "saved_minus_restored": {
+        "null": false,
+        "solid_count": 0,
+        "face_count": 0,
+        "volume_mm3": 0.0,
+        "positive_solid_volumes_mm3": []
+      },
+      "restored_minus_saved": {
+        "null": false,
+        "solid_count": 0,
+        "face_count": 0,
+        "volume_mm3": 0.0,
+        "positive_solid_volumes_mm3": []
+      }
+    },
+    {
+      "end": "B",
+      "all_vertices_have_unique_partner": true,
+      "max_vertex_distance_mm": 2.2792811097851657e-13,
+      "ordinary": [
+        true,
+        true
+      ],
+      "restored_extended": "PASS",
+      "saved_minus_restored": {
+        "null": false,
+        "solid_count": 0,
+        "face_count": 0,
+        "volume_mm3": 0.0,
+        "positive_solid_volumes_mm3": []
+      },
+      "restored_minus_saved": {
+        "null": false,
+        "solid_count": 0,
+        "face_count": 0,
+        "volume_mm3": 0.0,
+        "positive_solid_volumes_mm3": []
+      }
+    }
+  ],
+  "surface_and_interface_comparisons": {
+    "analytic_parent_comparisons": {
+      "restore1": {
+        "edges": {
+          "count_A": 1244,
+          "count_B": 1244,
+          "max_box_ordinate_difference_mm": 1.187220277643064e-08,
+          "one_to_one": true,
+          "evaluation_points": 13684,
+          "max_geometric_sample_distance_mm": 2.401725768631201e-05,
+          "max_parameter_interval_change": 8.672838011980488e-06,
+          "analytic_type_mismatches": [],
+          "faces_without_grid_interior": 0
+        },
+        "faces": {
+          "count_A": 433,
+          "count_B": 433,
+          "max_box_ordinate_difference_mm": 4.263256414560601e-14,
+          "one_to_one": true,
+          "evaluation_points": 17464,
+          "max_geometric_sample_distance_mm": 2.864289338439558e-14,
+          "max_parameter_interval_change": 1.1324274851176597e-13,
+          "analytic_type_mismatches": [],
+          "faces_without_grid_interior": 13
+        }
+      },
+      "restore2": {
+        "edges": {
+          "count_A": 1244,
+          "count_B": 1244,
+          "max_box_ordinate_difference_mm": 1.187220277643064e-08,
+          "one_to_one": true,
+          "evaluation_points": 13684,
+          "max_geometric_sample_distance_mm": 2.401725768631201e-05,
+          "max_parameter_interval_change": 8.672838011980488e-06,
+          "analytic_type_mismatches": [],
+          "faces_without_grid_interior": 0
+        },
+        "faces": {
+          "count_A": 433,
+          "count_B": 433,
+          "max_box_ordinate_difference_mm": 4.263256414560601e-14,
+          "one_to_one": true,
+          "evaluation_points": 17464,
+          "max_geometric_sample_distance_mm": 2.864289338439558e-14,
+          "max_parameter_interval_change": 1.1324274851176597e-13,
+          "analytic_type_mismatches": [],
+          "faces_without_grid_interior": 13
+        }
+      }
+    },
+    "sills": {
+      "saved": {
+        "sill_rows": {
+          "14.12": {
+            "cab_y_mm": [
+              -16.634,
+              16.633999999999997
+            ],
+            "bonnet_y_mm": [
+              -16.634171924568392,
+              16.63417199829545
+            ],
+            "step_mm": [
+              0.00017192456839154602,
+              -0.000171998295453335
+            ]
+          },
+          "14.5": {
+            "cab_y_mm": [
+              -16.81,
+              16.810000000000002
+            ],
+            "bonnet_y_mm": [
+              -16.810235692682006,
+              16.810235895780636
+            ],
+            "step_mm": [
+              0.00023569268200773763,
+              -0.0002358957806336548
+            ]
+          },
+          "15.0": {
+            "cab_y_mm": [
+              -16.89718181818182,
+              16.897181818181814
+            ],
+            "bonnet_y_mm": [
+              -16.899214284791185,
+              16.899214553271243
+            ],
+            "step_mm": [
+              0.002032466609364292,
+              -0.0020327350894291385
+            ]
+          },
+          "16.0": {
+            "cab_y_mm": [
+              -16.969583333333333,
+              16.969583333333333
+            ],
+            "bonnet_y_mm": [
+              -16.970769608213978,
+              16.970769929272848
+            ],
+            "step_mm": [
+              0.001186274880645044,
+              -0.0011865959395152004
+            ]
+          },
+          "17.0": {
+            "cab_y_mm": [
+              -16.988714285714284,
+              16.98871428571428
+            ],
+            "bonnet_y_mm": [
+              -16.989999999999988,
+              16.990000000000002
+            ],
+            "step_mm": [
+              0.0012857142857036763,
+              -0.0012857142857214399
+            ]
+          },
+          "18.0": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.990000000000002
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.99000000000001
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              -7.105427357601002e-15
+            ]
+          },
+          "20.0": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.944582497314833
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.933522497314833
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              0.011060000000000514
+            ]
+          },
+          "24.5": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.854582497314837
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.843522497314837
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              0.011060000000000514
+            ]
+          }
+        },
+        "cab_forward_extent_mm": 95.45060070598457
+      },
+      "trial1": {
+        "sill_rows": {
+          "14.12": {
+            "cab_y_mm": [
+              -16.684,
+              16.683999999999997
+            ],
+            "bonnet_y_mm": [
+              -16.634171924568392,
+              16.63417199829545
+            ],
+            "step_mm": [
+              -0.049828075431609165,
+              0.049828001704547376
+            ]
+          },
+          "14.5": {
+            "cab_y_mm": [
+              -16.86,
+              16.860000000000003
+            ],
+            "bonnet_y_mm": [
+              -16.810235692682006,
+              16.810235895780636
+            ],
+            "step_mm": [
+              -0.04976430731799297,
+              0.049764104219367056
+            ]
+          },
+          "15.0": {
+            "cab_y_mm": [
+              -16.947181818181818,
+              16.947181818181818
+            ],
+            "bonnet_y_mm": [
+              -16.899214284791185,
+              16.899214553271243
+            ],
+            "step_mm": [
+              -0.047967533390632866,
+              0.047967264910575125
+            ]
+          },
+          "16.0": {
+            "cab_y_mm": [
+              -17.019583333333333,
+              17.01958333333333
+            ],
+            "bonnet_y_mm": [
+              -16.970769608213978,
+              16.970769929272848
+            ],
+            "step_mm": [
+              -0.048813725119355666,
+              0.04881340406048196
+            ]
+          },
+          "17.0": {
+            "cab_y_mm": [
+              -17.03871428571429,
+              17.038714285714292
+            ],
+            "bonnet_y_mm": [
+              -16.989999999999988,
+              16.990000000000002
+            ],
+            "step_mm": [
+              -0.04871428571430059,
+              0.04871428571428993
+            ]
+          },
+          "18.0": {
+            "cab_y_mm": [
+              -17.04,
+              17.04
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.99000000000001
+            ],
+            "step_mm": [
+              -0.050000000000007816,
+              0.04999999999999005
+            ]
+          },
+          "20.0": {
+            "cab_y_mm": [
+              -17.04,
+              16.944582497314833
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.933522497314833
+            ],
+            "step_mm": [
+              -0.050000000000007816,
+              0.011060000000000514
+            ]
+          },
+          "24.5": {
+            "cab_y_mm": [
+              -17.023551901635155,
+              16.854582497314837
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.843522497314837
+            ],
+            "step_mm": [
+              -0.03355190163516397,
+              0.011060000000000514
+            ]
+          }
+        },
+        "cab_forward_extent_mm": 95.45060070598457
+      },
+      "restore1": {
+        "sill_rows": {
+          "14.12": {
+            "cab_y_mm": [
+              -16.634,
+              16.633999999999997
+            ],
+            "bonnet_y_mm": [
+              -16.634171924568392,
+              16.63417199829545
+            ],
+            "step_mm": [
+              0.00017192456839154602,
+              -0.000171998295453335
+            ]
+          },
+          "14.5": {
+            "cab_y_mm": [
+              -16.81,
+              16.810000000000002
+            ],
+            "bonnet_y_mm": [
+              -16.810235692682006,
+              16.810235895780636
+            ],
+            "step_mm": [
+              0.00023569268200773763,
+              -0.0002358957806336548
+            ]
+          },
+          "15.0": {
+            "cab_y_mm": [
+              -16.89718181818182,
+              16.897181818181814
+            ],
+            "bonnet_y_mm": [
+              -16.899214284791185,
+              16.899214553271243
+            ],
+            "step_mm": [
+              0.002032466609364292,
+              -0.0020327350894291385
+            ]
+          },
+          "16.0": {
+            "cab_y_mm": [
+              -16.969583333333333,
+              16.969583333333333
+            ],
+            "bonnet_y_mm": [
+              -16.970769608213978,
+              16.970769929272848
+            ],
+            "step_mm": [
+              0.001186274880645044,
+              -0.0011865959395152004
+            ]
+          },
+          "17.0": {
+            "cab_y_mm": [
+              -16.98871428571428,
+              16.98871428571428
+            ],
+            "bonnet_y_mm": [
+              -16.989999999999988,
+              16.990000000000002
+            ],
+            "step_mm": [
+              0.001285714285707229,
+              -0.0012857142857214399
+            ]
+          },
+          "18.0": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.990000000000002
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.99000000000001
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              -7.105427357601002e-15
+            ]
+          },
+          "20.0": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.944582497314833
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.933522497314833
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              0.011060000000000514
+            ]
+          },
+          "24.5": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.854582497314837
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.843522497314837
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              0.011060000000000514
+            ]
+          }
+        },
+        "cab_forward_extent_mm": 95.45060070598457
+      },
+      "restore2": {
+        "sill_rows": {
+          "14.12": {
+            "cab_y_mm": [
+              -16.634,
+              16.633999999999997
+            ],
+            "bonnet_y_mm": [
+              -16.634171924568392,
+              16.63417199829545
+            ],
+            "step_mm": [
+              0.00017192456839154602,
+              -0.000171998295453335
+            ]
+          },
+          "14.5": {
+            "cab_y_mm": [
+              -16.81,
+              16.810000000000002
+            ],
+            "bonnet_y_mm": [
+              -16.810235692682006,
+              16.810235895780636
+            ],
+            "step_mm": [
+              0.00023569268200773763,
+              -0.0002358957806336548
+            ]
+          },
+          "15.0": {
+            "cab_y_mm": [
+              -16.89718181818182,
+              16.897181818181814
+            ],
+            "bonnet_y_mm": [
+              -16.899214284791185,
+              16.899214553271243
+            ],
+            "step_mm": [
+              0.002032466609364292,
+              -0.0020327350894291385
+            ]
+          },
+          "16.0": {
+            "cab_y_mm": [
+              -16.969583333333333,
+              16.969583333333333
+            ],
+            "bonnet_y_mm": [
+              -16.970769608213978,
+              16.970769929272848
+            ],
+            "step_mm": [
+              0.001186274880645044,
+              -0.0011865959395152004
+            ]
+          },
+          "17.0": {
+            "cab_y_mm": [
+              -16.98871428571428,
+              16.98871428571428
+            ],
+            "bonnet_y_mm": [
+              -16.989999999999988,
+              16.990000000000002
+            ],
+            "step_mm": [
+              0.001285714285707229,
+              -0.0012857142857214399
+            ]
+          },
+          "18.0": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.990000000000002
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.99000000000001
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              -7.105427357601002e-15
+            ]
+          },
+          "20.0": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.944582497314833
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.933522497314833
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              0.011060000000000514
+            ]
+          },
+          "24.5": {
+            "cab_y_mm": [
+              -16.990000000000002,
+              16.854582497314837
+            ],
+            "bonnet_y_mm": [
+              -16.98999999999999,
+              16.843522497314837
+            ],
+            "step_mm": [
+              -1.0658141036401503e-14,
+              0.011060000000000514
+            ]
+          }
+        },
+        "cab_forward_extent_mm": 95.45060070598457
+      }
+    },
+    "glazing": {
+      "saved": {
+        "R12_Finish_Glazing_A_Front_Centre": {
+          "clearance_mm": 0.1500000000000373,
+          "common_mm3": 0.0
+        },
+        "R12_Finish_Glazing_A_MinusY_Door": {
+          "clearance_mm": 0.1195162260882084,
+          "common_mm3": 0.0
+        },
+        "R12_Finish_Glazing_A_MinusY_Driver": {
+          "clearance_mm": 0.054738315247021295,
+          "common_mm3": 0.0
+        },
+        "R12_Finish_Glazing_A_PlusY_ForwardQuarter": {
+          "clearance_mm": 0.0573597414217804,
+          "common_mm3": 0.0
+        }
+      },
+      "restore1": {
+        "R12_Finish_Glazing_A_Front_Centre": {
+          "clearance_mm": 0.1500000000000373,
+          "common_mm3": 0.0
+        },
+        "R12_Finish_Glazing_A_MinusY_Door": {
+          "clearance_mm": 0.1195162260882084,
+          "common_mm3": 0.0
+        },
+        "R12_Finish_Glazing_A_MinusY_Driver": {
+          "clearance_mm": 0.054738315247021295,
+          "common_mm3": 0.0
+        },
+        "R12_Finish_Glazing_A_PlusY_ForwardQuarter": {
+          "clearance_mm": 0.0573597414217804,
+          "common_mm3": 0.0
+        }
+      }
+    }
+  },
+  "four_changed_trim_parameterisations": {
+    "normalised_parameter_discrepancy_trigger_mm": 1e-09,
+    "paired_native_edge_count": 1244,
+    "flagged_edges": [
+      {
+        "edge_indices_1_based": [
+          1132,
+          1132
+        ],
+        "type": "Part::GeomBSplineCurve",
+        "bounds_mm": [
+          94.57966266338653,
+          94.90402148276553,
+          9.502132730780811,
+          9.910077410839179,
+          39.07510625398842,
+          39.243714548691834
+        ],
+        "normalised_parameter_sample_max_mm": 1.8351024813934072e-06,
+        "sample_to_opposite_trim_max_mm": 1.1202020787530418e-08,
+        "saved_parameter_range": [
+          0.0,
+          0.862652943782243
+        ],
+        "restored_parameter_range": [
+          0.0,
+          0.862653752689765
+        ],
+        "stored_edge_tolerances_mm": [
+          5.003607044666667e-06,
+          5.00373401214964e-06
+        ]
+      },
+      {
+        "edge_indices_1_based": [
+          1133,
+          1133
+        ],
+        "type": "Part::GeomBSplineCurve",
+        "bounds_mm": [
+          94.5917099713389,
+          94.6473998416613,
+          9.502515014948676,
+          9.520396214468184,
+          39.23634933736442,
+          39.243560563362735
+        ],
+        "normalised_parameter_sample_max_mm": 1.3221543066567872e-08,
+        "sample_to_opposite_trim_max_mm": 2.2394583318896476e-09,
+        "saved_parameter_range": [
+          0.683939072924021,
+          1.0
+        ],
+        "restored_parameter_range": [
+          0.683939109747167,
+          1.0
+        ],
+        "stored_edge_tolerances_mm": [
+          5.00074648e-06,
+          5.00074640119842e-06
+        ]
+      },
+      {
+        "edge_indices_1_based": [
+          1139,
+          1139
+        ],
+        "type": "Part::GeomBSplineCurve",
+        "bounds_mm": [
+          94.59170996204304,
+          94.64739982999774,
+          -9.520396200558832,
+          -9.50251500476194,
+          39.23634936305965,
+          39.243560589789475
+        ],
+        "normalised_parameter_sample_max_mm": 2.6936283116997024e-06,
+        "sample_to_opposite_trim_max_mm": 4.235820027272181e-08,
+        "saved_parameter_range": [
+          0.0,
+          0.315049000169563
+        ],
+        "restored_parameter_range": [
+          0.0,
+          0.315057673007575
+        ],
+        "stored_edge_tolerances_mm": [
+          5.000124806e-06,
+          5.004836786646451e-06
+        ]
+      },
+      {
+        "edge_indices_1_based": [
+          1140,
+          1140
+        ],
+        "type": "Part::GeomBSplineCurve",
+        "bounds_mm": [
+          94.57966266111342,
+          94.90402148547597,
+          -9.910077410669015,
+          -9.50213272934977,
+          39.075106255008656,
+          39.24371457343539
+        ],
+        "normalised_parameter_sample_max_mm": 2.4070854658768468e-05,
+        "sample_to_opposite_trim_max_mm": 1.2047367248297906e-08,
+        "saved_parameter_range": [
+          0.137332994730411,
+          1.0
+        ],
+        "restored_parameter_range": [
+          0.137329328000534,
+          1.0
+        ],
+        "stored_edge_tolerances_mm": [
+          5.0040158259999995e-06,
+          5.00401533274671e-06
+        ]
+      }
+    ]
+  },
+  "axial_joint_mm": {
+    "saved": [
+      {
+        "y_mm": -16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000043,
+        "axial_gap_mm": 0.12000000000043087
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000095,
+        "axial_gap_mm": 0.12000000000094246
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000033,
+        "axial_gap_mm": 0.1200000000003314
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000085,
+        "axial_gap_mm": 0.12000000000084299
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000023,
+        "axial_gap_mm": 0.12000000000023192
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000075,
+        "axial_gap_mm": 0.12000000000074351
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000004,
+        "axial_gap_mm": 0.12000000000003297
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000055,
+        "axial_gap_mm": 0.12000000000054456
+      }
+    ],
+    "trial1": [
+      {
+        "y_mm": -16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000043,
+        "axial_gap_mm": 0.12000000000043087
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000095,
+        "axial_gap_mm": 0.12000000000094246
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000033,
+        "axial_gap_mm": 0.1200000000003314
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000085,
+        "axial_gap_mm": 0.12000000000084299
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000023,
+        "axial_gap_mm": 0.12000000000023192
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000075,
+        "axial_gap_mm": 0.12000000000074351
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000004,
+        "axial_gap_mm": 0.12000000000003297
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000055,
+        "axial_gap_mm": 0.12000000000054456
+      }
+    ],
+    "restore1": [
+      {
+        "y_mm": -16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000043,
+        "axial_gap_mm": 0.12000000000043087
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000095,
+        "axial_gap_mm": 0.12000000000094246
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000033,
+        "axial_gap_mm": 0.1200000000003314
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000085,
+        "axial_gap_mm": 0.12000000000084299
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000023,
+        "axial_gap_mm": 0.12000000000023192
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000075,
+        "axial_gap_mm": 0.12000000000074351
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000004,
+        "axial_gap_mm": 0.12000000000003297
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000055,
+        "axial_gap_mm": 0.12000000000054456
+      }
+    ],
+    "restore2": [
+      {
+        "y_mm": -16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000043,
+        "axial_gap_mm": 0.12000000000043087
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 16.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000095,
+        "axial_gap_mm": 0.12000000000094246
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000033,
+        "axial_gap_mm": 0.1200000000003314
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 17.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000085,
+        "axial_gap_mm": 0.12000000000084299
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000023,
+        "axial_gap_mm": 0.12000000000023192
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 18.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000075,
+        "axial_gap_mm": 0.12000000000074351
+      },
+      {
+        "y_mm": -16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000004,
+        "axial_gap_mm": 0.12000000000003297
+      },
+      {
+        "y_mm": 16.6,
+        "z_mm": 20.0,
+        "last_cab_x_mm": 95.45,
+        "first_bonnet_x_mm": 95.57000000000055,
+        "axial_gap_mm": 0.12000000000054456
+      }
+    ]
+  },
+  "gauss_kronrod_mm3": {
+    "saved": {
+      "1e-5": {
+        "volume_mm3": 4299.96236009629,
+        "reported_relative_error": 2.6168073725761e-05
+      },
+      "1e-7": {
+        "volume_mm3": 4299.99387880328,
+        "reported_relative_error": 3.32323134038292e-07
+      },
+      "1e-9": {
+        "volume_mm3": 4299.99390686716,
+        "reported_relative_error": 3.40583012440278e-09
+      },
+      "1e-11": {
+        "volume_mm3": 4299.99390241656,
+        "reported_relative_error": 2.07134097510978e-10
+      }
+    },
+    "trial1": {
+      "1e-5": {
+        "volume_mm3": 4301.63169753195,
+        "reported_relative_error": 2.62567907391471e-05
+      },
+      "1e-7": {
+        "volume_mm3": 4301.66324551018,
+        "reported_relative_error": 3.32762998847462e-07
+      },
+      "1e-9": {
+        "volume_mm3": 4301.66327355713,
+        "reported_relative_error": 3.4101087738118e-09
+      },
+      "1e-11": {
+        "volume_mm3": 4301.66326910926,
+        "reported_relative_error": 2.08263850390067e-10
+      }
+    },
+    "restore1": {
+      "1e-5": {
+        "volume_mm3": 4299.96235242695,
+        "reported_relative_error": 2.61642086300764e-05
+      },
+      "1e-7": {
+        "volume_mm3": 4299.99388520086,
+        "reported_relative_error": 3.32353847429373e-07
+      },
+      "1e-9": {
+        "volume_mm3": 4299.99391264076,
+        "reported_relative_error": 3.40607963098503e-09
+      },
+      "1e-11": {
+        "volume_mm3": 4299.99390818653,
+        "reported_relative_error": 2.07125500737307e-10
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "sill_edit_restore_check": "Compared the saved and regenerated cab solids in both directions. The default FreeCAD volume estimate shifts slightly after the first restore. See R13_Sill_Edit_Regeneration.json for direct shape and adaptive volume measurements.",
+  "manufacturing_mesh_facets": 2720118,
+  "STL_candidate_triangle_pairs_examined": 7336,
+  "maximum_sampled_mesh_distance_mm": 0.013487449654338927,
+  "revision": "R13",
+  "date": "2026-11-28",
+  "release_decision": "Digitally verified for physical fit trials",
+  "master_sha256": "cf0695a8db38b2de0ea753497efd217dc12ef7f79486dc37a8df3ba3d8f6d944",
+  "FreeCAD": "1.1.4",
+  "OCCT": "7.8.1",
+  "ordinary_and_extended_passed": 220,
+  "fully_linked_exploded_parts": 220,
+  "glazing_panes": 18,
+  "unintended_intersections_in_recorded_simulations": 0,
+  "glazing_minimum_mm": 0.05473831524701602,
+  "nominal_Z16_sill_step_mm": 0.001186595939518753,
+  "largest_sampled_sill_step_mm": 0.01106000000000762,
+  "minimum_envelope_clearance_mm": {
+    "±9.5°": 0.5856790911189524,
+    "±11°": 0.3748949040171187
+  },
+  "minimum_actual_wheel_clearance_mm": {
+    "±9.5°": 1.0666666666667002,
+    "±11°": 0.5748949040171206
+  },
+  "minimum_bonnet_gap_mm": {
+    "buffer_beam": 0.10360549864855804,
+    "chassis": 0.2792144078174307
+  },
+  "bridge_to_cab_clearance_mm": 0.1999999999999993,
+  "manufacturing_STLs_by_group": {
+    "Resin_visible": 87,
+    "FDM_structural": 17,
+    "Fit_mechanism": 10,
+    "Fit_sill": 8,
+    "Fit_bonnet": 8,
+    "Fit_glazing": 5,
+    "PET_templates": 2
+  },
+  "parameter_trials": [
+    "R13SillSettings.LateralAllowance",
+    "R13BonnetSettings.SocketAllowance",
+    "R13BonnetSettings.PinStock",
+    "R13BridgeMountSettings.FixingHalfCentres"
+  ],
+  "physical_trials": "No physical trials have been run. Glazing after paint and cure, removable pin retention, bearing and wheelset fit, bridge hardware assembly, running on track and minimum operating radius require bench results.",
+  "nominal_geometry_scope": "Every visible fitted shape on reopening; assembly combinations are tested as supplied. Individual manufactured face parts and positive retaining-pin paths are examined in the accompanying reports. Historical hidden and tool geometry is excluded from this fitted census."
+}
