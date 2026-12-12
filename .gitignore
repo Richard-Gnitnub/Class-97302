@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.FCStd1
+*.FCBak
+.venv/
+.idea/
+reports/
