@@ -15,6 +15,26 @@ R13 is the candidate baseline for review. The delivered verification decision cl
 | Requirements, native controls, manufacturing routes and physical evidence | [Traceability notes](docs/R13_TRACEABILITY.md) and [requirements register](requirements/requirements.json) |
 | Original release evidence | [Engineering verification](sources/R13/Class97302_R13_Engineering_Verification.pdf) and [release decision](sources/R13/Verification/R13_Release_Decision.json) |
 
+## R13 subassembly status
+
+The physical trials below are **NOT RUN**. Powered drivetrain fit is **BLOCKED**. Both ends are covered where applicable.
+
+| Subassembly | Current R13 status | Required next |
+| --- | --- | --- |
+| Central body and roof | Fitted body, roof, grilles and nameplates are in the native model and print exports. | Print in the intended resin and check the body-to-chassis fit and the seating of the grilles and trim after cure and paint. |
+| Cabs, interiors and locating keys | Both cabs are fitted. The repaired lower sill and locating interfaces have digital checks. | Print the registered sill samples and keys. Measure the sill transition and check cab seating after cure and paint. |
+| Cab glazing and wipers | Nine PET panes per cab, their seats and the wiper clearances have digital checks. | Print the two glazing-seat specimens and cut 0.25 mm PET. Check coverage, bow, flushness and adhesive allowance after paint. |
+| Removable bonnets and pin locks | Both bonnets have two tongues and two pin captures per end. The fitted geometry and lock specimens are checked digitally. | Print the lock specimens. Check insertion, retention and removal with 0.60 mm brass pins. |
+| Buffer beams and end fittings | Beam carriers, buffers, separate face castings, grilles and fabrication references are included. Captive hardware checks use nominal geometry. | Print or fabricate the fittings. Check seating, wire pilot holes, retention and access to the bonnet pins. |
+| Chassis halves and pivot bridges | Four revised fixing bores, nut traps and cab clearances have digital checks. | Print Plate 03. Verify screw passage, nut seating and access with actual M2 hardware. Check pivot movement with the matched parts installed. |
+| Bogies and sideframes | Both bogies and four sideframes are included. Wheel clearances have digital checks at 0°, ±9.5° and ±11°. | Fit the printed carriers, bolsters and sideframes. Check free movement with the actual wheelsets and body installed. |
+| Wheelsets, bearings and keepers | Bearing seats and keeper geometry have digital checks. Plate 02 contains the carrier and keeper. | Print Plate 02 and measure axle sliding, bearing capture, wheel back-to-back, insulation and sideplay with bought hardware. |
+| Coupler arms | Both NEM arms and their mounting hardware are represented in the fitted model. | Check latch and retention with the intended couplers, then check clearances with a coupled vehicle. |
+| Underframe detail | Tank, panels and brake cylinders are in the fitted inventory and print exports. | Print and dry-fit the details. Check clearance around the installed running gear. |
+| Motor tray and drivetrain | Common tray and drive datums are delivered. Powered drivetrain fit is **BLOCKED**. | Select a matched gear set and working coupling. Check articulation, plunge, engagement and packaging in the native model before powered tests. |
+
+Start with the first-fit specimens and print plates. After bench fit, test the assembled locomotive in both directions on the actual 505 mm route and transitions. Record results against the tested revision and hardware. [First-fit guide](sources/R13/Manufacture/Print_and_fit_trials.md#smallest-first-session) · [Physical evidence register](requirements/requirements.json#L843)
+
 ## Run the regression
 
 Use a clean checkout. GitHub Actions runs the stable `locomotive-regression` job on pull requests to `main` and pushes to `main`. A run records the tested commit and Git tree, free of local changes. For a pull request, it records the head commit as well. The corresponding workflow artifact retains the separate reports and logs, including the detected deliberate defects.
@@ -23,7 +43,15 @@ Use a clean checkout. GitHub Actions runs the stable `locomotive-regression` job
 bash scripts/run_regression.sh /path/to/new/report-directory
 ```
 
-The workflow provisions the pinned native runtime and runs the same command. See [the runtime setup](docs/FREECAD_RUNTIME.md) for local prerequisites. Source, native CAD and manufacturing checks use the original candidate files. The defect checks change disposable geometry or print data and require specific semantic diagnoses. Physical evidence is recorded independently in the requirements register.
+The workflow provisions the pinned native runtime and runs the same command. See [the runtime setup](docs/FREECAD_RUNTIME.md) for local prerequisites.
+
+### What the regression protects
+
+1. **Evidence identity.** The runner requires a clean checkout and a fresh report directory. It records the tested Git commit and tree. The source check compares file inventories, sizes and SHA-256 hashes with the delivered checksums and R13 manifest. The traceability check verifies requirement sources, recorded hashes, and links to native and manufacturing checks. [Runner](scripts/run_regression.py) · [Source check](scripts/verify_source.py)
+2. **Design and manufacturing drift.** FreeCAD reopens the saved model and checks fitted geometry, links and interfaces. The manufacturing checks inspect the exported meshes, PET patterns and actual 3MF build items, including their placement. Slicer evidence comes from the saved readback tied to each 3MF hash. [CAD checks](scripts/verify_cad.py) · [Native export checks](scripts/verify_native_exports.py) · [Manufacturing checks](scripts/verify_manufacturing.py)
+3. **Deliberate defect tests.** The job drops a glazing pane from the fitted assembly, shifts a bearing bore by 0.25 mm and removes the printable keeper from Plate 02 while leaving its mesh and metadata in place. It runs the relevant geometry or build check directly on each altered copy and requires the expected failure. [CAD defects](scripts/verify_cad.py#L569) · [3MF defect](scripts/verify_manufacturing.py#L428)
+
+Keep each engineering claim tied to its source revision and scope. The R11 ideal 505 mm curve study is R11 evidence. The R13 physical track trial remains **NOT RUN**. Chat summaries and new evidence still need source and revision checks. CI evaluates the baseline and verifiers in the tested checkout, so owner review must check changes to both against the prior revision. Record an intentional design change as a new revision with its requirement, native model, manufacturing output and verification evidence. [Traceability notes](docs/R13_TRACEABILITY.md) · [Repository review rules](AGENTS.md)
 
 ## Reuse on the next locomotive
 
