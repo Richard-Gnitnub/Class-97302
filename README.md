@@ -39,6 +39,8 @@ Start with the first-fit specimens and print plates. After bench fit, test the a
 
 Start from a copy of the R13 native master for the next editable revision. Use the [project profile](.agents/skills/PROJECT_PROFILE.md) to select the construction route and checks. Record the current revision, changed files, checks, outstanding issues and next action here.
 
+R13 geometry remains unchanged. The [regression runner](scripts/run_regression.py) checks the ten retained requirements, seven physical trial IDs and three deliberate defects. Review `traceability.json` for the seven controls that remove or alter evidence in memory. The digital definitions and required physical evidence are pinned to [the recorded R13 register](https://github.com/Richard-Gnitnub/Class-97302/blob/9daefc1b101148fa359fef9e5a0398be5ab50f5d/requirements/requirements.json). Physical trial results remain separate.
+
 For powered development, select one matched gearbox and Cardan arrangement and bind its hardware to both R13 bogie, chassis and motor datums. Compare the separate R05 drive study if it is the intended donor. Check shaft angle, plunge, engagement and removal space through the intended motion before changing the tray or chassis. Power fit remains **BLOCKED**. The R13 first-fit specimens and Plates 01–03 remain ready for separate bench work.
 
 ## Run the regression

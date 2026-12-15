@@ -40,13 +40,88 @@ def report_step(directory, name, command):
     return {"status": status, "return_code": process.returncode, "report": report.name, "log": log.name}
 
 
+# R13 definitions at 9daefc1b101148fa359fef9e5a0398be5ab50f5d. A trial can
+# update physical outcomes without silently changing the digital contract.
+R13_DEFINITIONS_SHA256 = "5d37164bc378146b62390894f30e9001d120142acaa766160f2428a7f8043ded"
+REQUIRED_CONTROLS = {
+    "empty-register", "lost-requirement", "duplicate-requirement", "omitted-native-route",
+    "lost-trial", "lost-native-defects", "lost-keeper-defect",
+}
+
+
+def retention_issues(register, cad, manufacturing):
+    """Check the preserved R13 inventory independently of the candidate's own routes."""
+    issues = {}
+    if sorted(r["id"] for r in register.get("requirements", [])) != [f"R13-{n:03}" for n in range(1, 11)]:
+        issues["requirements"] = "Require each of R13-001 through R13-010 exactly once"
+    if sorted(r["id"] for r in register["physical_evidence"]) != [f"PHY-{n:02}" for n in range(1, 8)]:
+        issues["physical"] = "Require each of PHY-01 through PHY-07 exactly once"
+    definitions = dict(register)
+    definitions["physical_evidence"] = [
+        {"id": row["id"], "evidence_required": row.get("evidence_required")}
+        for row in register["physical_evidence"]
+    ]
+    if hashlib.sha256(json.dumps(definitions, sort_keys=True).encode()).hexdigest() != R13_DEFINITIONS_SHA256:
+        issues["definitions"] = "R13 requirement definitions, sources or check routes changed"
+
+    native = cad.get("CAD-DEFECT-TESTS", {})
+    cases = native.get("cases", {})
+    if native.get("status") != "PASS":
+        issues["CAD-DEFECT-TESTS"] = "CAD defect tests missing or failed"
+    pane = cases.get("remove-glazing-pane", {})
+    glass = "R12_Finish_Glazing_A_Front_Centre"
+    if (pane.get("status") != "PASS" or pane.get("expected_failed_check") != "CAD-GLAZING"
+            or pane.get("omitted") != glass or pane.get("measured", {}).get("missing") != [glass]):
+        issues["remove-glazing-pane"] = "Require the omitted pane rejected by CAD-GLAZING"
+    bore = cases.get("shift-bearing-bore", {})
+    result = bore.get("measured", {})
+    offset = result.get("axis_error_mm")
+    if (bore.get("status") != "PASS" or bore.get("expected_failed_check") != "CAD-AXLE-BEARING"
+            or bore.get("injected_offset_mm") != 0.25 or result.get("name") != "R11_A_Bearing_0_1"
+            or result.get("pass") is not False or not isinstance(offset, (int, float))
+            or not abs(offset - 0.25) <= 1e-5):
+        issues["shift-bearing-bore"] = "Require the 0.25 mm bore shift rejected by CAD-AXLE-BEARING"
+    keeper = [r for r in manufacturing.get("defects", []) if r["id"] == "DEFECT-MFG-01"]
+    if (len(keeper) != 1 or keeper[0].get("status") != "PASS" or keeper[0].get("expected_check") != "MFG-04"
+            or keeper[0].get("observed_check_status") != "FAIL"
+            or keeper[0].get("omitted_item") != "R11_Bogie_A_Bearing_Keeper"
+            or keeper[0].get("mesh_and_metadata_left_in_package") is not True):
+        issues["DEFECT-MFG-01"] = "Require one keeper omission rejected by MFG-04"
+    return issues
+
+
+def retention_controls(register, cad, manufacturing):
+    """Deliberately damage in-memory copies and require the intended diagnostic."""
+    rows = register["requirements"]
+    missing_cases = {**cad, "CAD-DEFECT-TESTS": {"status": "PASS", "cases": {}}}
+    altered = [{**rows[0], "native": {**rows[0]["native"], "check_ids": []}}, *rows[1:]]
+    controls = {}
+    for name, field, records, expected in (
+        ("empty-register", "requirements", [], "requirements"),
+        ("lost-requirement", "requirements", rows[1:], "requirements"),
+        ("duplicate-requirement", "requirements", [rows[1], *rows[1:]], "requirements"),
+        ("omitted-native-route", "requirements", altered, "definitions"),
+        ("lost-trial", "physical_evidence", register["physical_evidence"][1:], "physical"),
+    ):
+        controls[name] = expected in retention_issues({**register, field: records}, cad, manufacturing)
+    issues = retention_issues(register, missing_cases, manufacturing)
+    controls["lost-native-defects"] = {"remove-glazing-pane", "shift-bearing-bore"} <= issues.keys()
+    issues = retention_issues(register, cad, {**manufacturing, "defects": []})
+    controls["lost-keeper-defect"] = "DEFECT-MFG-01" in issues
+    return controls
+
+
 def check_traceability(register, directory):
     cad = read_json(directory / "cad.json").get("checks", {})
-    manufacturing = {row["id"]: row for row in read_json(directory / "manufacturing.json").get("checks", [])}
+    manufacture = read_json(directory / "manufacturing.json")
+    checks = manufacture.get("checks", [])
+    manufacturing = {row["id"]: row for row in checks}
+    errors = list(retention_issues(register, cad, manufacture).values())
+    if len(manufacturing) != len(checks) or "MFG-TRACE" in manufacturing:
+        errors.append("Duplicate manufacturing check identity")
     manufacturing["MFG-TRACE"] = read_json(directory / "native-exports.json")
     sources = register["sources"]
     physical_ids = {row["id"] for row in register["physical_evidence"]}
-    errors = []
     for source_id, record in sources.items():
         path = ROOT / record["path"]
         if not path.is_file():
@@ -56,7 +131,7 @@ def check_traceability(register, directory):
                 if hashlib.file_digest(handle, "sha256").hexdigest() != expected_hash:
                     errors.append(f"{source_id}: requirement evidence hash differs")
 
-    for requirement in register["requirements"]:
+    for requirement in register.get("requirements", []):
         requirement_id = requirement["id"]
         for source_id in requirement["design_sources"]:
             if source_id not in sources:
@@ -72,8 +147,13 @@ def check_traceability(register, directory):
             for check_id in route["check_ids"]:
                 if results.get(check_id, {}).get("status") != "PASS":
                     errors.append(f"{requirement_id}: {check_id} did not pass")
-    report = {"status": "FAIL" if errors else "PASS", "requirements_traced": len(register["requirements"]),
-              "errors": errors}
+    controls = {}
+    if not errors:
+        controls = retention_controls(register, cad, manufacture)
+        if controls.keys() != REQUIRED_CONTROLS or not all(controls.values()):
+            errors.append("An altered requirement or missing test escaped a retention control")
+    report = {"status": "FAIL" if errors else "PASS", "requirements_traced": len(register.get("requirements", [])),
+              "retention_controls": controls, "errors": errors}
     path = directory / "traceability.json"
     path.write_text(json.dumps(report, indent=2) + "\n")
     print(f"Traceability {report['status']} ({report['requirements_traced']} requirements)", flush=True)
